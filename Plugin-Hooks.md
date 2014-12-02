@@ -143,6 +143,11 @@ Passes in the final parsed topic data.
 
 ### filter:user.verify.code
 
+### filter:user.isModerator
+
+After doing the usual checks for isModerator, the following data is passed into this hook.
+Arguments: {uid: uid, cid:cid, isModerator: isModerator}
+
 **Argument(s)**:
 
  * `confirm_code` The confirmation code (String)
