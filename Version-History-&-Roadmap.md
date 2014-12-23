@@ -5,6 +5,41 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 #### 0.6.0
 
 * New Language: Bengali (bn), Greek (el)
+* [Update to socket.io 1.x](https://github.com/NodeBB/NodeBB/issues/2473)
+* [RSS feed for user's topics](https://github.com/NodeBB/NodeBB/issues/2538)
+* [Ability to track IP per post](https://github.com/NodeBB/NodeBB/issues/2498)
+* [Search users by IP](https://github.com/NodeBB/NodeBB/issues/2491)
+* [Search users by email](https://github.com/NodeBB/NodeBB/issues/2440)
+* [Allow binding to unix domain socket](https://github.com/NodeBB/NodeBB/issues/2497)
+* [Better messaging when sending chat message if email is not confirmed](https://github.com/NodeBB/NodeBB/issues/2531)
+* [Do not steal focus from composer if chat message arrives](https://github.com/NodeBB/NodeBB/issues/2530)
+* [Deprecate websocketAdress](https://github.com/NodeBB/NodeBB/issues/2529)
+* [New hook for post move](https://github.com/NodeBB/NodeBB/issues/2522)
+* [No replies should link to topic](https://github.com/NodeBB/NodeBB/issues/2494)
+* [Show email confirm alert](https://github.com/NodeBB/NodeBB/issues/2481)
+* [Group page privilege fix](https://github.com/NodeBB/NodeBB/issues/2480)
+* [404 page should show what URL was not found](https://github.com/NodeBB/NodeBB/issues/2477)
+* [Keep users that are subscibed to digests in sorted sets](https://github.com/NodeBB/NodeBB/issues/2476)
+* [Log errors in loader.js](https://github.com/NodeBB/NodeBB/issues/2472)
+* [Ability to see # of flags against a user, ability to reset flags](https://github.com/NodeBB/NodeBB/issues/2458)
+* [Save rendered custom css instead of doing on every renderHeader](https://github.com/NodeBB/NodeBB/issues/2451)
+* [Ability to clear advanced logs](https://github.com/NodeBB/NodeBB/issues/2446)
+* [In-Topic searching tweaks](https://github.com/NodeBB/NodeBB/issues/2442)
+* [Ability to prevent links and/or images in signatures](https://github.com/NodeBB/NodeBB/issues/2441)
+* [Update to less 2.0](https://github.com/NodeBB/NodeBB/issues/2419)
+* [./nodebb reset displays options](https://github.com/NodeBB/NodeBB/issues/2415)
+* [If ToS is set create a /tos route as well](https://github.com/NodeBB/NodeBB/issues/2400)
+* [Ability to delete tags from manage/tags](https://github.com/NodeBB/NodeBB/issues/2379)
+* [Use package manager for suggestions](https://github.com/NodeBB/NodeBB/issues/2363)
+* [Track user's topics in a category](https://github.com/NodeBB/NodeBB/issues/2355)
+* [Bundle nodebb-plugin-spam-be-gone with nodebb](https://github.com/NodeBB/NodeBB/issues/2332)
+* [Ability to send password reset email from ACP](https://github.com/NodeBB/NodeBB/issues/2315)
+* [Show plugin versions in plugin list](https://github.com/NodeBB/NodeBB/issues/2111)
+* [Ability to update plugins from ACP](https://github.com/NodeBB/NodeBB/issues/2110)
+* Various relative path fixes
+* Various bug fixes & performance improvements
+
+For a full list of issues for this milestone see https://github.com/NodeBB/NodeBB/issues?page=6&q=milestone%3A0.6.0+is%3Aclosed
 
 ## Version History
 
