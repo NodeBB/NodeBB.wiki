@@ -367,14 +367,16 @@ Useful for things like awarding badges or achievements after a user has reached 
 ### action:group.update
 
 **Argument**: An object containing:
-    * `name`: *String* - The group's name (if the group is renamed, this is the group's **old name**
-    * `values`: *Object* - A hash of values added to the group's data object
+
+ * `name`: *String* - The group's name (if the group is renamed, this is the group's **old name**
+ * `values`: *Object* - A hash of values added to the group's data object
 
 ### action:group.rename
 
 **Argument**: An object containing:
-    * `old`: *String* - The group's old name
-    * `new`: *String* - The group's new name
+
+ * `old`: *String* - The group's old name
+ * `new`: *String* - The group's new name
 
 ### action:settings.set
 
