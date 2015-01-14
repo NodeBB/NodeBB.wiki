@@ -364,6 +364,17 @@ Parameters: fromUid, toUid
 Parameters: {field: field (str), value: value, type:type ('set', 'increment', or 'decrement')}
 Useful for things like awarding badges or achievements after a user has reached some value (ex. 100 posts)
 
+### action:group.update
+
+**Argument**: An object containing:
+    * `name`: *String* - The group's name (if the group is renamed, this is the group's **old name**
+    * `values`: *Object* - A hash of values added to the group's data object
+
+### action:group.rename
+
+**Argument**: An object containing:
+    * `old`: *String* - The group's old name
+    * `new`: *String* - The group's new name
 
 ### action:settings.set
 
