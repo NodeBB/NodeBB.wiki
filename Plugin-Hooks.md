@@ -378,6 +378,18 @@ Useful for things like awarding badges or achievements after a user has reached 
  * `old`: *String* - The group's old name
  * `new`: *String* - The group's new name
 
+### action:group.create
+
+**Argument**: An object containing:
+
+* `name`: The group name
+
+### action:group.destroy
+
+**Argument**: An object containing:
+
+* `name`: The group name
+
 ### action:settings.set
 
 Parameters: hash (str), object (obj)
