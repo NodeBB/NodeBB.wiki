@@ -255,6 +255,23 @@ Executed whenever a plugin is deactivated via the admin panel.
 
 **Important**: Be sure to check the ``id`` that is sent in with this hook, otherwise your plugin will fire its registered hook method, even if your plugin was not the one that was deactivated.
 
+### action:plugin.install
+
+**Argument(s)**: A String containing the plugin's ``id`` (e.g. ``nodebb-plugin-markdown``)
+
+
+Executed whenever a plugin is installed via the admin panel.
+
+**Important**: Be sure to check the ``id`` that is sent in with this hook, otherwise your plugin will fire its registered hook method, even if your plugin was not the one that was installed.
+
+### action:plugin.uninstall
+
+**Argument(s)**: A String containing the plugin's ``id`` (e.g. ``nodebb-plugin-markdown``)
+
+
+Executed whenever a plugin is uninstalled via the admin panel.
+
+**Important**: Be sure to check the ``id`` that is sent in with this hook, otherwise your plugin will fire its registered hook method, even if your plugin was not the one that was uninstalled.
 
 ### action:post.save
 
