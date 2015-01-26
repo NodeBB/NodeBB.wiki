@@ -466,6 +466,32 @@ Useful for things like awarding badges or achievements after a user has reached 
 
 * `name`: The group name
 
+
+### action:groups.join(data)
+
+**data**
+```
+{
+  groupName: groupName, // (string) case-sensitive
+  uid: uid // (integer) uid of the user that has been added to a group
+}
+```
+
+Executed whenever a user is added to a group.
+
+
+### action:groups.leave(data)
+
+**data**
+```
+{
+  groupName: groupName, // (string) case-sensitive
+  uid: uid // (integer) uid of the user that has been removed from a group
+```
+
+Executed whenever a user is removed from a group.
+
+
 ### action:settings.set
 
 Parameters: hash (str), object (obj)
