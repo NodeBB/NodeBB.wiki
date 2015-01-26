@@ -467,7 +467,7 @@ Useful for things like awarding badges or achievements after a user has reached 
 * `name`: The group name
 
 
-### action:groups.join(data)
+### action:group.join(data)
 
 **data**
 ```
@@ -480,7 +480,7 @@ Useful for things like awarding badges or achievements after a user has reached 
 Executed whenever a user is added to a group.
 
 
-### action:groups.leave(data)
+### action:group.leave(data)
 
 **data**
 ```
