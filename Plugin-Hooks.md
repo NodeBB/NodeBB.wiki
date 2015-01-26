@@ -487,6 +487,7 @@ Executed whenever a user is added to a group.
 {
   groupName: groupName, // (string) case-sensitive
   uid: uid // (integer) uid of the user that has been removed from a group
+}
 ```
 
 Executed whenever a user is removed from a group.
