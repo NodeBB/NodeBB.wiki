@@ -1,37 +1,96 @@
 [Please consult our documentation for information on how to build plugins](https://docs.nodebb.org/en/latest/plugins/create.html)
 
 ## Static
-### static:app.load
 
-**Argument(s)**: {app: app, router: router, middleware: middleware, controllers: controllers}
+### static:app.load(object, callback)
+
+**object** 
+```
+{ 
+  app: app, // core express app object
+  router: router, // plugin express router 
+  middleware: middleware, // express middleware
+  controllers: controllers // express controllers 
+}
+```
+**callback(error)**
+
+    error // Error object, or falsy to signal successful completion
 
 Executed when NodeBB is loaded, used to kickstart scripts in plugins (i.e. cron jobs, etc)
 
+
 ## Filters
 
+### filter:admin.header_build(header, callback)
 
-### filter:admin.header_build
+**header** 
+```
+{
+  plugins: [ // Array of plugin link objects
+    { // plugin link object
+      route: '/plugins/whatever', // string containing relative route of the plugin page 
+      icon: 'fa-whatever', // string containing font awesome character class 
+      name: "Whatever config" // string containing name shown on link
+    }
+  ]
+}
+```
+**callback(error, header)**
 
-Allows plugins to create new navigation links in the ACP
+    error // Error object, or falsy to signal successful completion,
+    header // modified header object
+
+Allows plugins to create new navigation links in the ACP by `push`ing new link objects
 
 
-### filter:post.save
+### filter:post.save(post, callback)
 
-**Argument(s)**: A post data object
+**post** A post data object
+
+**callback(error, post)** 
+
+    error // Error object, or falsy to signal successful completion,
+    post // modified post object
 
 Executed whenever a post is created or edited, but before it is saved into the database.
 
 
-### filter:post.get
+### filter:post.get(post, callback)
 
-**Argument(s)**: A post object (javascript Object)
+**post** A post data object
+
+**callback(error, post)** 
+
+    error // Error object, or falsy to signal successful completion,
+    post // modified post object
 
 Executed whenever a post is retrieved, but before being sent to the client.
 
 
 ### filter:header.build
 
-**Allows plugins to add new navigation links to NodeBB**
+**header** 
+```
+{
+  uid: "1" // the uid of the user requesting the page
+  navigation: [ // Array of link objects
+    { // link object
+      "class": "whatever", // class for styling this link separately
+      "title": "Whatever", // string containing what the tooltip will show
+      text: '<i class="fa fa-fw fa-whatever"></i> Whatever', 
+        // string containing HTML of the link's text
+      route: '/whatever', // string containing route of the plugin page 
+      name: "Whatever" // string containing name shown on link
+    }
+  ]
+}
+```
+**callback(error, header)**
+
+    error // Error object, or falsy to signal successful completion,
+    header // modified header object
+Allows plugins to add new navigation links to the NodeBB main navigation menu
 
 
 ### filter:register.build
