@@ -167,6 +167,11 @@ This is the user object found in any post array. It's a smaller subset of the fu
 
 ### filter:sounds.get
 
+### filter:users.get
+
+{data: obj, uid: uid}
+
+Where obj contains a `users` array
 
 ### filter:post.getPosts
 
