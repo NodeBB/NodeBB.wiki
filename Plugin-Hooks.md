@@ -444,10 +444,19 @@ Parameters: fromUid, toUid
 Parameters: fromUid, toUid
 
 
-### action:user.set
+### action:user.set(object)
 
-Parameters: {field: field (str), value: value, type:type ('set', 'increment', or 'decrement')}
+**object**
+```
+{
+  uid: uid,
+  field: field,
+  value: value,
+  type: type // (string) can be 'set', 'increment' or 'decrement'
+}
+```
 Useful for things like awarding badges or achievements after a user has reached some value (ex. 100 posts)
+
 
 ### action:group.update
 
