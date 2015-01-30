@@ -458,6 +458,18 @@ Parameters: fromUid, toUid
 Useful for things like awarding badges or achievements after a user has reached some value (ex. 100 posts)
 
 
+### action:user.online(object)
+
+**object**
+```
+{
+  uid: uid, // (integer)
+  timestamp: 1234567890123 // (integer) value of "Date.now()" also known as unix time
+}
+```
+Executed whenever a user is requesting any page on a site.
+
+
 ### action:group.update
 
 **Argument**: An object containing:
