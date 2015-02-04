@@ -123,6 +123,17 @@ Executed when a post needs to be parsed from raw text to HTML (for output to cli
 **Allows plugins to add custom profile information in the topic view's author post block**
 
 
+### filter:users.addFields(object, callback)
+
+**object**
+```
+{
+  fields: fields // (array) default keys: ['uid', 'username', 'userslug', 'picture', 'status', 'banned', 'postcount', 'reputation', 'email:confirmed']
+}
+```
+**callback(err, data)**
+
+
 ### filter:posts.modifyUserInfo
 
 This is the user object found in any post array. It's a smaller subset of the full list of user data to save on bandwidth, so if you've added custom fields in via ``user.setUserField``, add it here.
