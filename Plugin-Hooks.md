@@ -449,13 +449,25 @@ Parameters: fromUid, toUid
 **object**
 ```
 {
-  uid: uid,
-  field: field,
+  uid: uid, // (integer)
+  field: field, // (string)
   value: value,
   type: type // (string) can be 'set', 'increment' or 'decrement'
 }
 ```
 Useful for things like awarding badges or achievements after a user has reached some value (ex. 100 posts)
+
+
+### action:user.updateProfile(object)
+
+**object**
+```
+{
+  uid: uid, // (integer)
+  data: data // (object) keys: 'username', 'email', 'fullname', 'website', 'location', 'birthday', 'signature'
+}
+```
+Executed whenever user's profile info has been changed.
 
 
 ### action:user.online(object)
