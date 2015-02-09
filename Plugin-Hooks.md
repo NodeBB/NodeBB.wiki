@@ -306,6 +306,25 @@ Fired when privileges are requested prior to topic access
     * `view_deleted`
     * `disabled`
 
+### filter.post.upvote
+fired before an upvote takes place. takes a "command" as parameter, containing:
+```{
+    "uid": 1,
+    "data": {
+        "pid": 23,
+        "room_id": "topic_5"
+    }
+}```
+
+### filter.post.downvote
+fired before a downvote takes place. see `filter.post.upvote`
+### filter.post.unvote
+fired before an unvote takes place. see `filter.post.upvote`
+### filter.post.favourite
+fired before a favourite action takes place. see `filter.post.upvote`
+### filter.post.unfavourite
+fired before an unfavourite action takes place. see `filter.post.upvote`
+
 ## Actions
 
 ### action:page.load
