@@ -308,13 +308,15 @@ Fired when privileges are requested prior to topic access
 
 ### filter.post.upvote
 fired before an upvote takes place. takes a "command" as parameter, containing:
-```{
+```
+{
     "uid": 1,
     "data": {
         "pid": 23,
         "room_id": "topic_5"
     }
-}```
+}
+```
 
 ### filter.post.downvote
 fired before a downvote takes place. see `filter.post.upvote`
