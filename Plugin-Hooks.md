@@ -53,8 +53,13 @@ Allows plugins to create new navigation links in the ACP by `push`ing new link o
     error // Error object, or falsy to signal successful completion,
     post // modified post object
 
-Executed whenever a post is created or edited, but before it is saved into the database.
+Executed whenever a post is created but before it is saved into the database.
 
+### filter:post.edit(data, callback)
+
+**data** An object containing the post data and the uid of the user editing the post
+
+Executed whenever a post is created but before it is saved into the database.
 
 ### filter:post.get(post, callback)
 
