@@ -270,26 +270,24 @@ Allows you to add custom ajaxification rules in the `api/get_templates_listing` 
 
 An object consisting of a `uidsTo` array, a `uidFrom` integer, and a `type` ("newPost" or "newTopic". Useful for modifying who gets notifications of new posts (ex: ignore lists, etc).
 
+### filter:category.topics.prepare
 
-### filter:category.get
-
+Fired *before* a category retrieves a listing of topics
 * *Object*, containing:
-    * `category`: *Object*
-    * `uid`: *Number*
-    * `cid`: *Number*, if applicable
-
-Fired when a category is retrieved.
+    * `cid` category id
+    * `set` name of sorted set where topic ids are retrieved
+    * `reverse` order of topics(true/false)
+    * `start` index to start retrieving
+    * `stop` index to stop retrieving
+    * `uid` The calling user id
 
 ### filter:category.topics.get
 
-Fired *before* a category retrieves a listing of topics
+Fired *after* a category retrieves a listing of topics
 
 * *Object*, containing:
-    * `cid`
-    * `start` The index to start at (e.g. `0`)
-    * `end` The end index (e.g. `19`, for a total of 20)
+    * `topics` List of topics retrieved
     * `uid` The calling user id
-    * `targetUid` The requested uid filter, if applicable
 
 ### filter:privileges.topics.get
 
