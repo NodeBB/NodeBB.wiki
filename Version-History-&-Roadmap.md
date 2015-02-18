@@ -2,9 +2,50 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
-#### 0.6.0
+### 0.7.0
+
+* [The homepage route can now be set to a different page (e.g. `/recent`, `/unread`)](https://github.com/NodeBB/NodeBB/issues/2002)
+* [When creating a new post, you are sent to that post](https://github.com/NodeBB/NodeBB/issues/2634)
+* [Tags' character limit enforced on client-side as well as server-side](https://github.com/NodeBB/NodeBB/issues/2639)
+* [Ability to resent account activation email from ACP](https://github.com/NodeBB/NodeBB/issues/2640)
+* [New route in user profile to see that user's posts](https://github.com/NodeBB/NodeBB/issues/2686)
+* [Ability for group owners to kick group members](https://github.com/NodeBB/NodeBB/issues/2692)
+* [Uploading a bad favicon image type will show a better error now](https://github.com/NodeBB/NodeBB/issues/2733)
+
+## Version History
+
+### 0.6.1
+
+* [Ability to disable public group creation](https://github.com/NodeBB/NodeBB/issues/2700)
+* ["Maximum post length" is now definable in ACP](https://github.com/NodeBB/NodeBB/issues/2685)
+* [Ability to clear sitemap cache on-demand](https://github.com/NodeBB/NodeBB/issues/2677)
+* [For devs -- Settings version 2 now supports multi-select inputs](https://github.com/NodeBB/NodeBB/issues/2657)
+* [For devs -- Groups are now equipped with slugs, for easier referencing](https://github.com/NodeBB/NodeBB/issues/2626)
+* [Group updates will call a new plugin hook](https://github.com/NodeBB/NodeBB/issues/2609)
+* [Upgraded several static pages to utilise new breadcrumb system](https://github.com/NodeBB/NodeBB/issues/2597)
+* [Introduced concept of user-created and private groups](https://github.com/NodeBB/NodeBB/issues/2588)
+* [Template helpers are available on the client-side as well as server-side, now](https://github.com/NodeBB/NodeBB/issues/2583)
+* [For devs -- Plugins now only need to report their `name`, `description`, and `homepage`](https://github.com/NodeBB/NodeBB/issues/2578)
+* [Guests are now allowed to specify a handle when posting](https://github.com/NodeBB/NodeBB/issues/2569)
+* [Moderators are now notified when a flag is made in a category they moderate](https://github.com/NodeBB/NodeBB/issues/2533)
+* [Socket.io transports can now be specified in the ACP](https://github.com/NodeBB/NodeBB/issues/2532)
+* [IP Addresses now recorded for event logging](https://github.com/NodeBB/NodeBB/issues/2518)
+* [Introduce new ways to sort a topic's posts](https://github.com/NodeBB/NodeBB/issues/1917)
+* [Groups can now *actually* be mentioned](https://github.com/NodeBB/NodeBB/issues/1331)
+
+
+### 0.6.0
 
 * New Language: Bengali (bn), Greek (el)
+* [Better error messages shown to users when attempting to chat without a confirmed email](https://github.com/NodeBB/NodeBB/issues/2531)
+* [`post.move` filter](https://github.com/NodeBB/NodeBB/issues/2522)
+* [NodeBB won't crash when errors are present in a plugins's `plugin.json` file](https://github.com/NodeBB/NodeBB/issues/2512)
+* [IP tracking per post](https://github.com/NodeBB/NodeBB/issues/2498)
+* [Ability to bind to a unix domain socket](https://github.com/NodeBB/NodeBB/issues/2497)
+* [Timestamp in topics with no posts are now clickable](https://github.com/NodeBB/NodeBB/issues/2494)
+* [User search via IP address](https://github.com/NodeBB/NodeBB/issues/2491)
+* [Better cache expiry for developers](https://github.com/NodeBB/NodeBB/issues/2478)
+* [404 Not Found page will tell you what page was not found](https://github.com/NodeBB/NodeBB/issues/2477)
 * [Update to socket.io 1.x](https://github.com/NodeBB/NodeBB/issues/2473)
 * [RSS feed for user's topics](https://github.com/NodeBB/NodeBB/issues/2538)
 * [Ability to track IP per post](https://github.com/NodeBB/NodeBB/issues/2498)
@@ -40,8 +81,6 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 * Various bug fixes & performance improvements
 
 For a full list of issues for this milestone see https://github.com/NodeBB/NodeBB/issues?page=6&q=milestone%3A0.6.0+is%3Aclosed
-
-## Version History
 
 ### 0.5.3
 
