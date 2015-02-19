@@ -222,6 +222,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/modules.js#L84)
 [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/modules.js#L94)
 [filter:composer.help](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/modules.js#L96)
+[filter:composer.formatting](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/modules.js#L118)
 
 ## socket.io/posts
 
@@ -348,8 +349,8 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/composer
 
-[action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L318)
-[action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L472)
+[action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L326)
+[action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L480)
 
 ## client/account/topics
 
@@ -376,5 +377,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Feb 2015 21:45:58 GMT**
-**Total Hooks: 155**
+**This page was generated on Thu, 19 Feb 2015 21:51:20 GMT**
+**Total Hooks: 156**
