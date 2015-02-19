@@ -10,7 +10,7 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 * [Ability to resent account activation email from ACP](https://github.com/NodeBB/NodeBB/issues/2640)
 * [New route in user profile to see that user's posts](https://github.com/NodeBB/NodeBB/issues/2686)
 * [Ability for group owners to kick group members](https://github.com/NodeBB/NodeBB/issues/2692)
-* [Uploading a bad favicon image type will show a better error now](https://github.com/NodeBB/NodeBB/issues/2733)
+* [ACP: uploading incorrect image filetypes will show a better error now](https://github.com/NodeBB/NodeBB/issues/2733)
 
 ## Version History
 
