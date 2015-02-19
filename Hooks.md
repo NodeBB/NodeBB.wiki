@@ -113,8 +113,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 ## controllers/admin
 
 [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L56)
-[filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L251)
-[filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L254)
+[filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L261)
+[filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L264)
 
 ## controllers/categories
 
@@ -181,7 +181,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 [action:post.delete](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L22)
 [action:post.restore](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L52)
-[action:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L134)
+[action:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L137)
 
 ## posts/summary
 
@@ -376,5 +376,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Feb 2015 20:53:41 GMT**
+**This page was generated on Thu, 19 Feb 2015 20:56:07 GMT**
 **Total Hooks: 155**
