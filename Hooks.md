@@ -19,15 +19,16 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-[filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L229)
-[action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L256)
-[action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L482)
-[action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L520)
-[action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L595)
-[action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L630)
-[action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L674)
-[action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L720)
-[action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L761)
+[filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L210)
+[filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L234)
+[action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L262)
+[action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L488)
+[action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L526)
+[action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L601)
+[action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L636)
+[action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L680)
+[action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L726)
+[action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L767)
 
 ## messaging
 
@@ -375,5 +376,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Feb 2015 17:06:18 GMT**
-**Total Hooks: 154**
+**This page was generated on Thu, 19 Feb 2015 17:23:37 GMT**
+**Total Hooks: 155**
