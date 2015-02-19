@@ -4,12 +4,6 @@ Welcome to the NodeBB Developer Wiki. The vast majority of documentation can be 
 
 Questions and comments? Please visit our community forums at https://community.nodebb.org. Report any issues to this project's [issue tracker](https://github.com/NodeBB/NodeBB/issues).
 
-## Table of Contents
-
-* [[Version History / Roadmap|Version-History-&-Roadmap]]
-* [[Plugin Hooks]]
-* [[Client Side Hooks]]
-
 ----
 
 ## Helping out the NodeBB Project
