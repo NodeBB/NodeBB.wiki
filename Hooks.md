@@ -101,12 +101,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 [filter:category.topics.prepare](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L22)
 [filter:category.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L39)
 
-## controllers/admin
-
-[filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L56)
-[filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L251)
-[filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L254)
-
 ## controllers/accounts
 
 [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L52)
@@ -114,6 +108,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L299)
 [filter:user.settings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L356)
 [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L443)
+
+## controllers/admin
+
+[filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L56)
+[filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L251)
+[filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L254)
 
 ## controllers/categories
 
@@ -375,5 +375,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Feb 2015 16:17:36 GMT**
+**This page was generated on Thu, 19 Feb 2015 17:04:51 GMT**
 **Total Hooks: 154**
