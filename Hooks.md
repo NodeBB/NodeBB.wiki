@@ -122,7 +122,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/index
 
-[filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L109)
+[filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L110)
 
 ## controllers/search
 
@@ -207,10 +207,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## routes/authentication
 
-[filter:auth.init](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L40)
-[action:user.loggedIn](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L180)
-[filter:register.check](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L231)
-[filter:register.complete](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L245)
+[filter:auth.init](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L41)
+[action:user.loggedIn](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L185)
+[filter:register.check](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L236)
+[filter:register.complete](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L250)
 
 ## socket.io/admin
 
@@ -376,5 +376,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Feb 2015 17:23:37 GMT**
+**This page was generated on Thu, 19 Feb 2015 18:24:05 GMT**
 **Total Hooks: 155**
