@@ -159,7 +159,7 @@
 
 [filter:user.settings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L356)
 
-[filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L450)
+[filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L443)
 
 
 ## controllers/admin
@@ -204,9 +204,9 @@
 
 ## controllers/uploads
 
-[filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L81)
+[filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L94)
 
-[filter:uploadFile](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L93)
+[filter:uploadFile](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L106)
 
 
 ## meta/js
@@ -516,4 +516,4 @@
 
 
 **Total Hooks: undefined**
-**This page was generated on Wed, 18 Feb 2015 21:19:30 GMT
+**This page was generated on Thu, 19 Feb 2015 02:09:41 GMT
