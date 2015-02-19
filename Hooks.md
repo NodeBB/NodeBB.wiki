@@ -141,8 +141,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/uploads
 
-[filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L94)
-[filter:uploadFile](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L106)
+[filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L95)
+[filter:uploadFile](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L107)
 
 ## meta/js
 
@@ -376,5 +376,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Feb 2015 21:11:21 GMT**
+**This page was generated on Thu, 19 Feb 2015 21:37:53 GMT**
 **Total Hooks: 155**
