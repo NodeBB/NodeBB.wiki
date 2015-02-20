@@ -29,6 +29,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L680)
 [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L726)
 [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L767)
+[filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L854)
 
 ## messaging
 
@@ -377,5 +378,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 20 Feb 2015 17:36:49 GMT**
-**Total Hooks: 156**
+**This page was generated on Fri, 20 Feb 2015 19:20:45 GMT**
+**Total Hooks: 157**
