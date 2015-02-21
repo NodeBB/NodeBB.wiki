@@ -206,6 +206,17 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 [filter:privileges.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L44)
 [filter:privileges.topics.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L93)
 
+## rewards/admin
+
+[filter:rewards.conditions](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L71)
+[filter:rewards.conditionals](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L74)
+[filter:rewards.rewards](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L77)
+
+## rewards/index
+
+[filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L106)
+[action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L115)
+
 ## routes/authentication
 
 [filter:auth.init](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L41)
@@ -215,8 +226,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/admin
 
-[action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L140)
-[action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L167)
+[action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L141)
+[action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L168)
 
 ## socket.io/modules
 
@@ -315,10 +326,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 [action:connected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L31)
 [action:disconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L38)
-[action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L114)
-[action:ajaxify.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L487)
-[action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L517)
-[action:ajaxify.end](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L530)
+[action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L118)
+[action:ajaxify.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L491)
+[action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L521)
+[action:ajaxify.end](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L534)
 
 ## widgets
 
@@ -378,5 +389,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Sat, 21 Feb 2015 00:31:44 GMT**
-**Total Hooks: 157**
+**This page was generated on Sat, 21 Feb 2015 00:32:31 GMT**
+**Total Hooks: 162**
