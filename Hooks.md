@@ -207,9 +207,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## middleware/admin
 
-* [filter:admin.scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/admin.js#L52)
+* [filter:admin.scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/admin.js#L53)
 
-* [filter:admin.header.build](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/admin.js#L65)
+* [filter:admin.header.build](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/admin.js#L66)
 
 ## middleware/middleware
 
@@ -482,5 +482,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 23 Feb 2015 18:39:21 GMT**
+**This page was generated on Mon, 23 Feb 2015 19:05:41 GMT**
 **Total Hooks: 162**
