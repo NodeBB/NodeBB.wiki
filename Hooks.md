@@ -25,21 +25,21 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L262)
 
-* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L488)
+* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L499)
 
-* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L526)
+* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L537)
 
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L601)
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L612)
 
-* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L636)
+* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L647)
 
-* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L680)
+* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L691)
 
-* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L726)
+* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L737)
 
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L767)
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L778)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L854)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L862)
 
 ## messaging
 
@@ -213,7 +213,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## middleware/middleware
 
-* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L222)
+* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L223)
 
 ## plugins/install
 
@@ -482,5 +482,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 23 Feb 2015 20:04:41 GMT**
+**This page was generated on Mon, 23 Feb 2015 20:43:33 GMT**
 **Total Hooks: 162**
