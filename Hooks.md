@@ -169,7 +169,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/index
 
-* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L110)
+* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L111)
 
 ## controllers/search
 
@@ -337,7 +337,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/fork
 
-* [action:post.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L121)
+* [action:post.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L125)
 
 ## topics/tags
 
@@ -484,5 +484,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 24 Feb 2015 17:57:06 GMT**
+**This page was generated on Tue, 24 Feb 2015 18:02:51 GMT**
 **Total Hooks: 163**
