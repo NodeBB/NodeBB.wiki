@@ -19,29 +19,29 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L211)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L223)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L236)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L248)
 
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L264)
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L276)
 
-* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L506)
+* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L518)
 
-* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L544)
+* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L556)
 
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L620)
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L632)
 
-* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L655)
+* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L667)
 
-* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L700)
+* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L712)
 
-* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L746)
+* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L758)
 
-* [action:group.inviteMember](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L786)
+* [action:group.inviteMember](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L798)
 
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L810)
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L822)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L894)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L906)
 
 ## messaging
 
@@ -484,5 +484,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 25 Feb 2015 14:49:07 GMT**
+**This page was generated on Wed, 25 Feb 2015 14:57:30 GMT**
 **Total Hooks: 163**
