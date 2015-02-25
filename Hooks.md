@@ -89,7 +89,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## search
 
-* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L479)
+* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L480)
 
 ## threadTools
 
@@ -105,11 +105,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics
 
-* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L204)
+* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L205)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L244)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L245)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L315)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L316)
 
 ## user
 
@@ -484,5 +484,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 25 Feb 2015 17:26:57 GMT**
+**This page was generated on Wed, 25 Feb 2015 17:43:47 GMT**
 **Total Hooks: 163**
