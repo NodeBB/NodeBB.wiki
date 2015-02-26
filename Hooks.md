@@ -433,13 +433,13 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/category
 
-* [filter:categories.new_topic](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L198)
+* [filter:categories.new_topic](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L193)
 
-* [action:categories.new_topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L240)
+* [action:categories.new_topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L235)
 
-* [action:categories.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L338)
+* [action:categories.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L333)
 
-* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L355)
+* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L350)
 
 ## client/recent
 
@@ -459,7 +459,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L325)
 
-* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L479)
+* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L473)
 
 ## client/account/topics
 
@@ -486,5 +486,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 26 Feb 2015 16:53:28 GMT**
+**This page was generated on Thu, 26 Feb 2015 17:22:58 GMT**
 **Total Hooks: 164**
