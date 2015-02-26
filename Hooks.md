@@ -407,7 +407,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L134)
 
-* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L224)
+* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L226)
 
 ## app
 
@@ -475,7 +475,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/posts
 
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L137)
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L136)
 
 ## modules/composer/preview
 
@@ -486,5 +486,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 25 Feb 2015 23:29:35 GMT**
+**This page was generated on Thu, 26 Feb 2015 00:16:39 GMT**
 **Total Hooks: 164**
