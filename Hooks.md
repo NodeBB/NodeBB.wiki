@@ -171,7 +171,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/categories
 
-* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L336)
+* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L333)
 
 ## controllers/index
 
@@ -494,5 +494,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 27 Feb 2015 23:07:45 GMT**
+**This page was generated on Sat, 28 Feb 2015 04:18:12 GMT**
 **Total Hooks: 167**
