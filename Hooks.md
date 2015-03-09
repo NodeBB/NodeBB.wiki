@@ -133,9 +133,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## widgets
 
-* [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets.js#L38)
+* [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets.js#L37)
 
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets.js#L129)
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets.js#L128)
 
 ## categories/topics
 
@@ -490,5 +490,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 09 Mar 2015 20:08:18 GMT**
+**This page was generated on Mon, 09 Mar 2015 20:15:10 GMT**
 **Total Hooks: 164**
