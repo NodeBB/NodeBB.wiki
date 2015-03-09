@@ -109,7 +109,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L245)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L316)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L324)
 
 ## user
 
@@ -490,5 +490,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 09 Mar 2015 17:15:49 GMT**
+**This page was generated on Mon, 09 Mar 2015 17:54:07 GMT**
 **Total Hooks: 164**
