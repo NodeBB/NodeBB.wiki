@@ -407,17 +407,17 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## ajaxify
 
-* [action:popstate](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L16)
+* [action:popstate](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L18)
 
-* [action:ajaxify.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L63)
+* [action:ajaxify.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L65)
 
-* [action:ajaxify.loadingTemplates](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L105)
+* [action:ajaxify.loadingTemplates](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L107)
 
-* [action:ajaxify.end](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L132)
+* [action:ajaxify.end](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L134)
 
-* [action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L135)
+* [action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L137)
 
-* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L168)
+* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L170)
 
 ## app
 
@@ -461,9 +461,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/composer
 
-* [action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L334)
+* [action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L339)
 
-* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L482)
+* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L487)
 
 ## client/account/topics
 
@@ -490,5 +490,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 09 Mar 2015 16:17:34 GMT**
+**This page was generated on Mon, 09 Mar 2015 16:30:36 GMT**
 **Total Hooks: 164**
