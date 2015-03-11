@@ -447,7 +447,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/recent
 
-* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/recent.js#L120)
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/recent.js#L131)
 
 ## client/topic
 
@@ -490,5 +490,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 11 Mar 2015 15:24:50 GMT**
+**This page was generated on Wed, 11 Mar 2015 16:07:10 GMT**
 **Total Hooks: 164**
