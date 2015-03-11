@@ -339,9 +339,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L131)
 
-* [action:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L170)
+* [action:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L171)
 
-* [filter:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L220)
+* [filter:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L221)
+
+* [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L285)
 
 ## topics/delete
 
@@ -490,5 +492,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 11 Mar 2015 19:16:41 GMT**
-**Total Hooks: 164**
+**This page was generated on Wed, 11 Mar 2015 19:56:45 GMT**
+**Total Hooks: 165**
