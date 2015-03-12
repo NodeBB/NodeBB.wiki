@@ -63,15 +63,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## postTools
 
-* [filter:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L37)
+* [filter:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L44)
 
-* [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L84)
+* [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L91)
 
-* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L111)
+* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L119)
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L176)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L191)
 
-* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L184)
+* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L203)
 
 ## posts
 
@@ -303,9 +303,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/admin
 
-* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L156)
+* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L158)
 
-* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L183)
+* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L185)
 
 ## socket.io/modules
 
@@ -492,5 +492,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 12 Mar 2015 18:49:40 GMT**
+**This page was generated on Thu, 12 Mar 2015 19:02:05 GMT**
 **Total Hooks: 165**
