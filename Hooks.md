@@ -107,9 +107,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L205)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L245)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L249)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L324)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L356)
 
 ## user
 
@@ -253,9 +253,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## posts/user
 
-* [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L62)
+* [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L70)
 
-* [filter:posts.modifyUserInfo](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L72)
+* [filter:posts.modifyUserInfo](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L80)
 
 ## privileges/categories
 
@@ -492,5 +492,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 12 Mar 2015 01:56:42 GMT**
+**This page was generated on Thu, 12 Mar 2015 02:47:24 GMT**
 **Total Hooks: 165**
