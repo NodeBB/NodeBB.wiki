@@ -431,7 +431,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## widgets
 
-* [action:widgets.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/widgets.js#L76)
+* [action:widgets.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/widgets.js#L81)
 
 ## client/categories
 
@@ -492,5 +492,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 12 Mar 2015 20:50:55 GMT**
+**This page was generated on Thu, 12 Mar 2015 21:46:58 GMT**
 **Total Hooks: 165**
