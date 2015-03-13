@@ -492,5 +492,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 13 Mar 2015 19:03:50 GMT**
+**This page was generated on Fri, 13 Mar 2015 19:05:49 GMT**
 **Total Hooks: 165**
