@@ -7,7 +7,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## categories
 
-* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L67)
+* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L66)
 
 ## emailer
 
@@ -201,7 +201,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/js
 
-* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L244)
+* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L245)
 
 ## meta/settings
 
@@ -492,5 +492,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 17 Mar 2015 20:17:18 GMT**
+**This page was generated on Tue, 17 Mar 2015 20:18:05 GMT**
 **Total Hooks: 165**
