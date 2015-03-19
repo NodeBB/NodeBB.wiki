@@ -65,13 +65,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L44)
 
-* [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L91)
+* [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L101)
 
-* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L119)
+* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L132)
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L191)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L204)
 
-* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L203)
+* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L216)
 
 ## posts
 
@@ -89,7 +89,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## search
 
-* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L462)
+* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L443)
 
 ## threadTools
 
@@ -101,7 +101,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L142)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L188)
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L190)
 
 ## topics
 
@@ -129,7 +129,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L276)
 
-* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L388)
+* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L400)
 
 ## widgets
 
@@ -235,17 +235,17 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:post.save](https://github.com/NodeBB/NodeBB/blob/master/src/posts/create.js#L57)
 
-* [filter:post.get](https://github.com/NodeBB/NodeBB/blob/master/src/posts/create.js#L83)
+* [filter:post.get](https://github.com/NodeBB/NodeBB/blob/master/src/posts/create.js#L89)
 
-* [action:post.save](https://github.com/NodeBB/NodeBB/blob/master/src/posts/create.js#L87)
+* [action:post.save](https://github.com/NodeBB/NodeBB/blob/master/src/posts/create.js#L93)
 
 ## posts/delete
 
-* [action:post.delete](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L22)
+* [action:post.delete](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L25)
 
-* [action:post.restore](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L52)
+* [action:post.restore](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L59)
 
-* [action:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L137)
+* [action:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L124)
 
 ## posts/summary
 
@@ -492,5 +492,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Mar 2015 16:31:21 GMT**
+**This page was generated on Thu, 19 Mar 2015 16:32:20 GMT**
 **Total Hooks: 165**
