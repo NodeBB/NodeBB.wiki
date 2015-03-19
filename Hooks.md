@@ -409,15 +409,15 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:popstate](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L18)
 
-* [action:ajaxify.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L90)
+* [action:ajaxify.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L88)
 
-* [action:ajaxify.loadingTemplates](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L133)
+* [action:ajaxify.loadingTemplates](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L131)
 
-* [action:ajaxify.end](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L158)
+* [action:ajaxify.end](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L156)
 
-* [action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L161)
+* [action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L159)
 
-* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L194)
+* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L192)
 
 ## app
 
@@ -490,5 +490,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 19 Mar 2015 19:26:07 GMT**
+**This page was generated on Thu, 19 Mar 2015 19:26:44 GMT**
 **Total Hooks: 164**
