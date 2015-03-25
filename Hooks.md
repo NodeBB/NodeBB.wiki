@@ -421,7 +421,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:ajaxify.contentLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L159)
 
-* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L192)
+* [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L196)
 
 ## app
 
@@ -494,5 +494,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 25 Mar 2015 21:41:44 GMT**
+**This page was generated on Wed, 25 Mar 2015 21:51:36 GMT**
 **Total Hooks: 165**
