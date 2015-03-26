@@ -5,13 +5,13 @@
 
 For further information [consult our documentation](https://docs.nodebb.org/en/latest/plugins/create.html) on how to build plugins.
 
-## emailer
-
-* [action:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L57)
-
 ## categories
 
 * [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L66)
+
+## emailer
+
+* [action:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L57)
 
 ## favourites
 
@@ -494,5 +494,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 26 Mar 2015 20:32:46 GMT**
+**This page was generated on Thu, 26 Mar 2015 20:54:07 GMT**
 **Total Hooks: 165**
