@@ -15,7 +15,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## favourites
 
-* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L204)
+* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L206)
 
 ## groups
 
@@ -494,5 +494,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 26 Mar 2015 16:59:33 GMT**
+**This page was generated on Thu, 26 Mar 2015 17:02:27 GMT**
 **Total Hooks: 165**
