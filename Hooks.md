@@ -381,9 +381,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/profile
 
-* [filter:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L19)
+* [filter:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L20)
 
-* [action:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L102)
+* [action:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L103)
 
 ## user/settings
 
@@ -494,5 +494,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 27 Mar 2015 17:30:24 GMT**
+**This page was generated on Fri, 27 Mar 2015 18:02:07 GMT**
 **Total Hooks: 165**
