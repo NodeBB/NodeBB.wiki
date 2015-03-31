@@ -443,17 +443,17 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/category
 
-* [filter:categories.new_topic](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L188)
+* [filter:categories.new_topic](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L184)
 
-* [action:categories.new_topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L231)
+* [action:categories.new_topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L227)
 
-* [action:categories.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L335)
+* [action:categories.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L331)
 
-* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L352)
+* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L348)
 
 ## client/recent
 
-* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/recent.js#L131)
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/recent.js#L120)
 
 ## client/topic
 
@@ -496,5 +496,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 31 Mar 2015 18:10:17 GMT**
+**This page was generated on Tue, 31 Mar 2015 18:19:23 GMT**
 **Total Hooks: 166**
