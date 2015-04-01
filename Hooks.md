@@ -7,7 +7,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## categories
 
-* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L66)
+* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L59)
 
 ## emailer
 
@@ -496,5 +496,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 01 Apr 2015 01:14:47 GMT**
+**This page was generated on Wed, 01 Apr 2015 02:59:47 GMT**
 **Total Hooks: 166**
