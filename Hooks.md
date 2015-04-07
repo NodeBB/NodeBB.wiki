@@ -75,17 +75,17 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## posts
 
-* [filter:post.getPosts](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L61)
+* [filter:post.getPosts](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L59)
 
-* [filter:post.get](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L99)
+* [filter:post.get](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L94)
 
-* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L121)
+* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L116)
 
-* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L140)
+* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L135)
 
-* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L155)
+* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L150)
 
-* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L166)
+* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L161)
 
 ## search
 
@@ -504,5 +504,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 07 Apr 2015 17:45:48 GMT**
+**This page was generated on Tue, 07 Apr 2015 18:15:35 GMT**
 **Total Hooks: 169**
