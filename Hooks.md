@@ -163,11 +163,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:admin.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L164)
 
-* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L284)
+* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L290)
 
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L330)
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L336)
 
-* [filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L333)
+* [filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L339)
 
 ## controllers/api
 
@@ -504,5 +504,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 08 Apr 2015 15:37:00 GMT**
+**This page was generated on Wed, 08 Apr 2015 15:54:37 GMT**
 **Total Hooks: 169**
