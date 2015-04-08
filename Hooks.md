@@ -65,13 +65,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L44)
 
-* [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L101)
+* [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L105)
 
-* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L132)
+* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L136)
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L204)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L208)
 
-* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L216)
+* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L220)
 
 ## posts
 
@@ -504,5 +504,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 07 Apr 2015 22:07:28 GMT**
+**This page was generated on Wed, 08 Apr 2015 00:46:22 GMT**
 **Total Hooks: 169**
