@@ -89,7 +89,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## search
 
-* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L443)
+* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L455)
 
 ## threadTools
 
@@ -504,5 +504,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 09 Apr 2015 21:59:37 GMT**
+**This page was generated on Thu, 09 Apr 2015 22:15:43 GMT**
 **Total Hooks: 169**
