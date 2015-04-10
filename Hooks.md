@@ -67,11 +67,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L105)
 
-* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L136)
+* [action:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L137)
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L208)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L209)
 
-* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L220)
+* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/postTools.js#L221)
 
 ## posts
 
@@ -489,7 +489,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/events
 
-* [action:posts.edited](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/events.js#L115)
+* [action:posts.edited](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/events.js#L118)
 
 ## client/topic/posts
 
@@ -504,5 +504,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 10 Apr 2015 18:24:01 GMT**
+**This page was generated on Fri, 10 Apr 2015 19:01:46 GMT**
 **Total Hooks: 169**
