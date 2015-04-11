@@ -11,6 +11,12 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 * [New route in user profile to see that user's posts](https://github.com/NodeBB/NodeBB/issues/2686)
 * [Ability for group owners to kick group members](https://github.com/NodeBB/NodeBB/issues/2692)
 * [ACP: uploading incorrect image filetypes will show a better error now](https://github.com/NodeBB/NodeBB/issues/2733)
+* Fixed an XSS vulnerability (Exposed via bundled Markdown plugin) that would allow specially crafted links to execute arbitrary javascript (CVE-2015-3296)
+
+### 0.6.2
+* Fixed a regression caused by `connect-mongo` and `mongodb` versions not being locked down ([6858a250c96c6cf757fde2fd2f06bf30fb0fe647](https://github.com/NodeBB/NodeBB/commit/6858a250c96c6cf757fde2fd2f06bf30fb0fe647))
+* Fixed an XSS vulnerability (Exposed via bundled Markdown plugin) that would allow specially crafted links to execute arbitrary javascript (CVE-2015-3296)
+* Various other bug fixes
 
 ## Version History
 
