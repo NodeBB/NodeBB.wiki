@@ -189,7 +189,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/search
 
-* [filter:search.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/search.js#L59)
+* [filter:search.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/search.js#L63)
 
 ## controllers/topics
 
@@ -504,5 +504,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 13 Apr 2015 17:04:56 GMT**
+**This page was generated on Mon, 13 Apr 2015 17:07:27 GMT**
 **Total Hooks: 169**
