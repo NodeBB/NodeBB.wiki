@@ -387,7 +387,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/picture
 
-* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L63)
+* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L65)
 
 ## user/profile
 
@@ -504,5 +504,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 14 Apr 2015 18:16:17 GMT**
+**This page was generated on Tue, 14 Apr 2015 18:27:52 GMT**
 **Total Hooks: 168**
