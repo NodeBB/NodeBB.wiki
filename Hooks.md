@@ -483,6 +483,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L551)
 
+## modules/taskbar
+
+* [filter:taskbar.push](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L53)
+
 ## client/account/topics
 
 * [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/topics.js#L39)
@@ -508,5 +512,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 17 Apr 2015 18:38:10 GMT**
-**Total Hooks: 169**
+**This page was generated on Fri, 17 Apr 2015 18:39:10 GMT**
+**Total Hooks: 170**
