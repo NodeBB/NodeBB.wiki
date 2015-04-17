@@ -479,9 +479,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/composer
 
-* [action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L413)
+* [action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L428)
 
-* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L536)
+* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L551)
 
 ## client/account/topics
 
@@ -508,5 +508,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 17 Apr 2015 17:45:02 GMT**
+**This page was generated on Fri, 17 Apr 2015 18:12:54 GMT**
 **Total Hooks: 169**
