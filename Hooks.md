@@ -81,15 +81,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## threadTools
 
-* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L41)
+* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L42)
 
-* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L43)
+* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L44)
 
-* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L112)
+* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L113)
 
-* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L142)
+* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L143)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L190)
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L191)
 
 ## topics
 
@@ -516,5 +516,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 21 Apr 2015 20:26:35 GMT**
+**This page was generated on Tue, 21 Apr 2015 20:48:49 GMT**
 **Total Hooks: 171**
