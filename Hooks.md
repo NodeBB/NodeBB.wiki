@@ -213,7 +213,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## middleware/middleware
 
-* [action:middleware.authenticate](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L36)
+* [action:middleware.authenticate](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L37)
 
 ## navigation/admin
 
@@ -303,15 +303,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:auth.init](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L53)
 
-* [action:user.loggedIn](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L211)
+* [action:user.loggedIn](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L219)
 
-* [filter:register.check](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L262)
+* [filter:register.check](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L270)
 
-* [filter:register.complete](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L276)
+* [filter:register.complete](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L284)
 
 ## routes/index
 
-* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L177)
+* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L179)
 
 ## socket.io/admin
 
@@ -516,5 +516,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 22 Apr 2015 15:36:40 GMT**
+**This page was generated on Wed, 22 Apr 2015 16:13:25 GMT**
 **Total Hooks: 171**
