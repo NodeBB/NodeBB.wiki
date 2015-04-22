@@ -141,9 +141,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L174)
 
-* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L294)
+* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L320)
 
-* [filter:user.settings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L348)
+* [filter:user.settings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L374)
 
 ## controllers/admin
 
@@ -463,7 +463,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:categories.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L339)
 
-* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L356)
+* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L355)
 
 ## client/recent
 
@@ -493,11 +493,11 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/account/topics
 
-* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/topics.js#L39)
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/topics.js#L41)
 
 ## client/account/watched
 
-* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/watched.js#L37)
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/watched.js#L39)
 
 ## client/topic/events
 
@@ -516,5 +516,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 22 Apr 2015 17:22:25 GMT**
+**This page was generated on Wed, 22 Apr 2015 17:47:51 GMT**
 **Total Hooks: 171**
