@@ -25,23 +25,23 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L295)
 
-* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L547)
+* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L548)
 
-* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L598)
+* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L599)
 
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L680)
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L681)
 
-* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L722)
+* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L723)
 
-* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L767)
+* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L768)
 
-* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L813)
+* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L814)
 
-* [action:group.inviteMember](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L853)
+* [action:group.inviteMember](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L854)
 
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L877)
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L878)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L963)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L964)
 
 ## messaging
 
@@ -518,5 +518,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 04 May 2015 18:03:06 GMT**
+**This page was generated on Mon, 04 May 2015 20:41:08 GMT**
 **Total Hooks: 172**
