@@ -413,7 +413,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/search
 
-* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L56)
+* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L40)
 
 ## user/settings
 
@@ -526,5 +526,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 04 May 2015 22:01:58 GMT**
+**This page was generated on Mon, 04 May 2015 22:12:24 GMT**
 **Total Hooks: 174**
