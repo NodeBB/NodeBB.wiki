@@ -171,7 +171,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/index
 
-* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L123)
+* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L122)
 
 ## controllers/search
 
@@ -311,7 +311,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## routes/index
 
-* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L179)
+* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L172)
 
 ## socket.io/admin
 
@@ -530,5 +530,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 13 May 2015 19:50:52 GMT**
+**This page was generated on Wed, 13 May 2015 21:22:55 GMT**
 **Total Hooks: 175**
