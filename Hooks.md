@@ -355,7 +355,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L223)
 
-* [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L287)
+* [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L288)
 
 ## topics/delete
 
@@ -532,5 +532,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 19 May 2015 18:57:24 GMT**
+**This page was generated on Tue, 19 May 2015 19:32:16 GMT**
 **Total Hooks: 176**
