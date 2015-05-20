@@ -381,11 +381,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L60)
 
-* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L143)
+* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L150)
 
 ## user/delete
 
-* [filter:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L97)
+* [filter:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L103)
 
 ## user/email
 
@@ -405,7 +405,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/search
 
-* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L40)
+* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L38)
 
 ## user/settings
 
@@ -532,5 +532,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 20 May 2015 20:36:37 GMT**
+**This page was generated on Wed, 20 May 2015 20:39:14 GMT**
 **Total Hooks: 176**
