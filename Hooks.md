@@ -389,7 +389,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/delete
 
-* [filter:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L103)
+* [filter:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L106)
 
 ## user/email
 
@@ -540,5 +540,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 21 May 2015 18:23:12 GMT**
+**This page was generated on Thu, 21 May 2015 18:52:50 GMT**
 **Total Hooks: 178**
