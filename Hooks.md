@@ -153,9 +153,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:admin.category.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L139)
 
-* [filter:admin.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L164)
+* [filter:admin.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L160)
 
-* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L331)
+* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin.js#L327)
 
 ## controllers/api
 
@@ -540,5 +540,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 21 May 2015 17:35:55 GMT**
+**This page was generated on Thu, 21 May 2015 18:07:11 GMT**
 **Total Hooks: 178**
