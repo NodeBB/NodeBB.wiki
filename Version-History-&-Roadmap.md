@@ -4,8 +4,18 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ### 0.7.0
 
+* [Navigation panel can now be customised](https://github.com/NodeBB/NodeBB/issues/1481)
+* [Clicking a user's avatar in the notifications dropdown takes you to their profile now](https://github.com/NodeBB/NodeBB/issues/1638)
+* [Better mobile composer compatibility](https://github.com/NodeBB/NodeBB/issues/1642)
+* [New widget: Suggested Topics](https://github.com/NodeBB/NodeBB/issues/1973)
 * [The homepage route can now be set to a different page (e.g. `/recent`, `/unread`)](https://github.com/NodeBB/NodeBB/issues/2002)
+* [Config option added to limit post editing after an arbitrary time limit](https://github.com/NodeBB/NodeBB/issues/2247)
+* [Better flags sorting in admin interface](https://github.com/NodeBB/NodeBB/issues/2267)
+* [Topics can now be posted as locked](https://github.com/NodeBB/NodeBB/issues/2309)
+* [Use of the NodeBB Package Manager to populate the plugins list](https://github.com/NodeBB/NodeBB/issues/2438)
 * [When creating a new post, you are sent to that post](https://github.com/NodeBB/NodeBB/issues/2634)
+* [Better category administration interface](https://github.com/NodeBB/NodeBB/issues/2463)
+* [OP now has a limited set of extra privileges pertaining to his post/topic](https://github.com/NodeBB/NodeBB/issues/2515)
 * [Tags' character limit enforced on client-side as well as server-side](https://github.com/NodeBB/NodeBB/issues/2639)
 * [Ability to resent account activation email from ACP](https://github.com/NodeBB/NodeBB/issues/2640)
 * [New route in user profile to see that user's posts](https://github.com/NodeBB/NodeBB/issues/2686)
