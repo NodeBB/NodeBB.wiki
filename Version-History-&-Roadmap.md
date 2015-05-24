@@ -2,7 +2,7 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
-### 0.7.1/0.1.0
+### 0.7.1/1.0.0
 
 * *TBD*
 
