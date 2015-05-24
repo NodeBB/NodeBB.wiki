@@ -2,6 +2,12 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
+### 0.7.1/0.1.0
+
+* *TBD*
+
+## Version History
+
 ### 0.7.0
 
 * [Navigation panel can now be customised](https://github.com/NodeBB/NodeBB/issues/1481)
@@ -16,14 +22,27 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 * [When creating a new post, you are sent to that post](https://github.com/NodeBB/NodeBB/issues/2634)
 * [Better category administration interface](https://github.com/NodeBB/NodeBB/issues/2463)
 * [OP now has a limited set of extra privileges pertaining to his post/topic](https://github.com/NodeBB/NodeBB/issues/2515)
+* [Plugin authors can now include entire directories for CSS/LESS](https://github.com/NodeBB/NodeBB/issues/2593)
+* [Login via username can be disabled](https://github.com/NodeBB/NodeBB/issues/2618)
 * [Tags' character limit enforced on client-side as well as server-side](https://github.com/NodeBB/NodeBB/issues/2639)
 * [Ability to resent account activation email from ACP](https://github.com/NodeBB/NodeBB/issues/2640)
+* [Integration with Mandrill emailer plugin to allow reply-by-email](https://github.com/NodeBB/NodeBB/issues/2652)
 * [New route in user profile to see that user's posts](https://github.com/NodeBB/NodeBB/issues/2686)
 * [Ability for group owners to kick group members](https://github.com/NodeBB/NodeBB/issues/2692)
+* [New interface for handling of category privileges](https://github.com/NodeBB/NodeBB/issues/2695)
 * [ACP: uploading incorrect image filetypes will show a better error now](https://github.com/NodeBB/NodeBB/issues/2733)
+* [Composer formatting toolbar is no longer hard-coded and can be extended by plugins](https://github.com/NodeBB/NodeBB/issues/2743)
+* [Plugins can now be re-ordered to change their execution order](https://github.com/NodeBB/NodeBB/issues/2749)
+* [Basic rewards integration](https://github.com/NodeBB/NodeBB/issues/2751)
+* [Changed the handling of read/unread notifications in the drop down menu](https://github.com/NodeBB/NodeBB/issues/2772)
+* [Plugins can now override the local login strategy to utilise alternative processing for received username/password](https://github.com/NodeBB/NodeBB/issues/2806)
+* [Ability to create a new topic from the Recent Posts page](https://github.com/NodeBB/NodeBB/issues/2850)
+* [Added password expiry controls so that a password security policy can be put into place if desired](https://github.com/NodeBB/NodeBB/issues/2891)
+* [Post previews on the home page now show posts from subcategories as well](https://github.com/NodeBB/NodeBB/issues/2886)
+* [Removed reputation thresholds system](https://github.com/NodeBB/NodeBB/issues/2904)
+* [The posts list in a user's profile is now paginated](https://github.com/NodeBB/NodeBB/issues/3038)
+* [Web Installer](https://github.com/NodeBB/NodeBB/issues/3082)
 * Fixed an XSS vulnerability (Exposed via bundled Markdown plugin) that would allow specially crafted links to execute arbitrary javascript (CVE-2015-3296)
-
-## Version History
 
 ### 0.6.2
 * Fixed a regression caused by `connect-mongo` and `mongodb` versions not being locked down ([6858a250c96c6cf757fde2fd2f06bf30fb0fe647](https://github.com/NodeBB/NodeBB/commit/6858a250c96c6cf757fde2fd2f06bf30fb0fe647))
