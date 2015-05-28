@@ -21,9 +21,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L171)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L167)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L194)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L190)
 
 * [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L238)
 
@@ -548,5 +548,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 28 May 2015 19:16:04 GMT**
+**This page was generated on Thu, 28 May 2015 19:27:24 GMT**
 **Total Hooks: 178**
