@@ -27,7 +27,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L238)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L357)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L356)
 
 ## messaging
 
@@ -548,5 +548,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 28 May 2015 19:27:24 GMT**
+**This page was generated on Thu, 28 May 2015 19:51:29 GMT**
 **Total Hooks: 178**
