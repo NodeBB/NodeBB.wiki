@@ -21,13 +21,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L254)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L235)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L279)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L260)
 
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L315)
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L296)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L434)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L415)
 
 ## messaging
 
@@ -548,5 +548,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 28 May 2015 16:17:05 GMT**
+**This page was generated on Thu, 28 May 2015 17:24:52 GMT**
 **Total Hooks: 178**
