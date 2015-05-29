@@ -385,7 +385,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/teaser
 
-* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L74)
+* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L77)
 
 ## user/create
 
@@ -408,10 +408,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 ## user/follow
 
 * [filter:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/user/follow.js#L75)
-
-## user/picture
-
-* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L65)
 
 ## user/profile
 
@@ -440,6 +436,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L37)
 
 * [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L128)
+
+## user/picture
+
+* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L65)
 
 ## controllers/admin/uploads
 
@@ -548,5 +548,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Thu, 28 May 2015 20:12:52 GMT**
+**This page was generated on Fri, 29 May 2015 04:02:32 GMT**
 **Total Hooks: 178**
