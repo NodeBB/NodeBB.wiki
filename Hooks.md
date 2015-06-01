@@ -181,7 +181,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups/create
 
-* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L61)
+* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L59)
 
 ## groups/delete
 
@@ -548,5 +548,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 01 Jun 2015 18:04:29 GMT**
+**This page was generated on Mon, 01 Jun 2015 19:38:30 GMT**
 **Total Hooks: 178**
