@@ -189,13 +189,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups/membership
 
-* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L33)
+* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L34)
 
-* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L80)
+* [action:group.requestMembership](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L81)
 
-* [action:group.inviteMember](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L120)
+* [action:group.inviteMember](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L121)
 
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L144)
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L146)
 
 ## groups/update
 
@@ -548,5 +548,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 02 Jun 2015 21:10:05 GMT**
+**This page was generated on Tue, 02 Jun 2015 21:12:00 GMT**
 **Total Hooks: 178**
