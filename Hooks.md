@@ -21,13 +21,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L167)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L180)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L190)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L203)
 
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L238)
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L251)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L357)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L370)
 
 ## messaging
 
@@ -181,7 +181,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups/create
 
-* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L58)
+* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L64)
 
 ## groups/delete
 
@@ -199,9 +199,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups/update
 
-* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L56)
+* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L57)
 
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L200)
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L226)
 
 ## meta/js
 
@@ -548,5 +548,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Tue, 02 Jun 2015 19:56:47 GMT**
+**This page was generated on Tue, 02 Jun 2015 20:19:45 GMT**
 **Total Hooks: 178**
