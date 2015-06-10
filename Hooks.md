@@ -525,9 +525,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/composer
 
-* [action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L427)
+* [action:composer.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L428)
 
-* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L558)
+* [action:composer.*](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer.js#L559)
 
 ## modules/taskbar
 
@@ -556,5 +556,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Wed, 10 Jun 2015 19:49:12 GMT**
+**This page was generated on Wed, 10 Jun 2015 19:56:54 GMT**
 **Total Hooks: 180**
