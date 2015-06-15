@@ -205,7 +205,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L63)
 
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L232)
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L249)
 
 ## meta/js
 
@@ -556,5 +556,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Mon, 15 Jun 2015 20:03:53 GMT**
+**This page was generated on Mon, 15 Jun 2015 20:55:43 GMT**
 **Total Hooks: 180**
