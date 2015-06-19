@@ -119,6 +119,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L41)
 
+* [action:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L57)
+
 ## categories/topics
 
 * [filter:category.topics.prepare](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L22)
@@ -128,6 +130,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 ## categories/update
 
 * [filter:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L19)
+
+* [action:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L27)
 
 ## controllers/accounts
 
@@ -564,5 +568,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Fri, 19 Jun 2015 19:30:48 GMT**
-**Total Hooks: 182**
+**This page was generated on Fri, 19 Jun 2015 19:39:39 GMT**
+**Total Hooks: 184**
