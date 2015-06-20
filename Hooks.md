@@ -211,8 +211,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L34)
 
-* [action:group.inviteMember](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L117)
-
 * [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L141)
 
 ## groups/update
@@ -568,5 +566,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L31)
 
 
-**This page was generated on Sat, 20 Jun 2015 05:25:47 GMT**
-**Total Hooks: 184**
+**This page was generated on Sat, 20 Jun 2015 05:26:56 GMT**
+**Total Hooks: 183**
