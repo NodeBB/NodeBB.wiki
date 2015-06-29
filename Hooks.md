@@ -323,9 +323,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## rewards/index
 
-* [filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L110)
+* [filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L114)
 
-* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L119)
+* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L123)
 
 ## routes/authentication
 
@@ -566,5 +566,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:tag.added](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/composer/tags.js#L32)
 
 
-**This page was generated on Mon, 29 Jun 2015 19:32:53 GMT**
+**This page was generated on Mon, 29 Jun 2015 20:58:55 GMT**
 **Total Hooks: 183**
