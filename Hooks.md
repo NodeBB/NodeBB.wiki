@@ -93,23 +93,23 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L138)
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L141)
 
-* [action:user.online](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L169)
+* [action:user.online](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L172)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L181)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L184)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L194)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L197)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L207)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L210)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L219)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L222)
 
-* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L248)
+* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L251)
 
-* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L281)
+* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L284)
 
-* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L397)
+* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L400)
 
 ## webserver
 
@@ -556,5 +556,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L168)
 
 
-**This page was generated on Mon, 06 Jul 2015 18:34:02 GMT**
+**This page was generated on Mon, 06 Jul 2015 19:04:45 GMT**
 **Total Hooks: 181**
