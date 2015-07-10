@@ -79,9 +79,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L113)
 
-* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L143)
+* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L148)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L191)
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L197)
 
 ## topics
 
@@ -389,7 +389,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/teaser
 
-* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L77)
+* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L82)
 
 ## user/create
 
@@ -556,5 +556,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L168)
 
 
-**This page was generated on Fri, 10 Jul 2015 19:39:10 GMT**
+**This page was generated on Fri, 10 Jul 2015 20:43:39 GMT**
 **Total Hooks: 181**
