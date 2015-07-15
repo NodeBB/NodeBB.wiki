@@ -21,13 +21,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L158)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L168)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L182)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L193)
 
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L268)
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L279)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L400)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L411)
 
 ## image
 
@@ -211,7 +211,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L34)
 
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L141)
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L147)
 
 ## groups/update
 
@@ -556,5 +556,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L168)
 
 
-**This page was generated on Wed, 15 Jul 2015 19:12:07 GMT**
+**This page was generated on Wed, 15 Jul 2015 21:01:09 GMT**
 **Total Hooks: 181**
