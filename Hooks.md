@@ -131,7 +131,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L25)
 
-* [action:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L34)
+* [action:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L38)
 
 ## controllers/accounts
 
@@ -556,5 +556,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L168)
 
 
-**This page was generated on Thu, 16 Jul 2015 18:07:47 GMT**
+**This page was generated on Thu, 16 Jul 2015 19:56:41 GMT**
 **Total Hooks: 181**
