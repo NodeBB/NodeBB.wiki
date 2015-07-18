@@ -351,7 +351,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts.js#L192)
 
-* [action:post.flag](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts.js#L553)
+* [action:post.flag](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts.js#L555)
 
 ## socket.io/topics
 
@@ -560,5 +560,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L168)
 
 
-**This page was generated on Sat, 18 Jul 2015 18:02:11 GMT**
+**This page was generated on Sat, 18 Jul 2015 18:03:40 GMT**
 **Total Hooks: 183**
