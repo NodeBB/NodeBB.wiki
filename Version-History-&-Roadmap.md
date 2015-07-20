@@ -4,7 +4,27 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ### 0.7.1/1.0.0
 
-* *TBD*
+* [Added a pre-initialisation hook for plugins to use](https://github.com/NodeBB/NodeBB/issues/2105)
+* [User's "last online" metric is updated if they make a new post](https://github.com/NodeBB/NodeBB/issues/3147)
+* [Sped up groups and groups searching performance when a large number of groups is present](https://github.com/NodeBB/NodeBB/issues/3036)
+* [If no emailer or search plugin is installed, a helpful tooltip is now present](https://github.com/NodeBB/NodeBB/issues/2769)
+* [You can now click "Accept All" in groups' member management pages to accept all pending members](https://github.com/NodeBB/NodeBB/issues/3130)
+* [Added option to allow guests to search for users](https://github.com/NodeBB/NodeBB/issues/3240)
+* [Added pagination to `/groups`](https://github.com/NodeBB/NodeBB/issues/3170)
+* [Added option to disable post deletion](https://github.com/NodeBB/NodeBB/issues/3255)
+* [Admins can now see ban/delete user on user profile pages](https://github.com/NodeBB/NodeBB/issues/3258)
+* [Added registration queue functionality](https://github.com/NodeBB/NodeBB/issues/1306)
+    * [Also #2638](https://github.com/NodeBB/NodeBB/issues/2638)
+    * [and #3271](https://github.com/NodeBB/NodeBB/issues/3271)
+* [Ability to search users by group](https://github.com/NodeBB/NodeBB/issues/2605)
+* [Moved the composer out into its own plugin](https://github.com/NodeBB/NodeBB/issues/3288)
+* [Made NodeBB dependency requirements tougher -- if a package is out of date, NodeBB will now refuse to start](https://github.com/NodeBB/NodeBB/issues/3303)
+* [Teasers can now be customised to show OP instead of the last reply](https://github.com/NodeBB/NodeBB/issues/3311)
+* [Added "User Map" page to see who is browsing where](https://github.com/NodeBB/NodeBB/issues/3039)
+* [Ability to invite users to groups](https://github.com/NodeBB/NodeBB/issues/2811)
+* [Ability to specify a parent category immediately on category creation](https://github.com/NodeBB/NodeBB/issues/2820)
+
+For a full list of issues for this milestone see https://github.com/NodeBB/NodeBB/issues?q=is%3Aissue+milestone%3A0.7.1+is%3Aclosed
 
 ## Version History
 
