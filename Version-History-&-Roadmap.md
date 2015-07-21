@@ -2,7 +2,13 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
-### 0.7.1/1.0.0
+### 0.7.2
+
+* *TBD*
+
+## Version History / Release Notes
+
+### 0.7.1
 
 * [Added a pre-initialisation hook for plugins to use](https://github.com/NodeBB/NodeBB/issues/2105)
 * [User's "last online" metric is updated if they make a new post](https://github.com/NodeBB/NodeBB/issues/3147)
@@ -26,8 +32,6 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 * [SSO Plugins can now specify where to send users after sign in is complete](https://github.com/NodeBB/NodeBB/pull/3283) (c/o [@APXEOLOG](github.com/APXEOLOG))
 
 For a full list of issues for this milestone see https://github.com/NodeBB/NodeBB/issues?q=is%3Aissue+milestone%3A0.7.1+is%3Aclosed
-
-## Version History
 
 ### 0.7.0
 
