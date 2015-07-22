@@ -85,11 +85,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics
 
-* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L206)
+* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L207)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L241)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L242)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L360)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L361)
 
 ## user
 
@@ -576,5 +576,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Tue, 21 Jul 2015 19:26:41 GMT**
+**This page was generated on Wed, 22 Jul 2015 00:23:14 GMT**
 **Total Hooks: 188**
