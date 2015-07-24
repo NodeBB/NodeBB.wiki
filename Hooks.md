@@ -499,11 +499,11 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L125)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L476)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L479)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L485)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L488)
 
-* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L549)
+* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L552)
 
 ## widgets
 
@@ -543,7 +543,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/chat
 
-* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L281)
+* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L327)
 
 ## modules/settings
 
@@ -553,7 +553,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [filter:taskbar.push](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L56)
 
-* [action:taskbar.pushed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L122)
+* [action:taskbar.toggleNew](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L82)
+
+* [action:taskbar.pushed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L137)
 
 ## client/account/topics
 
@@ -580,5 +582,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Fri, 24 Jul 2015 18:03:41 GMT**
-**Total Hooks: 189**
+**This page was generated on Fri, 24 Jul 2015 18:25:18 GMT**
+**Total Hooks: 190**
