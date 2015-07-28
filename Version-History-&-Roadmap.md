@@ -2,11 +2,19 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
-### 0.7.2
+### 0.7.3
 
 * *TBD*
 
 ## Version History / Release Notes
+
+### 0.7.2
+
+* [Category Descriptions are now parsed like posts](https://github.com/NodeBB/NodeBB/issues/3209)
+* [Languages can be set on-the-fly via a query parameter, that overrides the user or system setting, temporarily](https://github.com/NodeBB/NodeBB/issues/3352)
+* [Better chat UX with using NodeBB with multiple tabs](https://github.com/NodeBB/NodeBB/issues/3359)
+
+For a full list of issues for this milestone see https://github.com/NodeBB/NodeBB/issues?q=is%3Aissue+milestone%3A0.7.2+is%3Aclosed
 
 ### 0.7.1
 
