@@ -501,11 +501,11 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L125)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L479)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L481)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L488)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L490)
 
-* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L552)
+* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L554)
 
 ## widgets
 
@@ -584,5 +584,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Thu, 30 Jul 2015 18:39:32 GMT**
+**This page was generated on Thu, 30 Jul 2015 19:14:18 GMT**
 **Total Hooks: 191**
