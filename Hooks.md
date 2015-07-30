@@ -239,12 +239,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:parse.title](https://github.com/NodeBB/NodeBB/blob/master/src/meta/title.js#L50)
 
-## navigation/admin
-
-* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L58)
-
-* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L61)
-
 ## middleware/admin
 
 * [filter:admin.scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/admin.js#L71)
@@ -256,6 +250,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [action:middleware.authenticate](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L37)
 
 * [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L54)
+
+## navigation/admin
+
+* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L58)
+
+* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L61)
 
 ## plugins/install
 
@@ -584,5 +584,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Thu, 30 Jul 2015 18:38:45 GMT**
+**This page was generated on Thu, 30 Jul 2015 18:39:32 GMT**
 **Total Hooks: 191**
