@@ -397,7 +397,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/teaser
 
-* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L87)
+* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L83)
 
 ## user/create
 
@@ -586,5 +586,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Fri, 07 Aug 2015 21:25:45 GMT**
+**This page was generated on Fri, 07 Aug 2015 21:56:16 GMT**
 **Total Hooks: 192**
