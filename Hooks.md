@@ -171,11 +171,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/categories
 
-* [filter:recent.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L30)
+* [filter:categories.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L77)
 
-* [filter:categories.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L135)
-
-* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L323)
+* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L265)
 
 ## controllers/helpers
 
@@ -183,7 +181,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/index
 
-* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L127)
+* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L129)
+
+## controllers/recent
+
+* [filter:recent.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/recent.js#L25)
 
 ## controllers/search
 
@@ -586,5 +588,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Mon, 17 Aug 2015 20:26:55 GMT**
+**This page was generated on Mon, 17 Aug 2015 20:38:19 GMT**
 **Total Hooks: 192**
