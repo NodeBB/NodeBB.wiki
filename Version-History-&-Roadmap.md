@@ -2,11 +2,20 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
-### 0.7.3
+### 0.7.4
 
 * *TBD*
 
 ## Version History / Release Notes
+
+### 0.7.3
+
+* New Language: Kinyarwanda (rw)
+    * [Speak Kinyarwanda? Help us translate!](https://www.transifex.com/nodebb/nodebb/language/rw/)
+* [Some javascript libraries that were requesting non-minified versions are now requesting minified versions](https://github.com/NodeBB/NodeBB/issues/3446)
+* [Better IE9 support](https://github.com/NodeBB/NodeBB/issues/3430)
+* [Favicons now work better on subfolder installations](https://github.com/NodeBB/NodeBB/issues/3302)
+* [Site logos now show up in maintenance mode](https://github.com/NodeBB/NodeBB/issues/3389)
 
 ### 0.7.2
 
