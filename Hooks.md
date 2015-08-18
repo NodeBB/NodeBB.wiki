@@ -35,7 +35,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:image.resize](https://github.com/NodeBB/NodeBB/blob/master/src/image.js#L11)
 
-* [filter:image.normalise](https://github.com/NodeBB/NodeBB/blob/master/src/image.js#L33)
+* [filter:image.normalise](https://github.com/NodeBB/NodeBB/blob/master/src/image.js#L37)
 
 ## messaging
 
@@ -590,5 +590,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Tue, 18 Aug 2015 19:01:48 GMT**
+**This page was generated on Tue, 18 Aug 2015 19:17:24 GMT**
 **Total Hooks: 193**
