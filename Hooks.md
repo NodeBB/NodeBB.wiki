@@ -523,7 +523,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## admin/admin
 
-* [action:config.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/admin.js#L40)
+* [action:config.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/admin.js#L42)
 
 ## admin/settings
 
@@ -594,5 +594,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Fri, 21 Aug 2015 21:46:32 GMT**
+**This page was generated on Fri, 21 Aug 2015 22:50:43 GMT**
 **Total Hooks: 195**
