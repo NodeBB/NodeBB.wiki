@@ -527,7 +527,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## admin/settings
 
-* [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/settings.js#L110)
+* [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/settings.js#L114)
 
 ## client/categories
 
@@ -594,5 +594,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Fri, 21 Aug 2015 22:50:43 GMT**
+**This page was generated on Sat, 22 Aug 2015 02:28:26 GMT**
 **Total Hooks: 195**
