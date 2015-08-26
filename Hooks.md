@@ -243,7 +243,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/title
 
-* [filter:parse.title](https://github.com/NodeBB/NodeBB/blob/master/src/meta/title.js#L54)
+* [filter:parse.title](https://github.com/NodeBB/NodeBB/blob/master/src/meta/title.js#L57)
 
 ## middleware/admin
 
@@ -596,5 +596,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Wed, 26 Aug 2015 17:56:49 GMT**
+**This page was generated on Wed, 26 Aug 2015 18:09:42 GMT**
 **Total Hooks: 196**
