@@ -5,21 +5,15 @@
 
 For further information [consult our documentation](https://docs.nodebb.org/en/latest/plugins/create.html) on how to build plugins.
 
+## emailer
+
+* [action:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L71)
+
 ## categories
 
 * [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L59)
 
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L174)
-
-## emailer
-
-* [action:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L71)
-
-## favourites
-
-* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L206)
-
-* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L320)
 
 ## groups
 
@@ -44,6 +38,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/messaging.js#L187)
 
 * [filter:messaging.parse](https://github.com/NodeBB/NodeBB/blob/master/src/messaging.js#L203)
+
+## favourites
+
+* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L206)
+
+* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L320)
 
 ## notifications
 
@@ -129,12 +129,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:category.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L39)
 
-## categories/update
-
-* [filter:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L25)
-
-* [action:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L38)
-
 ## controllers/accounts
 
 * [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L43)
@@ -146,6 +140,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L328)
 
 * [filter:user.settings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L397)
+
+## categories/update
+
+* [filter:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L25)
+
+* [action:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L38)
 
 ## controllers/admin
 
@@ -429,21 +429,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L65)
 
+## user/search
+
+* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L38)
+
 ## user/profile
 
 * [filter:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L21)
 
 * [action:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L112)
-
-## user/search
-
-* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L38)
-
-## user/settings
-
-* [filter:user.getSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L51)
-
-* [action:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L91)
 
 ## widgets/admin
 
@@ -456,6 +450,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L37)
 
 * [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L132)
+
+## user/settings
+
+* [filter:user.getSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L51)
+
+* [action:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L91)
 
 ## controllers/admin/uploads
 
@@ -513,14 +513,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:widgets.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/widgets.js#L85)
 
-## admin/admin
-
-* [action:config.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/admin.js#L42)
-
-## admin/settings
-
-* [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/settings.js#L114)
-
 ## client/categories
 
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/categories.js#L57)
@@ -544,6 +536,14 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L43)
 
 * [action:topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L65)
+
+## admin/settings
+
+* [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/settings.js#L114)
+
+## admin/admin
+
+* [action:config.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/admin.js#L42)
 
 ## modules/chat
 
@@ -569,6 +569,12 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:posts.edited](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/events.js#L129)
 
+## client/topic/posts
+
+* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L140)
+
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
+
 ## client/topic/postTools
 
 * [action:composer.post.edit](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L111)
@@ -579,12 +585,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.addQuote](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L178)
 
-## client/topic/posts
 
-* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L140)
-
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
-
-
-**This page was generated on Fri, 28 Aug 2015 21:44:15 GMT**
+**This page was generated on Sat, 29 Aug 2015 20:57:50 GMT**
 **Total Hooks: 193**
