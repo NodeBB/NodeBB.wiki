@@ -137,15 +137,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/accounts
 
-* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L44)
+* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L48)
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L157)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L161)
 
-* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L182)
+* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L186)
 
-* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L329)
+* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L333)
 
-* [filter:user.settings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L398)
+* [filter:user.settings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts.js#L405)
 
 ## controllers/admin
 
@@ -586,5 +586,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Sun, 30 Aug 2015 19:17:01 GMT**
+**This page was generated on Sun, 30 Aug 2015 20:05:10 GMT**
 **Total Hooks: 193**
