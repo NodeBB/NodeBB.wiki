@@ -207,7 +207,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups/create
 
-* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L62)
+* [filter:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L42)
+
+* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L68)
 
 ## groups/delete
 
@@ -592,5 +594,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Thu, 10 Sep 2015 05:31:14 GMT**
-**Total Hooks: 195**
+**This page was generated on Thu, 10 Sep 2015 14:43:58 GMT**
+**Total Hooks: 196**
