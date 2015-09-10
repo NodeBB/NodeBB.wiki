@@ -245,6 +245,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:meta.getLinkTags](https://github.com/NodeBB/NodeBB/blob/master/src/meta/tags.js#L48)
 
+## navigation/admin
+
+* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L58)
+
+* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L61)
+
 ## middleware/admin
 
 * [filter:admin.scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/admin.js#L71)
@@ -260,12 +266,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:middleware.buildHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L184)
 
 * [filter:middleware.renderHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L299)
-
-## navigation/admin
-
-* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L58)
-
-* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L61)
 
 ## plugins/install
 
@@ -355,9 +355,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/admin
 
-* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L159)
+* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L155)
 
-* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L186)
+* [action:config.set](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin.js#L182)
 
 ## socket.io/posts
 
@@ -594,5 +594,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
 
 
-**This page was generated on Thu, 10 Sep 2015 14:51:38 GMT**
+**This page was generated on Thu, 10 Sep 2015 19:06:22 GMT**
 **Total Hooks: 196**
