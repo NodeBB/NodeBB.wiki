@@ -229,7 +229,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/js
 
-* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L243)
+* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L238)
 
 ## meta/settings
 
@@ -515,7 +515,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L525)
 
-* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L593)
+* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L588)
 
 ## widgets
 
@@ -594,5 +594,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L171)
 
 
-**This page was generated on Fri, 11 Sep 2015 20:13:18 GMT**
+**This page was generated on Fri, 11 Sep 2015 20:18:45 GMT**
 **Total Hooks: 196**
