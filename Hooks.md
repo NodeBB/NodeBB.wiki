@@ -589,10 +589,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/posts
 
-* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L140)
+* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L141)
 
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L170)
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L171)
 
 
-**This page was generated on Fri, 11 Sep 2015 18:38:15 GMT**
+**This page was generated on Fri, 11 Sep 2015 18:48:58 GMT**
 **Total Hooks: 196**
