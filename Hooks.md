@@ -357,7 +357,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## routes/index
 
-* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L169)
+* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L168)
 
 ## socket.io/admin
 
@@ -602,5 +602,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Mon, 14 Sep 2015 19:11:20 GMT**
+**This page was generated on Mon, 14 Sep 2015 19:29:42 GMT**
 **Total Hooks: 199**
