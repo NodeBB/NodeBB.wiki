@@ -23,13 +23,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L168)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L172)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L193)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L197)
 
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L283)
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L287)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L414)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L418)
 
 ## image
 
@@ -602,5 +602,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Mon, 14 Sep 2015 19:10:36 GMT**
+**This page was generated on Mon, 14 Sep 2015 19:11:20 GMT**
 **Total Hooks: 199**
