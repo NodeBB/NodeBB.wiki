@@ -585,7 +585,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/events
 
-* [action:posts.edited](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/events.js#L129)
+* [action:posts.edited](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/events.js#L131)
 
 ## client/topic/postTools
 
@@ -604,5 +604,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Tue, 15 Sep 2015 02:29:07 GMT**
+**This page was generated on Tue, 15 Sep 2015 02:41:27 GMT**
 **Total Hooks: 200**
