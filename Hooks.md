@@ -77,15 +77,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## threadTools
 
-* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L42)
+* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L51)
 
-* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L44)
+* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L53)
 
-* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L113)
+* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L145)
 
-* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L148)
+* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L193)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L201)
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/threadTools.js#L246)
 
 ## topics
 
@@ -331,9 +331,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## privileges/topics
 
-* [filter:privileges.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L46)
+* [filter:privileges.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L47)
 
-* [filter:privileges.topics.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L117)
+* [filter:privileges.topics.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L118)
 
 ## rewards/admin
 
@@ -606,5 +606,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Tue, 15 Sep 2015 21:19:18 GMT**
+**This page was generated on Tue, 15 Sep 2015 22:21:33 GMT**
 **Total Hooks: 200**
