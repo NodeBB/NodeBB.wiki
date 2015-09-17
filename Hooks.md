@@ -389,7 +389,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/fork
 
-* [action:post.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L135)
+* [action:post.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L133)
 
 ## topics/tags
 
@@ -606,5 +606,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Thu, 17 Sep 2015 19:12:38 GMT**
+**This page was generated on Thu, 17 Sep 2015 19:13:21 GMT**
 **Total Hooks: 200**
