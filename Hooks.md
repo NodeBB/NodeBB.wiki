@@ -471,7 +471,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L37)
 
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L132)
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L134)
 
 ## controllers/admin/categories
 
@@ -606,5 +606,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Wed, 16 Sep 2015 23:25:18 GMT**
+**This page was generated on Thu, 17 Sep 2015 00:50:54 GMT**
 **Total Hooks: 200**
