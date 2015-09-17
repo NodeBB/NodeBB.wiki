@@ -73,7 +73,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## search
 
-* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L461)
+* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L462)
 
 ## topics
 
@@ -169,7 +169,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/search
 
-* [filter:search.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/search.js#L58)
+* [filter:search.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/search.js#L57)
 
 ## controllers/topics
 
@@ -608,5 +608,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Thu, 17 Sep 2015 21:49:30 GMT**
+**This page was generated on Thu, 17 Sep 2015 23:03:19 GMT**
 **Total Hooks: 200**
