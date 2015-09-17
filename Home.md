@@ -13,7 +13,7 @@ NodeBB is an open source project, and will forever remain free. Here's a number 
 * [Like and share our content on Facebook](http://www.facebook.com/NodeBB)
 * [Follow us on Twitter](http://www.twitter.com/NodeBB) and perhaps tweet `#NodeBB is most awesome forum software @NodeBB`
 * Update this wiki! ;) We need everything from development/design tutorials to user friendly how-to guides.
-* Tell everybody about NodeBB, including your grandma and her cats.
+* Tell everybody about NodeBB, including your grandparents and their cats.
 * [Submit a pull request, or two, or three..](http://www.github.com/designcreateplay/NodeBB)
 * Build a new theme
 * Write a plugin
