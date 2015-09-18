@@ -217,7 +217,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/js
 
-* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L238)
+* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L239)
 
 ## meta/settings
 
@@ -519,17 +519,19 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## app
 
-* [action:connected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L31)
+* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L80)
 
-* [action:disconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L38)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L418)
 
-* [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L125)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L430)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L517)
+## sockets
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L529)
+* [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L52)
 
-* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L592)
+* [action:connected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L110)
+
+* [action:disconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L115)
 
 ## widgets
 
@@ -608,5 +610,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Fri, 18 Sep 2015 13:42:23 GMT**
+**This page was generated on Fri, 18 Sep 2015 14:58:44 GMT**
 **Total Hooks: 200**
