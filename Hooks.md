@@ -13,9 +13,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## emailer
 
-* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L113)
+* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L113)
 
-* [action:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L116)
+* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L116)
 
 ## favourites
 
@@ -610,5 +610,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Tue, 22 Sep 2015 21:13:22 GMT**
+**This page was generated on Tue, 22 Sep 2015 21:22:59 GMT**
 **Total Hooks: 200**
