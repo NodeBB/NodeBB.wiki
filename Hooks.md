@@ -183,9 +183,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/uploads
 
-* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L96)
+* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L101)
 
-* [filter:uploadFile](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L108)
+* [filter:uploadFile](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L113)
 
 ## controllers/users
 
@@ -233,9 +233,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/tags
 
-* [filter:meta.getMetaTags](https://github.com/NodeBB/NodeBB/blob/master/src/meta/tags.js#L37)
+* [filter:meta.getMetaTags](https://github.com/NodeBB/NodeBB/blob/master/src/meta/tags.js#L40)
 
-* [filter:meta.getLinkTags](https://github.com/NodeBB/NodeBB/blob/master/src/meta/tags.js#L48)
+* [filter:meta.getLinkTags](https://github.com/NodeBB/NodeBB/blob/master/src/meta/tags.js#L83)
 
 ## middleware/admin
 
@@ -439,9 +439,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/picture
 
-* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L65)
+* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L70)
 
-* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L115)
+* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/user/picture.js#L120)
 
 ## user/profile
 
@@ -485,7 +485,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/admin/uploads
 
-* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/uploads.js#L101)
+* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/uploads.js#L138)
 
 ## socket.io/admin/categories
 
@@ -610,5 +610,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
 
 
-**This page was generated on Thu, 24 Sep 2015 15:38:48 GMT**
+**This page was generated on Thu, 24 Sep 2015 16:04:31 GMT**
 **Total Hooks: 200**
