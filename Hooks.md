@@ -581,9 +581,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic
 
-* [action:topic.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L43)
+* [action:topic.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L44)
 
-* [action:topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L65)
+* [action:topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L80)
 
 ## modules/chat
 
@@ -626,5 +626,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Fri, 25 Sep 2015 21:44:58 GMT**
+**This page was generated on Fri, 25 Sep 2015 22:21:38 GMT**
 **Total Hooks: 201**
