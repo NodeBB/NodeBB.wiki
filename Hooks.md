@@ -19,9 +19,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## favourites
 
-* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L206)
+* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L223)
 
-* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L320)
+* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/favourites.js#L337)
 
 ## groups
 
@@ -620,5 +620,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Fri, 25 Sep 2015 19:09:38 GMT**
+**This page was generated on Fri, 25 Sep 2015 19:30:57 GMT**
 **Total Hooks: 201**
