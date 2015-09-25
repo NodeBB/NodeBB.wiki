@@ -349,7 +349,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/user
 
-* [action:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user.js#L357)
+* [action:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user.js#L172)
 
 ## topics/create
 
@@ -620,5 +620,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Fri, 25 Sep 2015 19:35:06 GMT**
+**This page was generated on Fri, 25 Sep 2015 19:57:10 GMT**
 **Total Hooks: 201**
