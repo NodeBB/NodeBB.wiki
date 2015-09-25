@@ -177,9 +177,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/topics
 
-* [filter:controllers.topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L131)
+* [filter:controllers.topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L127)
 
-* [filter:topic.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L275)
+* [filter:topic.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L271)
 
 ## controllers/uploads
 
@@ -551,13 +551,13 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/category
 
-* [filter:categories.new_topic](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L186)
+* [filter:categories.new_topic](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L188)
 
-* [action:categories.new_topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L232)
+* [action:categories.new_topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L234)
 
-* [action:categories.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L338)
+* [action:categories.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L343)
 
-* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L354)
+* [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L360)
 
 ## client/recent
 
@@ -605,10 +605,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/posts
 
-* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L152)
+* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L136)
 
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L182)
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Thu, 24 Sep 2015 17:46:11 GMT**
+**This page was generated on Fri, 25 Sep 2015 01:14:54 GMT**
 **Total Hooks: 200**
