@@ -85,23 +85,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L141)
+* [action:user.online](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L68)
 
-* [action:user.online](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L172)
+* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L97)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L184)
-
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L197)
-
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L210)
-
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L222)
-
-* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L251)
-
-* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L284)
-
-* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L400)
+* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L130)
 
 ## webserver
 
@@ -309,6 +297,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:privileges.topics.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L118)
 
+## privileges/users
+
+* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L112)
+
 ## rewards/admin
 
 * [filter:rewards.conditions](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L71)
@@ -400,6 +392,18 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L57)
 
 * [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L138)
+
+## user/data
+
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L121)
+
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L130)
+
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L143)
+
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L156)
+
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L168)
 
 ## user/delete
 
@@ -620,5 +624,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Fri, 25 Sep 2015 20:35:30 GMT**
+**This page was generated on Fri, 25 Sep 2015 21:08:13 GMT**
 **Total Hooks: 201**
