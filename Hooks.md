@@ -7,9 +7,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## categories
 
-* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L59)
-
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L174)
+* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L56)
 
 ## emailer
 
@@ -77,11 +75,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics
 
-* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L209)
+* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L167)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L251)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L209)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L375)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L311)
 
 ## user
 
@@ -100,6 +98,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L43)
 
 * [action:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L60)
+
+## categories/data
+
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/categories/data.js#L56)
 
 ## categories/topics
 
@@ -131,7 +133,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:categories.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L73)
 
-* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L260)
+* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L262)
 
 ## controllers/groups
 
@@ -624,5 +626,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Fri, 25 Sep 2015 21:08:13 GMT**
+**This page was generated on Fri, 25 Sep 2015 21:39:11 GMT**
 **Total Hooks: 201**
