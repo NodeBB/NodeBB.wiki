@@ -71,7 +71,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## search
 
-* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L462)
+* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L458)
 
 ## topics
 
@@ -626,5 +626,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
 
 
-**This page was generated on Sun, 27 Sep 2015 17:42:48 GMT**
+**This page was generated on Sun, 27 Sep 2015 18:56:38 GMT**
 **Total Hooks: 201**
