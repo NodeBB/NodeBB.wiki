@@ -623,8 +623,8 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L137)
 
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Mon, 28 Sep 2015 21:01:47 GMT**
+**This page was generated on Mon, 28 Sep 2015 21:18:16 GMT**
 **Total Hooks: 201**
