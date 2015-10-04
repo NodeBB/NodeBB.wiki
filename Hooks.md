@@ -541,9 +541,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L80)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L421)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L422)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L433)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L434)
 
 ## sockets
 
@@ -626,5 +626,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
 
 
-**This page was generated on Sun, 04 Oct 2015 00:17:41 GMT**
+**This page was generated on Sun, 04 Oct 2015 05:14:02 GMT**
 **Total Hooks: 201**
