@@ -621,10 +621,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/posts
 
-* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L142)
+* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L143)
 
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L162)
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L163)
 
 
-**This page was generated on Mon, 05 Oct 2015 20:36:53 GMT**
+**This page was generated on Mon, 05 Oct 2015 21:01:58 GMT**
 **Total Hooks: 201**
