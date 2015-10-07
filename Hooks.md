@@ -131,9 +131,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/categories
 
-* [filter:categories.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L73)
+* [filter:categories.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L82)
 
-* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L261)
+* [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L270)
 
 ## controllers/groups
 
@@ -628,5 +628,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
 
 
-**This page was generated on Wed, 07 Oct 2015 20:20:33 GMT**
+**This page was generated on Wed, 07 Oct 2015 21:36:40 GMT**
 **Total Hooks: 202**
