@@ -225,7 +225,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:middleware.buildHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L32)
 
-* [filter:middleware.renderHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L145)
+* [filter:middleware.renderHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L134)
 
 ## middleware/middleware
 
@@ -630,5 +630,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
 
 
-**This page was generated on Mon, 12 Oct 2015 03:07:13 GMT**
+**This page was generated on Mon, 12 Oct 2015 03:21:08 GMT**
 **Total Hooks: 202**
