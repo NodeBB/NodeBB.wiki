@@ -203,7 +203,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/settings
 
-* [action:settings.set](https://github.com/NodeBB/NodeBB/blob/master/src/meta/settings.js#L24)
+* [action:settings.set](https://github.com/NodeBB/NodeBB/blob/master/src/meta/settings.js#L27)
 
 ## meta/sounds
 
@@ -630,5 +630,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
 
 
-**This page was generated on Wed, 14 Oct 2015 23:23:04 GMT**
+**This page was generated on Thu, 15 Oct 2015 04:43:16 GMT**
 **Total Hooks: 202**
