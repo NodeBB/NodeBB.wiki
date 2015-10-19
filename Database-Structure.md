@@ -113,14 +113,14 @@ Other keys include
 
 This lets us store all the forum data, now to retrieve it in a sorted fashion we use sorted sets. You can think of sorted sets as indexes. They have two fields `value` and `score`.
 
-Lets look at a sample `users:postcount` sorted set.
+Let's look at a sample `users:postcount` sorted set.
 
 When users are created a hash is created to store their data at `user:<uid>`. After that `postcount` and `uid` gets added to a sorted set called `users:postcount`. `postcount` is used as the score and the `uid` is used as the value. 
 
 This query returns the top posters in the forum.
 
 ```
-> db.objects.find({_key:"users:postcount"}, {_id:0}).sort({score: -1}).pretty()
+> db.objects.find({_key:"users:postcount"}, {_id: 0}).sort({score: -1}).pretty()
 { "_key" : "users:postcount", "value" : "2", "score" : 4121 }
 { "_key" : "users:postcount", "value" : "970", "score" : 2749 }
 { "_key" : "users:postcount", "value" : "3", "score" : 2190 }
@@ -153,3 +153,6 @@ function getTopPosters(start, stop, callback) {
 	], callback);
 }
 ```
+
+The db class provides set of functions to manipulate hashes, sets, sortedsets and lists. You can see all of the source [here](https://github.com/NodeBB/NodeBB/tree/master/src/database/redis). It doesn't matter if you are using mongodb or redis since the interface is the same. For an explanation see [this](https://community.nodebb.org/topic/309/mongodb-support/2) post.
+
