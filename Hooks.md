@@ -335,7 +335,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/helpers
 
-* [filter:sockets.sendNewPostToUids](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/helpers.js#L27)
+* [filter:sockets.sendNewPostToUids](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/helpers.js#L28)
 
 ## socket.io/topics
 
@@ -628,5 +628,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
 
 
-**This page was generated on Mon, 19 Oct 2015 16:48:40 GMT**
+**This page was generated on Mon, 19 Oct 2015 16:59:55 GMT**
 **Total Hooks: 202**
