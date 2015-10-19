@@ -111,4 +111,27 @@ Other keys include
 * `message:<mid>` - chat messages are saved in these objects
 * `notification:<nid>` - notifications are saved in these objects
 
+This lets us store all the forum data, now to retrieve it in a sorted fashion we use sorted sets. You can think of sorted sets as indexes. They have two fields `value` and `score`.
 
+Lets look at a sample `users:postcount` sorted set.
+
+When users are created a hash is created to store their data at `user:<uid>`. After that `postcount` and `uid` gets added to a sorted set called `users:postcount`. `postcount` is used as the score and the `uid` is used as the value. 
+
+This query returns the top posters in the forum.
+
+```
+> db.objects.find({_key:"users:postcount"}, {_id:0}).sort({score: -1}).pretty()
+{ "_key" : "users:postcount", "value" : "2", "score" : 4121 }
+{ "_key" : "users:postcount", "value" : "970", "score" : 2749 }
+{ "_key" : "users:postcount", "value" : "3", "score" : 2190 }
+{ "_key" : "users:postcount", "value" : "1", "score" : 1707 }
+{ "_key" : "users:postcount", "value" : "598", "score" : 769 }
+{ "_key" : "users:postcount", "value" : "11", "score" : 733 }
+{ "_key" : "users:postcount", "value" : "477", "score" : 546 }
+{ "_key" : "users:postcount", "value" : "587", "score" : 504 }
+{ "_key" : "users:postcount", "value" : "747", "score" : 467 }
+{ "_key" : "users:postcount", "value" : "302", "score" : 449 }
+...
+```
+
+Here the `value` field is the user id and `score` is their postcount. From the result of this query we can see that user id `2` is the top poster with 4121 posts.
