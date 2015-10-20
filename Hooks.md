@@ -113,10 +113,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L125)
 
-## controllers/api
-
-* [filter:config.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/api.js#L21)
-
 ## controllers/authentication
 
 * [filter:register.check](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L58)
@@ -132,6 +128,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:categories.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L82)
 
 * [filter:category.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/categories.js#L273)
+
+## controllers/api
+
+* [filter:config.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/api.js#L21)
 
 ## controllers/groups
 
@@ -163,41 +163,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:uploadFile](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L113)
 
-## controllers/users
-
-* [filter:users.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/users.js#L232)
-
-## groups/create
-
-* [filter:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L42)
-
-* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L68)
-
-## groups/delete
-
-* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups/delete.js#L19)
-
-## groups/membership
-
-* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L36)
-
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L187)
-
-## groups/ownership
-
-* [action:group.grantOwnership](https://github.com/NodeBB/NodeBB/blob/master/src/groups/ownership.js#L33)
-
-* [action:group.rescindOwnership](https://github.com/NodeBB/NodeBB/blob/master/src/groups/ownership.js#L54)
-
-## groups/update
-
-* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L63)
-
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L247)
-
 ## meta/js
 
 * [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L240)
+
+## controllers/users
+
+* [filter:users.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/users.js#L232)
 
 ## meta/settings
 
@@ -231,11 +203,39 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L49)
 
+## groups/create
+
+* [filter:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L42)
+
+* [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L68)
+
+## groups/delete
+
+* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups/delete.js#L19)
+
+## groups/membership
+
+* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L36)
+
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L187)
+
+## groups/ownership
+
+* [action:group.grantOwnership](https://github.com/NodeBB/NodeBB/blob/master/src/groups/ownership.js#L33)
+
+* [action:group.rescindOwnership](https://github.com/NodeBB/NodeBB/blob/master/src/groups/ownership.js#L54)
+
 ## navigation/admin
 
 * [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L58)
 
 * [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L61)
+
+## groups/update
+
+* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L63)
+
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L247)
 
 ## plugins/install
 
@@ -253,6 +253,16 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:post.save](https://github.com/NodeBB/NodeBB/blob/master/src/posts/create.js#L95)
 
+## posts/parse
+
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L23)
+
+* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L36)
+
+## posts/summary
+
+* [filter:post.getPostSummaryByPids](https://github.com/NodeBB/NodeBB/blob/master/src/posts/summary.js#L104)
+
 ## posts/delete
 
 * [action:post.delete](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L27)
@@ -269,16 +279,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/posts/edit.js#L143)
 
-## posts/parse
-
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L23)
-
-* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L36)
-
-## posts/summary
-
-* [filter:post.getPostSummaryByPids](https://github.com/NodeBB/NodeBB/blob/master/src/posts/summary.js#L104)
-
 ## posts/user
 
 * [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L69)
@@ -293,29 +293,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:privileges.posts.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/posts.js#L89)
 
+## privileges/users
+
+* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L112)
+
 ## privileges/topics
 
 * [filter:privileges.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L47)
 
 * [filter:privileges.topics.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L119)
-
-## privileges/users
-
-* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L112)
-
-## rewards/admin
-
-* [filter:rewards.conditions](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L71)
-
-* [filter:rewards.conditionals](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L74)
-
-* [filter:rewards.rewards](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L77)
-
-## rewards/index
-
-* [filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L114)
-
-* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L123)
 
 ## routes/authentication
 
@@ -367,12 +353,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:post.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L130)
 
-## topics/tags
-
-* [filter:tags.filter](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L21)
-
-* [filter:tags.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L273)
-
 ## topics/teaser
 
 * [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L83)
@@ -388,6 +368,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L192)
 
 * [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L251)
+
+## topics/tags
+
+* [filter:tags.filter](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L21)
+
+* [filter:tags.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L273)
 
 ## user/create
 
@@ -461,6 +447,20 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L134)
 
+## rewards/admin
+
+* [filter:rewards.conditions](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L71)
+
+* [filter:rewards.conditionals](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L74)
+
+* [filter:rewards.rewards](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L77)
+
+## rewards/index
+
+* [filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L114)
+
+* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L123)
+
 ## controllers/accounts/helpers
 
 * [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L39)
@@ -499,13 +499,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:admin.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin/categories.js#L27)
 
-## socket.io/posts/favourites
-
-* [filter:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts/favourites.js#L130)
-
 ## socket.io/posts/flag
 
 * [action:post.flag](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts/flag.js#L89)
+
+## socket.io/posts/favourites
+
+* [filter:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts/favourites.js#L130)
 
 
 # Client Side Hooks
@@ -628,5 +628,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
 
 
-**This page was generated on Mon, 19 Oct 2015 22:47:01 GMT**
+**This page was generated on Tue, 20 Oct 2015 16:44:47 GMT**
 **Total Hooks: 202**
