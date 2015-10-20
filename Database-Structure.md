@@ -1,6 +1,6 @@
 NodeBB stores data using different structures based on redis. These are `hashes`, `sets`, `sortedsets` and `lists`.
 
-A hash is comparable to a javascript object, sets are collections of unique values, sorted sets are same as sets but they have an extra score field that lets the values be sorted and lists are just values with no ordering and they can have duplicates.
+A hash is comparable to a javascript object, sets are collections of unique values, sorted sets are same as sets but they have an extra score field that lets the values be sorted and lists are similar to an array in JS.
 
 For example each user's data is stored in a hash/document with a unique key in the form `user:<uid>` where uid is the unique id of the user.
 
