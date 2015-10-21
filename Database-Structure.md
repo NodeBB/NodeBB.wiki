@@ -154,5 +154,5 @@ function getTopPosters(start, stop, callback) {
 }
 ```
 
-The db class provides set of functions to manipulate hashes, sets, sortedsets and lists. You can see all of the source [here](https://github.com/NodeBB/NodeBB/tree/master/src/database/redis). It doesn't matter if you are using mongodb or redis since the interface is the same. For an explanation see [this](https://community.nodebb.org/topic/309/mongodb-support/2) post.
+The db class provides set of functions to manipulate hashes, sets, sortedsets and lists. You can see all of the source [here](https://github.com/NodeBB/NodeBB/tree/master/src/database/redis). It doesn't matter if you are using mongodb or redis since the interface is the same. For an explanation see [this](https://community.nodebb.org/topic/309/mongodb-support) post.
 
