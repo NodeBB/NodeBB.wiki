@@ -197,7 +197,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/js
 
-* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L240)
+* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/meta/js.js#L255)
 
 ## meta/settings
 
@@ -628,5 +628,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L166)
 
 
-**This page was generated on Tue, 20 Oct 2015 23:34:53 GMT**
+**This page was generated on Wed, 21 Oct 2015 02:54:46 GMT**
 **Total Hooks: 202**
