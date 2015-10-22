@@ -409,9 +409,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/delete
 
-* [static:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L50)
+* [static:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L74)
 
-* [filter:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L114)
+* [filter:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L138)
 
 ## user/digest
 
@@ -628,5 +628,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L166)
 
 
-**This page was generated on Thu, 22 Oct 2015 19:16:45 GMT**
+**This page was generated on Thu, 22 Oct 2015 20:59:38 GMT**
 **Total Hooks: 202**
