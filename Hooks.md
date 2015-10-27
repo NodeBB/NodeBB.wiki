@@ -233,9 +233,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## navigation/admin
 
-* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L69)
+* [filter:header.build](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L66)
 
-* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L72)
+* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L69)
 
 ## plugins/install
 
@@ -632,5 +632,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L166)
 
 
-**This page was generated on Tue, 27 Oct 2015 01:19:27 GMT**
+**This page was generated on Tue, 27 Oct 2015 02:16:18 GMT**
 **Total Hooks: 203**
