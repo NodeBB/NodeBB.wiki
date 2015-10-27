@@ -153,9 +153,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/topics
 
-* [filter:controllers.topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L126)
+* [filter:controllers.topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L124)
 
-* [filter:topic.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L270)
+* [filter:topic.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L268)
 
 ## controllers/uploads
 
@@ -632,5 +632,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L166)
 
 
-**This page was generated on Tue, 27 Oct 2015 19:04:50 GMT**
+**This page was generated on Tue, 27 Oct 2015 21:03:22 GMT**
 **Total Hooks: 203**
