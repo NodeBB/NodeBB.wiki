@@ -287,7 +287,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## privileges/categories
 
-* [filter:privileges.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/categories.js#L176)
+* [filter:privileges.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/categories.js#L181)
 
 ## privileges/posts
 
@@ -632,5 +632,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L166)
 
 
-**This page was generated on Tue, 27 Oct 2015 02:16:18 GMT**
+**This page was generated on Tue, 27 Oct 2015 02:28:36 GMT**
 **Total Hooks: 203**
