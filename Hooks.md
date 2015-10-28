@@ -135,7 +135,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/groups
 
-* [filter:group.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/groups.js#L94)
+* [filter:group.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/groups.js#L93)
 
 ## controllers/index
 
@@ -193,7 +193,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L63)
 
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L261)
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L259)
 
 ## meta/js
 
@@ -632,5 +632,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L166)
 
 
-**This page was generated on Wed, 28 Oct 2015 20:00:31 GMT**
+**This page was generated on Wed, 28 Oct 2015 20:24:07 GMT**
 **Total Hooks: 203**
