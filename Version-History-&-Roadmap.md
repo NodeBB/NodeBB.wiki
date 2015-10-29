@@ -2,11 +2,60 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
-### 0.7.4
+### 0.9.1
 
 * *TBD*
 
 ## Version History / Release Notes
+
+### 0.9.0
+
+* [Better multi-tab handling of chats, other assorted UI fixes](https://github.com/NodeBB/NodeBB/issues/3623)
+    * Also [this](https://github.com/NodeBB/NodeBB/issues/3673)
+* [`GET` routes for accessing certain resources via their id](https://github.com/NodeBB/NodeBB/issues/3631)
+* [Customisable email templates](https://github.com/NodeBB/NodeBB/issues/2183)
+* [Ability to merge SSO logins/accounts, and showing SSO associations on user profile](https://github.com/NodeBB/NodeBB/issues/537)
+* [Removed dependency on imagemagick, in favour of jimp](https://github.com/NodeBB/NodeBB/issues/3639)
+* [`action:email.send` now `filter:email.send`](https://github.com/NodeBB/NodeBB/issues/3644)
+* [Admins can now configure the page title bar layout](https://github.com/NodeBB/NodeBB/issues/3547)
+* [Meta info for a post, if linked, shows proper post data instead of OP](https://github.com/NodeBB/NodeBB/issues/3461)
+* [Many fixes to infinite scrolling](https://github.com/NodeBB/NodeBB/issues/3677)
+    * Also [this](https://github.com/NodeBB/NodeBB/issues/3705)
+* [Added a warning if a reply is requested for a topic older than x days](https://github.com/NodeBB/NodeBB/issues/3693)
+* [A guest with a different language override will no longer register to see everything in English](https://github.com/NodeBB/NodeBB/issues/3690)
+* [Certain user management actions now require a password](https://github.com/NodeBB/NodeBB/issues/1637)
+* [Flagging enhancements](https://github.com/NodeBB/NodeBB/issues/3107)
+* [Better support for apple touch icons or other mobile touch icons](https://github.com/NodeBB/NodeBB/issues/3668)
+* [Gravatar dependency removed from core](https://github.com/NodeBB/NodeBB/issues/3103)
+
+### 0.8.2
+
+* [User join requests now send a notification to the owners](https://github.com/NodeBB/NodeBB/issues/3578)
+* [New hook `filter:group.create`](https://github.com/NodeBB/NodeBB/issues/3583)
+* [Fixed bug where admins weren't actually owners of the administrative group](https://github.com/NodeBB/NodeBB/issues/3469)
+* [Ability to remove uploaded avatar](https://github.com/NodeBB/NodeBB/issues/3458)
+* [Standardised presence/placement of breadcrumbs on all pages](https://github.com/NodeBB/NodeBB/issues/3475)
+* [Added hooks for ownership changes for groups](https://github.com/NodeBB/NodeBB/issues/3592)
+* [Added maximum length for chat](https://github.com/NodeBB/NodeBB/issues/3595)
+* [UI fixes for chat](https://github.com/NodeBB/NodeBB/issues/2427)
+* [Admins can now disable username changing](https://github.com/NodeBB/NodeBB/issues/3585)
+* [Post purging now separate from editing](https://github.com/NodeBB/NodeBB/issues/2330)
+* [Ability to reset a picked skin](https://github.com/NodeBB/NodeBB/issues/3622)
+
+### 0.8.1
+
+* [Default registration confirmation expiry time increased](https://github.com/NodeBB/NodeBB/issues/3510)
+* [Ability to delete site logo](https://github.com/NodeBB/NodeBB/issues/3540)
+
+### 0.8.0
+
+* **New Language!** [Kinyarwanda (rw)](https://github.com/NodeBB/NodeBB/issues/3497)
+* [Updates to subcategory logic to work better with multiple levels](https://github.com/NodeBB/NodeBB/issues/3447)
+* [A `From` value can be set for emails coming from NodeBB](https://github.com/NodeBB/NodeBB/issues/3427)
+* [Approved user registrations will mark the notification as read for other administrators now](https://github.com/NodeBB/NodeBB/issues/3456)
+* [Widget titles can now be localised](https://github.com/NodeBB/NodeBB/issues/3381)
+* [Call the active composer plugin for performing reply actions](https://github.com/NodeBB/NodeBB/issues/3468)
+* [Better page titles](https://github.com/NodeBB/NodeBB/issues/3481)
 
 ### 0.7.3
 
