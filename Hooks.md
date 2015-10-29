@@ -139,9 +139,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/index
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L115)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L116)
 
-* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L135)
+* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L136)
 
 ## controllers/recent
 
@@ -165,7 +165,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/users
 
-* [filter:users.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/users.js#L232)
+* [filter:users.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/users.js#L231)
 
 ## groups/create
 
@@ -325,7 +325,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## routes/index
 
-* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L142)
+* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/routes/index.js#L145)
 
 ## socket.io/admin
 
@@ -371,7 +371,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:tags.filter](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L23)
 
-* [filter:tags.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L277)
+* [filter:tags.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L276)
 
 ## topics/teaser
 
@@ -391,21 +391,21 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/create
 
-* [filter:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L57)
+* [filter:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L55)
 
-* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L138)
+* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L136)
 
 ## user/data
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L121)
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L125)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L130)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L134)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L143)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L147)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L156)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L160)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L168)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L172)
 
 ## user/delete
 
@@ -549,9 +549,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L82)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L435)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L437)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L447)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L449)
 
 ## sockets
 
@@ -595,7 +595,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/chat
 
-* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L323)
+* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L325)
 
 ## modules/settings
 
@@ -640,5 +640,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Thu, 29 Oct 2015 20:14:20 GMT**
+**This page was generated on Thu, 29 Oct 2015 20:25:28 GMT**
 **Total Hooks: 205**
