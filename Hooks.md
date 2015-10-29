@@ -467,13 +467,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:auth.list](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L46)
 
-* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L128)
+* [filter:user.profileLinks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L131)
 
 ## controllers/accounts/profile
 
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L54)
 
-* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L84)
+* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L83)
 
 ## controllers/accounts/settings
 
@@ -640,5 +640,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Thu, 29 Oct 2015 19:48:12 GMT**
+**This page was generated on Thu, 29 Oct 2015 19:58:50 GMT**
 **Total Hooks: 205**
