@@ -23,13 +23,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L172)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L169)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L195)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L192)
 
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L285)
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L282)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L416)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L412)
 
 ## image
 
@@ -473,7 +473,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L54)
 
-* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L79)
+* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L84)
 
 ## controllers/accounts/settings
 
@@ -640,5 +640,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Thu, 29 Oct 2015 17:49:19 GMT**
+**This page was generated on Thu, 29 Oct 2015 19:19:25 GMT**
 **Total Hooks: 205**
