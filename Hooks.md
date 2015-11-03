@@ -277,7 +277,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## posts/summary
 
-* [filter:post.getPostSummaryByPids](https://github.com/NodeBB/NodeBB/blob/master/src/posts/summary.js#L104)
+* [filter:post.getPostSummaryByPids](https://github.com/NodeBB/NodeBB/blob/master/src/posts/summary.js#L105)
 
 ## posts/user
 
@@ -644,5 +644,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Tue, 03 Nov 2015 19:15:24 GMT**
+**This page was generated on Tue, 03 Nov 2015 19:54:58 GMT**
 **Total Hooks: 206**
