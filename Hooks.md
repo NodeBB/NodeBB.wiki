@@ -437,7 +437,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L21)
 
-* [action:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L115)
+* [action:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L116)
 
 ## user/search
 
@@ -644,5 +644,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Tue, 03 Nov 2015 17:27:15 GMT**
+**This page was generated on Tue, 03 Nov 2015 17:36:24 GMT**
 **Total Hooks: 206**
