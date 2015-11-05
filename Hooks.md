@@ -85,9 +85,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:user.online](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L63)
 
-* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L92)
+* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L95)
 
-* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L122)
+* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L121)
 
 ## webserver
 
@@ -646,5 +646,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Thu, 05 Nov 2015 20:49:41 GMT**
+**This page was generated on Thu, 05 Nov 2015 20:54:10 GMT**
 **Total Hooks: 207**
