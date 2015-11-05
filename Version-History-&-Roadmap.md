@@ -2,12 +2,6 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ## Upcoming Releases / Roadmap
 
-### 0.9.1
-
-* *TBD*
-
-## Version History / Release Notes
-
 ### 0.9.0
 
 * Two new languages: **Galician** and **Slovenian**
@@ -28,6 +22,9 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 * [Flagging enhancements](https://github.com/NodeBB/NodeBB/issues/3107)
 * [Better support for apple touch icons or other mobile touch icons](https://github.com/NodeBB/NodeBB/issues/3668)
 * [Gravatar dependency removed from core](https://github.com/NodeBB/NodeBB/issues/3103)
+* New account profile pages design
+
+## Version History / Release Notes
 
 ### 0.8.2
 
