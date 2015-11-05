@@ -139,9 +139,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/index
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L116)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L121)
 
-* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L136)
+* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L141)
 
 ## controllers/recent
 
@@ -477,7 +477,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/accounts/settings
 
-* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L44)
+* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L64)
+
+* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L94)
 
 ## controllers/admin/categories
 
@@ -644,5 +646,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Thu, 05 Nov 2015 18:47:34 GMT**
-**Total Hooks: 206**
+**This page was generated on Thu, 05 Nov 2015 19:00:22 GMT**
+**Total Hooks: 207**
