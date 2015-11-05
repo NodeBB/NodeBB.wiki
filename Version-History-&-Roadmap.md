@@ -10,6 +10,7 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 
 ### 0.9.0
 
+* Two new languages: **Galician** and **Slovenian**
 * [Better multi-tab handling of chats, other assorted UI fixes](https://github.com/NodeBB/NodeBB/issues/3623)
     * Also [this](https://github.com/NodeBB/NodeBB/issues/3673)
 * [`GET` routes for accessing certain resources via their id](https://github.com/NodeBB/NodeBB/issues/3631)
