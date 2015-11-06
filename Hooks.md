@@ -11,9 +11,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## emailer
 
-* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L112)
+* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L80)
 
-* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L115)
+* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L84)
 
 ## favourites
 
@@ -139,9 +139,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/index
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L121)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L118)
 
-* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L141)
+* [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L138)
 
 ## controllers/recent
 
@@ -415,7 +415,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/digest
 
-* [filter:digest.subscribers](https://github.com/NodeBB/NodeBB/blob/master/src/user/digest.js#L68)
+* [filter:digest.subscribers](https://github.com/NodeBB/NodeBB/blob/master/src/user/digest.js#L64)
 
 ## user/email
 
@@ -487,7 +487,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/admin/dashboard
 
-* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L40)
+* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L33)
 
 ## controllers/admin/homepage
 
@@ -646,5 +646,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Fri, 06 Nov 2015 18:45:54 GMT**
+**This page was generated on Fri, 06 Nov 2015 19:03:15 GMT**
 **Total Hooks: 207**
