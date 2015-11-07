@@ -519,7 +519,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/user/picture
 
-* [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L43)
+* [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L35)
 
 
 # Client Side Hooks
@@ -646,5 +646,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Sat, 07 Nov 2015 15:41:55 GMT**
+**This page was generated on Sat, 07 Nov 2015 16:00:33 GMT**
 **Total Hooks: 207**
