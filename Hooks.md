@@ -397,15 +397,15 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/data
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L129)
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L131)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L138)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L140)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L151)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L153)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L164)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L166)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L176)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L178)
 
 ## user/delete
 
@@ -648,5 +648,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Mon, 09 Nov 2015 19:39:46 GMT**
+**This page was generated on Mon, 09 Nov 2015 19:48:16 GMT**
 **Total Hooks: 208**
