@@ -133,11 +133,6 @@ For a full list of issues for this milestone see https://github.com/NodeBB/NodeB
 * [Web Installer](https://github.com/NodeBB/NodeBB/issues/3082)
 * Fixed an XSS vulnerability (Exposed via bundled Markdown plugin) that would allow specially crafted links to execute arbitrary javascript (CVE-2015-3296)
 
-### 0.6.2
-* Fixed a regression caused by `connect-mongo` and `mongodb` versions not being locked down ([6858a250c96c6cf757fde2fd2f06bf30fb0fe647](https://github.com/NodeBB/NodeBB/commit/6858a250c96c6cf757fde2fd2f06bf30fb0fe647))
-* Fixed an XSS vulnerability (Exposed via bundled Markdown plugin) that would allow specially crafted links to execute arbitrary javascript (CVE-2015-3296)
-* Various other bug fixes
-
 ### 0.6.1
 
 * [Ability to disable public group creation](https://github.com/NodeBB/NodeBB/issues/2700)
@@ -156,7 +151,9 @@ For a full list of issues for this milestone see https://github.com/NodeBB/NodeB
 * [IP Addresses now recorded for event logging](https://github.com/NodeBB/NodeBB/issues/2518)
 * [Introduce new ways to sort a topic's posts](https://github.com/NodeBB/NodeBB/issues/1917)
 * [Groups can now *actually* be mentioned](https://github.com/NodeBB/NodeBB/issues/1331)
-
+* Fixed a regression caused by `connect-mongo` and `mongodb` versions not being locked down ([6858a250c96c6cf757fde2fd2f06bf30fb0fe647](https://github.com/NodeBB/NodeBB/commit/6858a250c96c6cf757fde2fd2f06bf30fb0fe647))
+* Fixed an XSS vulnerability (Exposed via bundled Markdown plugin) that would allow specially crafted links to execute arbitrary javascript (CVE-2015-3296)
+* Various other bug fixes
 
 ### 0.6.0
 
