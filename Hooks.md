@@ -571,7 +571,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## widgets
 
-* [action:widgets.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/widgets.js#L85)
+* [action:widgets.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/widgets.js#L91)
 
 ## admin/settings
 
@@ -648,5 +648,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Tue, 10 Nov 2015 18:18:12 GMT**
+**This page was generated on Tue, 10 Nov 2015 19:40:21 GMT**
 **Total Hooks: 208**
