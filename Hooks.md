@@ -273,7 +273,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L23)
 
-* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L36)
+* [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L39)
 
 ## posts/summary
 
@@ -648,5 +648,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Mon, 16 Nov 2015 21:06:39 GMT**
+**This page was generated on Mon, 16 Nov 2015 21:51:33 GMT**
 **Total Hooks: 208**
