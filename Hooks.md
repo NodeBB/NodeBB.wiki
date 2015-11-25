@@ -443,7 +443,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/search
 
-* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L38)
+* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L37)
 
 ## user/settings
 
@@ -648,5 +648,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Wed, 25 Nov 2015 20:11:11 GMT**
+**This page was generated on Wed, 25 Nov 2015 21:01:06 GMT**
 **Total Hooks: 208**
