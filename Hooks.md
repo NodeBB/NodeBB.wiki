@@ -49,6 +49,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:notification.pushed](https://github.com/NodeBB/NodeBB/blob/master/src/notifications.js#L194)
 
+* [filter:notifications.merge](https://github.com/NodeBB/NodeBB/blob/master/src/notifications.js#L382)
+
 ## plugins
 
 * [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L142)
@@ -343,7 +345,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/user
 
-* [action:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user.js#L167)
+* [action:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user.js#L168)
 
 ## topics/create
 
@@ -515,7 +517,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/posts/flag
 
-* [action:post.flag](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts/flag.js#L93)
+* [action:post.flag](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts/flag.js#L95)
 
 ## socket.io/posts/tools
 
@@ -654,5 +656,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Wed, 16 Dec 2015 15:05:20 GMT**
-**Total Hooks: 210**
+**This page was generated on Wed, 16 Dec 2015 17:15:34 GMT**
+**Total Hooks: 211**
