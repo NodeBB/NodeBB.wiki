@@ -569,9 +569,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L82)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L462)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L458)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L474)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L470)
 
 ## sockets
 
@@ -615,7 +615,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/chat
 
-* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L293)
+* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L294)
 
 ## modules/settings
 
@@ -662,5 +662,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L115)
 
 
-**This page was generated on Wed, 23 Dec 2015 08:11:13 GMT**
+**This page was generated on Wed, 23 Dec 2015 09:27:44 GMT**
 **Total Hooks: 213**
