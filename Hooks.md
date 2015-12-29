@@ -29,7 +29,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L281)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L420)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L419)
 
 ## image
 
@@ -666,5 +666,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L122)
 
 
-**This page was generated on Tue, 29 Dec 2015 09:05:13 GMT**
+**This page was generated on Tue, 29 Dec 2015 09:21:57 GMT**
 **Total Hooks: 214**
