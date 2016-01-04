@@ -235,9 +235,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## middleware/middleware
 
-* [action:middleware.authenticate](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L35)
+* [action:middleware.authenticate](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L36)
 
-* [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L52)
+* [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/middleware.js#L53)
 
 ## navigation/admin
 
@@ -666,5 +666,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L127)
 
 
-**This page was generated on Mon, 04 Jan 2016 20:50:56 GMT**
+**This page was generated on Mon, 04 Jan 2016 21:23:13 GMT**
 **Total Hooks: 214**
