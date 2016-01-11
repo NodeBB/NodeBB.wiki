@@ -23,13 +23,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L167)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L168)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L191)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L192)
 
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L281)
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L282)
 
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L419)
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L421)
 
 ## image
 
@@ -207,9 +207,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups/update
 
-* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L68)
+* [action:group.update](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L63)
 
-* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L287)
+* [action:group.rename](https://github.com/NodeBB/NodeBB/blob/master/src/groups/update.js#L206)
 
 ## messaging/create
 
@@ -678,5 +678,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L127)
 
 
-**This page was generated on Mon, 11 Jan 2016 08:27:44 GMT**
+**This page was generated on Mon, 11 Jan 2016 09:20:35 GMT**
 **Total Hooks: 218**
