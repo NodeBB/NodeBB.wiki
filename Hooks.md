@@ -151,6 +151,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:register.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L148)
 
+* [filter:composer.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L159)
+
 ## controllers/popular
 
 * [filter:popular.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/popular.js#L69)
@@ -619,6 +621,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L277)
 
+## client/compose
+
+* [action:composer.enhance](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/compose.js#L12)
+
 ## client/recent
 
 * [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/recent.js#L120)
@@ -678,5 +684,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L127)
 
 
-**This page was generated on Mon, 11 Jan 2016 17:15:49 GMT**
-**Total Hooks: 218**
+**This page was generated on Mon, 11 Jan 2016 20:16:16 GMT**
+**Total Hooks: 220**
