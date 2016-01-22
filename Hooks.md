@@ -641,7 +641,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/notifications
 
-* [action:notification.updateCount](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/notifications.js#L126)
+* [action:notification.updateCount](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/notifications.js#L129)
 
 ## modules/settings
 
@@ -688,5 +688,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L127)
 
 
-**This page was generated on Fri, 22 Jan 2016 00:24:39 GMT**
+**This page was generated on Fri, 22 Jan 2016 02:26:20 GMT**
 **Total Hooks: 222**
