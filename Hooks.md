@@ -621,6 +621,8 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:categories.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L277)
 
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L337)
+
 ## client/compose
 
 * [action:composer.enhance](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/compose.js#L12)
@@ -688,5 +690,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L127)
 
 
-**This page was generated on Mon, 25 Jan 2016 21:20:01 GMT**
-**Total Hooks: 222**
+**This page was generated on Tue, 26 Jan 2016 09:36:17 GMT**
+**Total Hooks: 223**
