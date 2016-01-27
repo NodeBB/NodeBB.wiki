@@ -57,7 +57,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L143)
 
-* [filter:plugins.clearRequireCache](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L405)
+* [filter:plugins.clearRequireCache](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L401)
 
 ## posts
 
@@ -690,5 +690,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L127)
 
 
-**This page was generated on Wed, 27 Jan 2016 20:35:01 GMT**
+**This page was generated on Wed, 27 Jan 2016 20:41:35 GMT**
 **Total Hooks: 223**
