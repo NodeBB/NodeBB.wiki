@@ -585,11 +585,11 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## app
 
-* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L82)
+* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L84)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L462)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L463)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L474)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L475)
 
 ## sockets
 
@@ -690,5 +690,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Fri, 19 Feb 2016 22:34:39 GMT**
+**This page was generated on Sat, 20 Feb 2016 02:41:23 GMT**
 **Total Hooks: 223**
