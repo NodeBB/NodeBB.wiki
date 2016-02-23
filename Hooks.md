@@ -495,7 +495,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L37)
 
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L134)
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L136)
 
 ## controllers/accounts/helpers
 
@@ -696,5 +696,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Tue, 23 Feb 2016 19:17:31 GMT**
+**This page was generated on Tue, 23 Feb 2016 19:24:33 GMT**
 **Total Hooks: 226**
