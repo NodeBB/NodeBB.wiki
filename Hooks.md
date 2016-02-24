@@ -513,9 +513,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/accounts/settings
 
-* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L59)
+* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L57)
 
-* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L153)
+* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L151)
 
 ## controllers/admin/categories
 
@@ -696,5 +696,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Tue, 23 Feb 2016 23:36:15 GMT**
+**This page was generated on Wed, 24 Feb 2016 07:58:21 GMT**
 **Total Hooks: 226**
