@@ -649,7 +649,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## modules/chat
 
-* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L306)
+* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L287)
 
 ## modules/notifications
 
@@ -700,5 +700,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Thu, 25 Feb 2016 16:11:55 GMT**
+**This page was generated on Thu, 25 Feb 2016 16:21:34 GMT**
 **Total Hooks: 227**
