@@ -77,10 +77,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L413)
 
-## social
-
-* [filter:social.posts](https://github.com/NodeBB/NodeBB/blob/master/src/social.js#L30)
-
 ## topics
 
 * [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L165)
@@ -100,6 +96,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 ## webserver
 
 * [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L102)
+
+## social
+
+* [filter:social.posts](https://github.com/NodeBB/NodeBB/blob/master/src/social.js#L30)
 
 ## categories/create
 
@@ -563,7 +563,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/user/picture
 
-* [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L35)
+* [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L36)
 
 
 # Client Side Hooks
@@ -708,5 +708,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Fri, 26 Feb 2016 18:45:18 GMT**
+**This page was generated on Fri, 26 Feb 2016 19:27:11 GMT**
 **Total Hooks: 229**
