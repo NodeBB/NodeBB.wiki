@@ -699,14 +699,14 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/posts
 
-* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L143)
+* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L144)
 
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L163)
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L164)
 
 ## client/topic/threadTools
 
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Fri, 26 Feb 2016 20:40:43 GMT**
+**This page was generated on Sat, 27 Feb 2016 08:42:01 GMT**
 **Total Hooks: 229**
