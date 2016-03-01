@@ -49,9 +49,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## notifications
 
-* [action:notification.pushed](https://github.com/NodeBB/NodeBB/blob/master/src/notifications.js#L196)
+* [action:notification.pushed](https://github.com/NodeBB/NodeBB/blob/master/src/notifications.js#L227)
 
-* [filter:notifications.merge](https://github.com/NodeBB/NodeBB/blob/master/src/notifications.js#L413)
+* [filter:notifications.merge](https://github.com/NodeBB/NodeBB/blob/master/src/notifications.js#L468)
 
 ## plugins
 
@@ -708,5 +708,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Tue, 01 Mar 2016 20:00:50 GMT**
+**This page was generated on Tue, 01 Mar 2016 21:13:12 GMT**
 **Total Hooks: 229**
