@@ -623,7 +623,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/categories
 
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/categories.js#L57)
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/categories.js#L58)
 
 ## client/category
 
@@ -710,5 +710,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Thu, 03 Mar 2016 12:24:30 GMT**
+**This page was generated on Thu, 03 Mar 2016 13:01:14 GMT**
 **Total Hooks: 230**
