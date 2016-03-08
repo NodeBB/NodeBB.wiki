@@ -123,7 +123,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/api
 
-* [filter:config.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/api.js#L21)
+* [filter:config.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/api.js#L87)
 
 ## controllers/authentication
 
@@ -369,11 +369,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/topics
 
-* [filter:sockets.sendNewPostToUids](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/topics.js#L58)
+* [filter:sockets.sendNewPostToUids](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/topics.js#L57)
 
 ## socket.io/user
 
-* [action:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user.js#L178)
+* [action:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user.js#L179)
 
 ## topics/create
 
@@ -710,5 +710,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Tue, 08 Mar 2016 08:33:29 GMT**
+**This page was generated on Tue, 08 Mar 2016 09:24:27 GMT**
 **Total Hooks: 230**
