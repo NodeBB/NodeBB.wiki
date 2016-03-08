@@ -377,17 +377,17 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/create
 
-* [filter:topic.create](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L56)
+* [filter:topic.create](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L48)
 
-* [action:topic.save](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L86)
+* [action:topic.save](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L78)
 
-* [filter:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L131)
+* [filter:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L123)
 
-* [action:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L176)
+* [action:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L168)
 
-* [filter:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L231)
+* [filter:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L223)
 
-* [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L262)
+* [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L254)
 
 ## topics/delete
 
@@ -710,5 +710,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Tue, 08 Mar 2016 17:30:24 GMT**
+**This page was generated on Tue, 08 Mar 2016 17:45:18 GMT**
 **Total Hooks: 230**
