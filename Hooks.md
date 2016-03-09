@@ -187,7 +187,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/users
 
-* [filter:users.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/users.js#L160)
+* [filter:users.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/users.js#L168)
 
 ## groups/create
 
@@ -710,5 +710,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Tue, 08 Mar 2016 21:07:50 GMT**
+**This page was generated on Wed, 09 Mar 2016 11:19:29 GMT**
 **Total Hooks: 230**
