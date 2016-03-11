@@ -175,6 +175,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:topic.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L289)
 
+## controllers/unread
+
+* [filter:unread.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/unread.js#L54)
+
 ## controllers/uploads
 
 * [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/uploads.js#L90)
@@ -710,5 +714,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Fri, 11 Mar 2016 08:13:09 GMT**
-**Total Hooks: 230**
+**This page was generated on Fri, 11 Mar 2016 08:15:12 GMT**
+**Total Hooks: 231**
