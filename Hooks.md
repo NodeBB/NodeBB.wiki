@@ -147,7 +147,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/groups
 
-* [filter:group.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/groups.js#L93)
+* [filter:group.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/groups.js#L94)
 
 ## controllers/index
 
@@ -714,5 +714,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L132)
 
 
-**This page was generated on Fri, 11 Mar 2016 21:33:43 GMT**
+**This page was generated on Fri, 11 Mar 2016 21:40:03 GMT**
 **Total Hooks: 231**
