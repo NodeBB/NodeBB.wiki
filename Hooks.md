@@ -707,7 +707,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/infinitescroll
 
-* [action:infinitescroll.loadmore](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/infinitescroll.js#L57)
+* [action:infinitescroll.loadmore](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/infinitescroll.js#L59)
 
 ## client/recent
 
@@ -798,5 +798,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L147)
 
 
-**This page was generated on Tue, 17 Jan 2017 15:46:22 GMT**
+**This page was generated on Tue, 17 Jan 2017 19:07:39 GMT**
 **Total Hooks: 262**
