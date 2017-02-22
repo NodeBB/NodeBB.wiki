@@ -539,7 +539,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/accounts/edit
 
-* [filter:user.account.edit](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/edit.js#L42)
+* [filter:user.account.edit](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/edit.js#L48)
 
 ## controllers/accounts/helpers
 
@@ -794,5 +794,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L147)
 
 
-**This page was generated on Wed, 22 Feb 2017 18:28:29 GMT**
+**This page was generated on Wed, 22 Feb 2017 19:53:45 GMT**
 **Total Hooks: 261**
