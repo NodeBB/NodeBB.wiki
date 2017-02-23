@@ -567,7 +567,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/admin/dashboard
 
-* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L33)
+* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L41)
 
 ## controllers/admin/homepage
 
@@ -794,5 +794,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L147)
 
 
-**This page was generated on Thu, 23 Feb 2017 16:54:58 GMT**
+**This page was generated on Thu, 23 Feb 2017 17:15:18 GMT**
 **Total Hooks: 261**
