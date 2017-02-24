@@ -201,7 +201,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L86)
 
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L254)
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/membership.js#L252)
 
 ## groups/ownership
 
@@ -794,5 +794,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L147)
 
 
-**This page was generated on Fri, 24 Feb 2017 09:54:30 GMT**
+**This page was generated on Fri, 24 Feb 2017 12:05:16 GMT**
 **Total Hooks: 261**
