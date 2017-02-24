@@ -103,9 +103,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:nodebb.ready](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L75)
 
-* [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L92)
+* [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L91)
 
-* [filter:hotswap.prepare](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L98)
+* [filter:hotswap.prepare](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L97)
 
 ## test/plugins
 
@@ -794,5 +794,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Fri, 24 Feb 2017 21:33:44 GMT**
+**This page was generated on Fri, 24 Feb 2017 21:37:34 GMT**
 **Total Hooks: 261**
