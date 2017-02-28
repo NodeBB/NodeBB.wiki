@@ -165,11 +165,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L172)
 
-* [filter:register.interstitial](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L204)
+* [filter:register.interstitial](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L206)
 
-* [filter:composer.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L238)
+* [filter:composer.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L236)
 
-* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L357)
+* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L355)
 
 ## controllers/topics
 
@@ -794,5 +794,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Tue, 28 Feb 2017 12:17:07 GMT**
+**This page was generated on Tue, 28 Feb 2017 13:42:25 GMT**
 **Total Hooks: 261**
