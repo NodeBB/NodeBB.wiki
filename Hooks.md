@@ -21,13 +21,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L162)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L140)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L187)
-
-* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L277)
-
-* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L417)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups.js#L168)
 
 ## image
 
@@ -192,6 +188,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L46)
 
 * [action:group.create](https://github.com/NodeBB/NodeBB/blob/master/src/groups/create.js#L72)
+
+## groups/data
+
+* [filter:groups.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups/data.js#L56)
+
+* [action:group.set](https://github.com/NodeBB/NodeBB/blob/master/src/groups/data.js#L88)
 
 ## groups/delete
 
@@ -794,5 +796,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Wed, 01 Mar 2017 18:50:01 GMT**
+**This page was generated on Wed, 01 Mar 2017 19:42:25 GMT**
 **Total Hooks: 261**
