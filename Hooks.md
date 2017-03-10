@@ -411,7 +411,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/delete
 
-* [action:topic.purge](https://github.com/NodeBB/NodeBB/blob/master/src/topics/delete.js#L146)
+* [action:topic.purge](https://github.com/NodeBB/NodeBB/blob/master/src/topics/delete.js#L153)
 
 ## topics/fork
 
@@ -798,5 +798,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Fri, 10 Mar 2017 17:50:23 GMT**
+**This page was generated on Fri, 10 Mar 2017 18:39:45 GMT**
 **Total Hooks: 260**
