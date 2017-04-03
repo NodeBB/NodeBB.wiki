@@ -439,7 +439,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/teaser
 
-* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L97)
+* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L101)
 
 ## topics/thumb
 
@@ -798,5 +798,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Mon, 03 Apr 2017 20:40:16 GMT**
+**This page was generated on Mon, 03 Apr 2017 20:59:22 GMT**
 **Total Hooks: 260**
