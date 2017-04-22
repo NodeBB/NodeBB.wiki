@@ -395,20 +395,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user.js#L204)
 
-## topics/create
-
-* [filter:topic.create](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L51)
-
-* [action:topic.save](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L84)
-
-* [filter:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L131)
-
-* [action:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L180)
-
-* [filter:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L236)
-
-* [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L275)
-
 ## topics/delete
 
 * [action:topic.purge](https://github.com/NodeBB/NodeBB/blob/master/src/topics/delete.js#L157)
@@ -502,6 +488,20 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 ## user/follow
 
 * [filter:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/user/follow.js#L80)
+
+## topics/create
+
+* [filter:topic.create](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L51)
+
+* [action:topic.save](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L84)
+
+* [filter:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L131)
+
+* [action:topic.post](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L180)
+
+* [filter:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L236)
+
+* [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L275)
 
 ## user/online
 
@@ -798,5 +798,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Sat, 22 Apr 2017 04:10:38 GMT**
+**This page was generated on Sat, 22 Apr 2017 04:15:24 GMT**
 **Total Hooks: 260**
