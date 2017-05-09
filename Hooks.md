@@ -641,9 +641,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/user/ban
 
-* [action:user.banned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L34)
+* [action:user.banned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L35)
 
-* [action:user.unbanned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L64)
+* [action:user.unbanned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L65)
 
 ## socket.io/user/picture
 
@@ -830,5 +830,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Tue, 09 May 2017 19:01:10 GMT**
+**This page was generated on Tue, 09 May 2017 19:08:05 GMT**
 **Total Hooks: 273**
