@@ -541,9 +541,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/settings
 
-* [filter:user.getSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L90)
+* [filter:user.getSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L91)
 
-* [action:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L142)
+* [action:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L143)
 
 ## widgets/admin
 
@@ -816,5 +816,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Tue, 09 May 2017 00:56:15 GMT**
+**This page was generated on Tue, 09 May 2017 01:23:53 GMT**
 **Total Hooks: 268**
