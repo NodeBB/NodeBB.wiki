@@ -613,7 +613,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/admin/uploads
 
-* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/uploads.js#L173)
+* [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/uploads.js#L146)
 
 ## controllers/admin/users
 
@@ -830,5 +830,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Wed, 10 May 2017 18:57:10 GMT**
+**This page was generated on Wed, 10 May 2017 19:34:51 GMT**
 **Total Hooks: 273**
