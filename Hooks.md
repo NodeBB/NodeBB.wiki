@@ -471,7 +471,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/teaser
 
-* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L101)
+* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L102)
 
 ## topics/thumb
 
@@ -832,5 +832,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Fri, 12 May 2017 23:51:43 GMT**
+**This page was generated on Sat, 13 May 2017 00:50:13 GMT**
 **Total Hooks: 273**
