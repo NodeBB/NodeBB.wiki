@@ -497,6 +497,8 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:topics.getUnreadTids](https://github.com/NodeBB/NodeBB/blob/master/src/topics/unread.js#L137)
 
+* [action:topics.markAsRead](https://github.com/NodeBB/NodeBB/blob/master/src/topics/unread.js#L270)
+
 ## user/admin
 
 * [filter:user.csvFields](https://github.com/NodeBB/NodeBB/blob/master/src/user/admin.js#L34)
@@ -840,5 +842,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Fri, 19 May 2017 21:14:54 GMT**
-**Total Hooks: 275**
+**This page was generated on Fri, 19 May 2017 22:50:33 GMT**
+**Total Hooks: 276**
