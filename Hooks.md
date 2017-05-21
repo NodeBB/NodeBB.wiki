@@ -543,7 +543,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/follow
 
-* [filter:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/user/follow.js#L80)
+* [filter:user.*](https://github.com/NodeBB/NodeBB/blob/master/src/user/follow.js#L82)
 
 ## user/online
 
@@ -842,5 +842,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Sun, 21 May 2017 01:02:08 GMT**
+**This page was generated on Sun, 21 May 2017 02:30:26 GMT**
 **Total Hooks: 276**
