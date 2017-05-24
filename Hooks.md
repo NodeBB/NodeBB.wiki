@@ -301,7 +301,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## navigation/admin
 
-* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L70)
+* [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L71)
 
 ## plugins/install
 
@@ -842,5 +842,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Wed, 24 May 2017 16:37:05 GMT**
+**This page was generated on Wed, 24 May 2017 17:26:13 GMT**
 **Total Hooks: 276**
