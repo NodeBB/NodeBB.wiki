@@ -215,7 +215,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## groups/delete
 
-* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups/delete.js#L47)
+* [action:group.destroy](https://github.com/NodeBB/NodeBB/blob/master/src/groups/delete.js#L50)
 
 ## groups/membership
 
@@ -267,7 +267,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/templates
 
-* [static:templates.precompile](https://github.com/NodeBB/NodeBB/blob/master/src/meta/templates.js#L51)
+* [static:templates.precompile](https://github.com/NodeBB/NodeBB/blob/master/src/meta/templates.js#L112)
 
 ## middleware/admin
 
@@ -842,5 +842,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Wed, 24 May 2017 19:07:30 GMT**
+**This page was generated on Wed, 24 May 2017 20:13:48 GMT**
 **Total Hooks: 276**
