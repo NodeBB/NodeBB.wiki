@@ -63,7 +63,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## plugins
 
-* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L137)
+* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L126)
 
 ## posts
 
@@ -115,11 +115,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## test/plugins
 
-* [filter:test.hook](https://github.com/NodeBB/NodeBB/blob/master/test/plugins.js#L43)
+* [filter:test.hook](https://github.com/NodeBB/NodeBB/blob/master/test/plugins.js#L42)
 
-* [action:test.hook](https://github.com/NodeBB/NodeBB/blob/master/test/plugins.js#L57)
+* [action:test.hook](https://github.com/NodeBB/NodeBB/blob/master/test/plugins.js#L56)
 
-* [static:test.hook](https://github.com/NodeBB/NodeBB/blob/master/test/plugins.js#L67)
+* [static:test.hook](https://github.com/NodeBB/NodeBB/blob/master/test/plugins.js#L66)
 
 ## categories/create
 
@@ -842,5 +842,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Thu, 25 May 2017 01:18:34 GMT**
+**This page was generated on Thu, 25 May 2017 02:18:33 GMT**
 **Total Hooks: 276**
