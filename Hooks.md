@@ -7,7 +7,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## categories
 
-* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L60)
+* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories.js#L61)
 
 ## emailer
 
@@ -461,7 +461,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/recent
 
-* [filter:topics.updateRecent](https://github.com/NodeBB/NodeBB/blob/master/src/topics/recent.js#L145)
+* [filter:topics.updateRecent](https://github.com/NodeBB/NodeBB/blob/master/src/topics/recent.js#L148)
 
 ## topics/tags
 
@@ -844,5 +844,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Fri, 26 May 2017 20:37:44 GMT**
+**This page was generated on Fri, 26 May 2017 20:56:40 GMT**
 **Total Hooks: 277**
