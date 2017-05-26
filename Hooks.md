@@ -123,11 +123,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## categories/create
 
-* [filter:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L46)
+* [filter:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L50)
 
-* [action:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L75)
+* [action:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L79)
 
-* [filter:categories.copyPrivilegesFrom](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L143)
+* [filter:categories.copyPrivilegesFrom](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L147)
 
 ## categories/delete
 
@@ -842,5 +842,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Fri, 26 May 2017 00:01:22 GMT**
+**This page was generated on Fri, 26 May 2017 00:24:50 GMT**
 **Total Hooks: 276**
