@@ -81,7 +81,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## search
 
-* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L443)
+* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L435)
 
 ## sitemap
 
@@ -844,5 +844,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Sat, 27 May 2017 01:52:17 GMT**
+**This page was generated on Sat, 27 May 2017 02:28:22 GMT**
 **Total Hooks: 277**
