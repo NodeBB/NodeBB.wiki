@@ -21,9 +21,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## flags
 
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L646)
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L644)
 
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L675)
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L673)
 
 ## groups
 
@@ -387,11 +387,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## privileges/users
 
-* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L127)
+* [filter:user.isModerator](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L114)
 
-* [filter:user.canBanUser](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L184)
+* [filter:user.canBanUser](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L171)
 
-* [filter:user.hasBanPrivilege](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L198)
+* [filter:user.hasBanPrivilege](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L185)
 
 ## rewards/admin
 
@@ -844,5 +844,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Sat, 27 May 2017 02:28:22 GMT**
+**This page was generated on Sat, 27 May 2017 03:30:34 GMT**
 **Total Hooks: 277**
