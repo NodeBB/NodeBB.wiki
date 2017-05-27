@@ -63,7 +63,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## plugins
 
-* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L126)
+* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L127)
 
 ## posts
 
@@ -93,11 +93,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics
 
-* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L164)
+* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L165)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L217)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L218)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L325)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L330)
 
 ## user
 
@@ -537,11 +537,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/email
 
-* [filter:user.verify.code](https://github.com/NodeBB/NodeBB/blob/master/src/user/email.js#L49)
+* [filter:user.verify.code](https://github.com/NodeBB/NodeBB/blob/master/src/user/email.js#L50)
 
-* [action:user.verify](https://github.com/NodeBB/NodeBB/blob/master/src/user/email.js#L79)
+* [action:user.verify](https://github.com/NodeBB/NodeBB/blob/master/src/user/email.js#L80)
 
-* [action:user.email.confirmed](https://github.com/NodeBB/NodeBB/blob/master/src/user/email.js#L109)
+* [action:user.email.confirmed](https://github.com/NodeBB/NodeBB/blob/master/src/user/email.js#L110)
 
 ## user/follow
 
@@ -844,5 +844,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Sat, 27 May 2017 04:47:13 GMT**
+**This page was generated on Sat, 27 May 2017 05:44:40 GMT**
 **Total Hooks: 277**
