@@ -519,13 +519,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/data
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L174)
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L178)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L184)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L195)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L199)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L210)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L222)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L233)
 
 ## user/delete
 
@@ -587,7 +587,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/accounts/edit
 
-* [filter:user.account.edit](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/edit.js#L52)
+* [filter:user.account.edit](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/edit.js#L53)
 
 ## controllers/accounts/helpers
 
@@ -844,5 +844,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Sat, 27 May 2017 21:18:58 GMT**
+**This page was generated on Sun, 28 May 2017 03:33:08 GMT**
 **Total Hooks: 277**
