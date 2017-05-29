@@ -21,9 +21,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## flags
 
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L644)
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L645)
 
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L673)
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L674)
 
 ## groups
 
@@ -844,5 +844,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Mon, 29 May 2017 17:26:57 GMT**
+**This page was generated on Mon, 29 May 2017 17:38:25 GMT**
 **Total Hooks: 277**
