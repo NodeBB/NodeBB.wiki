@@ -769,9 +769,9 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic
 
-* [action:topic.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L47)
+* [action:topic.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L45)
 
-* [action:topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L78)
+* [action:topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L76)
 
 ## client/unread
 
@@ -850,5 +850,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Tue, 20 Jun 2017 20:34:47 GMT**
+**This page was generated on Wed, 21 Jun 2017 03:08:27 GMT**
 **Total Hooks: 280**
