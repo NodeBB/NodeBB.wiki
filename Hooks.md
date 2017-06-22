@@ -625,11 +625,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/admin/dashboard
 
-* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L41)
+* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L42)
 
 ## controllers/admin/homepage
 
-* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/homepage.js#L38)
+* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/homepage.js#L31)
 
 ## controllers/admin/uploads
 
@@ -637,7 +637,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/admin/users
 
-* [filter:admin.registrationQueue.customHeaders](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/users.js#L74)
+* [filter:admin.registrationQueue.customHeaders](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/users.js#L76)
 
 ## socket.io/admin/categories
 
@@ -850,5 +850,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Thu, 22 Jun 2017 22:12:46 GMT**
+**This page was generated on Thu, 22 Jun 2017 23:04:00 GMT**
 **Total Hooks: 280**
