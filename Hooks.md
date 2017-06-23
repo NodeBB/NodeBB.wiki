@@ -539,7 +539,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/digest
 
-* [filter:digest.subscribers](https://github.com/NodeBB/NodeBB/blob/master/src/user/digest.js#L76)
+* [filter:digest.subscribers](https://github.com/NodeBB/NodeBB/blob/master/src/user/digest.js#L103)
 
 ## user/email
 
@@ -850,5 +850,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Fri, 23 Jun 2017 14:27:12 GMT**
+**This page was generated on Fri, 23 Jun 2017 15:04:02 GMT**
 **Total Hooks: 280**
