@@ -287,13 +287,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## middleware/header
 
-* [filter:middleware.buildHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L31)
+* [filter:middleware.buildHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L32)
 
-* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L66)
+* [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L67)
 
-* [filter:middleware.renderHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L152)
+* [filter:middleware.renderHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L159)
 
-* [filter:middleware.renderFooter](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L167)
+* [filter:middleware.renderFooter](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L174)
 
 ## middleware/index
 
@@ -850,5 +850,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Mon, 26 Jun 2017 21:07:47 GMT**
+**This page was generated on Mon, 26 Jun 2017 21:28:00 GMT**
 **Total Hooks: 280**
