@@ -527,13 +527,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/data
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L169)
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L173)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L186)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L190)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L201)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L205)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L224)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L228)
 
 ## user/delete
 
@@ -852,5 +852,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Wed, 05 Jul 2017 03:47:22 GMT**
+**This page was generated on Wed, 05 Jul 2017 03:58:03 GMT**
 **Total Hooks: 281**
