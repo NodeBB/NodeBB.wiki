@@ -773,6 +773,8 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:search.getSearchDataFromDOM](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/search.js#L53)
 
+* [action:search.fillOutForm](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/search.js#L123)
+
 ## client/topic
 
 * [action:topic.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L45)
@@ -860,5 +862,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Mon, 10 Jul 2017 19:58:11 GMT**
-**Total Hooks: 283**
+**This page was generated on Mon, 10 Jul 2017 20:34:27 GMT**
+**Total Hooks: 284**
