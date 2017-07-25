@@ -73,7 +73,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## plugins
 
-* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L127)
+* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L131)
 
 ## posts
 
@@ -301,7 +301,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## middleware/index
 
-* [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/index.js#L53)
+* [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/index.js#L44)
 
 ## middleware/render
 
@@ -870,5 +870,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Tue, 25 Jul 2017 15:07:55 GMT**
+**This page was generated on Tue, 25 Jul 2017 16:11:26 GMT**
 **Total Hooks: 287**
