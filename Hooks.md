@@ -103,11 +103,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics
 
-* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L165)
+* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L172)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L218)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L225)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L329)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L336)
 
 ## user
 
@@ -375,9 +375,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## posts/user
 
-* [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L72)
+* [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L75)
 
-* [filter:posts.modifyUserInfo](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L83)
+* [filter:posts.modifyUserInfo](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L86)
 
 ## posts/votes
 
@@ -621,7 +621,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L86)
 
-* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L176)
+* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L179)
 
 ## controllers/admin/categories
 
@@ -870,5 +870,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Wed, 26 Jul 2017 17:40:29 GMT**
+**This page was generated on Wed, 26 Jul 2017 18:33:06 GMT**
 **Total Hooks: 287**
