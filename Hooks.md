@@ -93,7 +93,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:search.inContent](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L92)
 
-* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L439)
+* [filter:search.query](https://github.com/NodeBB/NodeBB/blob/master/src/search.js#L440)
 
 ## sitemap
 
@@ -103,12 +103,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:social.posts](https://github.com/NodeBB/NodeBB/blob/master/src/social.js#L36)
 
-## user
-
-* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L64)
-
-* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L101)
-
 ## topics
 
 * [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L172)
@@ -116,6 +110,12 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L225)
 
 * [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L336)
+
+## user
+
+* [filter:users.addFields](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L64)
+
+* [filter:userlist.get](https://github.com/NodeBB/NodeBB/blob/master/src/user.js#L101)
 
 ## webserver
 
@@ -872,5 +872,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Mon, 31 Jul 2017 19:37:05 GMT**
+**This page was generated on Mon, 31 Jul 2017 20:47:41 GMT**
 **Total Hooks: 288**
