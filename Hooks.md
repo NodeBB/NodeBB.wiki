@@ -77,17 +77,17 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## posts
 
-* [filter:post.getPosts](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L65)
+* [filter:post.getPosts](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L66)
 
-* [filter:post.getPostData](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L100)
+* [filter:post.getPostData](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L101)
 
-* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L127)
+* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L128)
 
-* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L149)
+* [filter:post.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L150)
 
-* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L167)
+* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L168)
 
-* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L180)
+* [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts.js#L181)
 
 ## search
 
@@ -872,5 +872,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Tue, 15 Aug 2017 16:44:24 GMT**
+**This page was generated on Tue, 15 Aug 2017 16:59:44 GMT**
 **Total Hooks: 288**
