@@ -273,7 +273,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## meta/blacklist
 
-* [filter:blacklist.test](https://github.com/NodeBB/NodeBB/blob/master/src/meta/blacklist.js#L66)
+* [filter:blacklist.test](https://github.com/NodeBB/NodeBB/blob/master/src/meta/blacklist.js#L70)
 
 ## meta/settings
 
@@ -876,5 +876,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Tue, 22 Aug 2017 19:23:16 GMT**
+**This page was generated on Tue, 22 Aug 2017 20:56:12 GMT**
 **Total Hooks: 289**
