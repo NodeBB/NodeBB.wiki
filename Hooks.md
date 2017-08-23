@@ -727,11 +727,11 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## sockets
 
-* [action:connected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L46)
+* [action:connected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L48)
 
-* [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L62)
+* [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L64)
 
-* [action:disconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L120)
+* [action:disconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L122)
 
 ## widgets
 
@@ -876,5 +876,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L144)
 
 
-**This page was generated on Wed, 23 Aug 2017 16:49:34 GMT**
+**This page was generated on Wed, 23 Aug 2017 19:11:24 GMT**
 **Total Hooks: 289**
