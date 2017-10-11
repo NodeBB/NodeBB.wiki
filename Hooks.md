@@ -617,7 +617,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L74)
 
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L186)
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L187)
 
 ## controllers/accounts/edit
 
@@ -896,5 +896,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Wed, 11 Oct 2017 16:23:27 GMT**
+**This page was generated on Wed, 11 Oct 2017 20:52:00 GMT**
 **Total Hooks: 298**
