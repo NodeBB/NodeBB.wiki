@@ -603,9 +603,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:user.getSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L96)
 
-* [action:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L148)
+* [action:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L150)
 
-* [filter:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L179)
+* [filter:user.saveSettings](https://github.com/NodeBB/NodeBB/blob/master/src/user/settings.js#L181)
 
 ## widgets/admin
 
@@ -645,9 +645,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/accounts/settings
 
-* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L86)
+* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L84)
 
-* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L179)
+* [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L174)
 
 ## controllers/admin/categories
 
@@ -896,5 +896,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Thu, 12 Oct 2017 16:27:36 GMT**
+**This page was generated on Thu, 12 Oct 2017 17:03:59 GMT**
 **Total Hooks: 298**
