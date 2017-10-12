@@ -107,11 +107,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics
 
-* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L172)
+* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L175)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L227)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L230)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L338)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L341)
 
 ## user
 
@@ -317,9 +317,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:scripts.get](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L69)
 
-* [filter:middleware.renderHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L168)
+* [filter:middleware.renderHeader](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L169)
 
-* [filter:middleware.renderFooter](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L188)
+* [filter:middleware.renderFooter](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L189)
 
 ## middleware/index
 
@@ -397,9 +397,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## posts/user
 
-* [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L75)
+* [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L84)
 
-* [filter:posts.modifyUserInfo](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L86)
+* [filter:posts.modifyUserInfo](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L95)
 
 ## posts/votes
 
@@ -896,5 +896,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Thu, 12 Oct 2017 17:38:32 GMT**
+**This page was generated on Thu, 12 Oct 2017 17:55:07 GMT**
 **Total Hooks: 298**
