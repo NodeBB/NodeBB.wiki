@@ -17,7 +17,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## file
 
-* [filter:file.isFileTypeAllowed](https://github.com/NodeBB/NodeBB/blob/master/src/file.js#L50)
+* [filter:file.isFileTypeAllowed](https://github.com/NodeBB/NodeBB/blob/master/src/file.js#L61)
 
 ## flags
 
@@ -900,5 +900,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Mon, 30 Oct 2017 15:43:32 GMT**
+**This page was generated on Mon, 30 Oct 2017 18:45:53 GMT**
 **Total Hooks: 299**
