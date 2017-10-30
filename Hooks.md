@@ -497,7 +497,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics/recent
 
-* [filter:topics.updateRecent](https://github.com/NodeBB/NodeBB/blob/master/src/topics/recent.js#L148)
+* [filter:topics.updateRecent](https://github.com/NodeBB/NodeBB/blob/master/src/topics/recent.js#L159)
 
 ## topics/tags
 
@@ -529,7 +529,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L196)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L314)
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L318)
 
 ## topics/unread
 
@@ -900,5 +900,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Mon, 30 Oct 2017 19:33:41 GMT**
+**This page was generated on Mon, 30 Oct 2017 21:08:06 GMT**
 **Total Hooks: 299**
