@@ -163,6 +163,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:categories.getPinnedTids](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L181)
 
+## controllers/404
+
+* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/404.js#L15)
+
 ## categories/update
 
 * [filter:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L44)
@@ -170,10 +174,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [action:category.update](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L60)
 
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/categories/update.js#L160)
-
-## controllers/404
-
-* [action:meta.override404](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/404.js#L15)
 
 ## controllers/api
 
@@ -721,6 +721,16 @@ $(window).on('action:ajaxify.end', function(event, data) {
 ```
 
 
+## app
+
+* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L103)
+
+* [action:app.logout](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L109)
+
+* [action:app.loggedOut](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L128)
+
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L575)
+
 ## ajaxify
 
 * [action:popstate](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L34)
@@ -740,16 +750,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:ajaxify.loadingData](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L290)
 
 * [action:ajaxify.dataLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L316)
-
-## app
-
-* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L103)
-
-* [action:app.logout](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L109)
-
-* [action:app.loggedOut](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L128)
-
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L575)
 
 ## sockets
 
@@ -902,5 +902,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Wed, 15 Nov 2017 19:00:57 GMT**
+**This page was generated on Wed, 15 Nov 2017 19:00:59 GMT**
 **Total Hooks: 298**
