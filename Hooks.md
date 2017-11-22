@@ -557,13 +557,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:user.whitelistFields](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L76)
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L188)
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L192)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L205)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L209)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L220)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L224)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L243)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L247)
 
 ## user/delete
 
@@ -904,5 +904,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Wed, 22 Nov 2017 21:04:46 GMT**
+**This page was generated on Wed, 22 Nov 2017 21:26:48 GMT**
 **Total Hooks: 299**
