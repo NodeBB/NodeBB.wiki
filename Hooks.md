@@ -73,7 +73,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## plugins
 
-* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L133)
+* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins.js#L129)
 
 ## posts
 
@@ -904,5 +904,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Tue, 28 Nov 2017 17:06:15 GMT**
+**This page was generated on Tue, 28 Nov 2017 17:42:38 GMT**
 **Total Hooks: 299**
