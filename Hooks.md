@@ -461,7 +461,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/modules
 
-* [filter:messaging.send](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/modules.js#L81)
+* [filter:messaging.send](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/modules.js#L95)
 
 ## socket.io/user
 
@@ -904,5 +904,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Wed, 29 Nov 2017 16:18:52 GMT**
+**This page was generated on Wed, 29 Nov 2017 16:46:50 GMT**
 **Total Hooks: 299**
