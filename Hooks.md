@@ -107,11 +107,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## topics
 
-* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L175)
+* [filter:topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L176)
 
-* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L230)
+* [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L231)
 
-* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L341)
+* [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics.js#L342)
 
 ## user
 
@@ -904,5 +904,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Thu, 30 Nov 2017 17:24:15 GMT**
+**This page was generated on Thu, 30 Nov 2017 17:39:18 GMT**
 **Total Hooks: 299**
