@@ -603,7 +603,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/search
 
-* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L33)
+* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L35)
 
 ## user/settings
 
@@ -904,5 +904,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Thu, 07 Dec 2017 16:06:23 GMT**
+**This page was generated on Thu, 07 Dec 2017 17:15:18 GMT**
 **Total Hooks: 299**
