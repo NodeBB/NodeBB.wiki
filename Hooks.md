@@ -179,7 +179,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/api
 
-* [filter:config.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/api.js#L96)
+* [filter:config.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/api.js#L95)
 
 ## controllers/authentication
 
@@ -910,5 +910,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Fri, 15 Dec 2017 18:24:24 GMT**
+**This page was generated on Fri, 15 Dec 2017 18:31:21 GMT**
 **Total Hooks: 301**
