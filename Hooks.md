@@ -537,7 +537,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L199)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L331)
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L335)
 
 ## topics/unread
 
@@ -914,5 +914,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Mon, 08 Jan 2018 16:13:25 GMT**
+**This page was generated on Mon, 08 Jan 2018 17:03:18 GMT**
 **Total Hooks: 302**
