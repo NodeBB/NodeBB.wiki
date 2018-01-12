@@ -603,9 +603,9 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## user/profile
 
-* [filter:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L30)
+* [filter:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L22)
 
-* [action:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L70)
+* [action:user.updateProfile](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L56)
 
 ## user/search
 
@@ -633,7 +633,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## controllers/accounts/edit
 
-* [filter:user.account.edit](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/edit.js#L53)
+* [filter:user.account.edit](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/edit.js#L56)
 
 ## controllers/accounts/helpers
 
@@ -914,5 +914,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Fri, 12 Jan 2018 21:06:52 GMT**
+**This page was generated on Fri, 12 Jan 2018 22:30:08 GMT**
 **Total Hooks: 302**
