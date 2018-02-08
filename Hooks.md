@@ -27,13 +27,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:flags.list](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L212)
 
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L681)
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L686)
 
-* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L684)
+* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L689)
 
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L714)
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L719)
 
-* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L717)
+* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L722)
 
 ## groups
 
@@ -912,5 +912,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Wed, 07 Feb 2018 23:30:18 GMT**
+**This page was generated on Thu, 08 Feb 2018 01:02:21 GMT**
 **Total Hooks: 302**
