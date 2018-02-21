@@ -121,11 +121,11 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## webserver
 
-* [action:nodebb.ready](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L79)
+* [action:nodebb.ready](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L80)
 
-* [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L96)
+* [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L97)
 
-* [filter:hotswap.prepare](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L102)
+* [filter:hotswap.prepare](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L103)
 
 ## test/plugins
 
@@ -910,5 +910,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L145)
 
 
-**This page was generated on Wed, 21 Feb 2018 17:52:41 GMT**
+**This page was generated on Wed, 21 Feb 2018 19:13:36 GMT**
 **Total Hooks: 301**
