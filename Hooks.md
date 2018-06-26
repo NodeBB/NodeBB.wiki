@@ -341,14 +341,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [filter:navigation.available](https://github.com/NodeBB/NodeBB/blob/master/src/navigation/admin.js#L67)
 
-## plugins/install
-
-* [action:plugin.deactivate](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L70)
-
-* [action:plugin.activate](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L70)
-
-* [action:plugin.*](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L121)
-
 ## posts/bookmarks
 
 * [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/posts/bookmarks.js#L72)
@@ -396,6 +388,14 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L35)
 
 * [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L50)
+
+## plugins/install
+
+* [action:plugin.deactivate](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L70)
+
+* [action:plugin.activate](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L70)
+
+* [action:plugin.*](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L121)
 
 ## posts/queue
 
@@ -930,5 +930,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L147)
 
 
-**This page was generated on Mon, 25 Jun 2018 20:16:15 GMT**
+**This page was generated on Tue, 26 Jun 2018 05:12:47 GMT**
 **Total Hooks: 308**
