@@ -1,6 +1,8 @@
 To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade documentation](https://docs.nodebb.org/en/latest/upgrading/index.html).
 
-## Upcoming Releases / Roadmap
+This page is now outdated, please see our releases page for milstone information: https://github.com/NodeBB/NodeBB/releases
+
+## Version History / Release Notes
 
 ### 0.9.0
 
@@ -23,8 +25,6 @@ To upgrade your NodeBB, please follow the upgrade steps provided in [the upgrade
 * [Better support for apple touch icons or other mobile touch icons](https://github.com/NodeBB/NodeBB/issues/3668)
 * [Gravatar dependency removed from core](https://github.com/NodeBB/NodeBB/issues/3103)
 * New account profile pages design
-
-## Version History / Release Notes
 
 ### 0.8.2
 
