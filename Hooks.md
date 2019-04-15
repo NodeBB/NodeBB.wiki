@@ -869,14 +869,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:taskbar.pushed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L136)
 
-## client/account/edit
-
-* [action:profile.update](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/edit.js#L40)
-
-## client/account/topics
-
-* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/topics.js#L48)
-
 ## client/chats/messages
 
 * [action:chat.sent](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L22)
@@ -929,6 +921,14 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L147)
 
+## client/account/edit
 
-**This page was generated on Mon, 15 Apr 2019 16:54:35 GMT**
+* [action:profile.update](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/edit.js#L40)
+
+## client/account/topics
+
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/topics.js#L48)
+
+
+**This page was generated on Mon, 15 Apr 2019 17:19:37 GMT**
 **Total Hooks: 308**
