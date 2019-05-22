@@ -577,13 +577,13 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L247)
 
-## user/digest
-
-* [filter:digest.subscribers](https://github.com/NodeBB/NodeBB/blob/master/src/user/digest.js#L81)
-
 ## user/delete
 
 * [static:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L60)
+
+## user/digest
+
+* [filter:digest.subscribers](https://github.com/NodeBB/NodeBB/blob/master/src/user/digest.js#L81)
 
 ## user/email
 
@@ -930,5 +930,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L147)
 
 
-**This page was generated on Wed, 22 May 2019 01:34:56 GMT**
+**This page was generated on Wed, 22 May 2019 02:49:04 GMT**
 **Total Hooks: 308**
