@@ -581,10 +581,6 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 * [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L146)
 
-## user/delete
-
-* [static:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L113)
-
 ## user/data
 
 * [filter:user.whitelistFields](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L84)
@@ -594,6 +590,10 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 * [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L277)
 
 * [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L300)
+
+## user/delete
+
+* [static:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/user/delete.js#L113)
 
 ## user/digest
 
@@ -946,5 +946,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Tue, 04 Jun 2019 23:32:25 GMT**
+**This page was generated on Wed, 05 Jun 2019 00:29:55 GMT**
 **Total Hooks: 310**
