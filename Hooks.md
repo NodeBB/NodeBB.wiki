@@ -321,7 +321,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## plugins/index
 
-* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/index.js#L139)
+* [static:app.load](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/index.js#L142)
 
 ## plugins/install
 
@@ -946,5 +946,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Fri, 07 Jun 2019 16:29:56 GMT**
+**This page was generated on Fri, 07 Jun 2019 18:10:51 GMT**
 **Total Hooks: 310**
