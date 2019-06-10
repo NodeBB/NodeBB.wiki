@@ -473,7 +473,7 @@ For further information [consult our documentation](https://docs.nodebb.org/en/l
 
 ## socket.io/index
 
-* [static:sockets.validateSession](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L189)
+* [static:sockets.validateSession](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L200)
 
 ## socket.io/modules
 
@@ -956,5 +956,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Mon, 10 Jun 2019 16:05:32 GMT**
+**This page was generated on Mon, 10 Jun 2019 16:06:31 GMT**
 **Total Hooks: 315**
