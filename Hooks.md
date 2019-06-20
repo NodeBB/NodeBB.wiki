@@ -589,7 +589,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L61)
 
-* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L146)
+* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L145)
 
 ## user/data
 
@@ -960,5 +960,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Wed, 19 Jun 2019 23:42:20 GMT**
+**This page was generated on Thu, 20 Jun 2019 00:01:29 GMT**
 **Total Hooks: 316**
