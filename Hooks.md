@@ -631,7 +631,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## user/notifications
 
-* [filter:user.notifications.getNotifications](https://github.com/NodeBB/NodeBB/blob/master/src/user/notifications.js#L150)
+* [filter:user.notifications.getNotifications](https://github.com/NodeBB/NodeBB/blob/master/src/user/notifications.js#L99)
 
 ## user/online
 
@@ -962,5 +962,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Tue, 16 Jul 2019 15:45:16 GMT**
+**This page was generated on Tue, 16 Jul 2019 16:48:10 GMT**
 **Total Hooks: 317**
