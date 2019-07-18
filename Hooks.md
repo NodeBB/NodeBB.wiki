@@ -219,13 +219,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## groups/index
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups/index.js#L154)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/groups/index.js#L116)
 
-* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups/index.js#L170)
+* [filter:group.get](https://github.com/NodeBB/NodeBB/blob/master/src/groups/index.js#L126)
 
 ## groups/join
 
-* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/join.js#L81)
+* [action:group.join](https://github.com/NodeBB/NodeBB/blob/master/src/groups/join.js#L64)
 
 ## groups/leave
 
@@ -964,5 +964,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Thu, 18 Jul 2019 20:25:13 GMT**
+**This page was generated on Thu, 18 Jul 2019 21:12:14 GMT**
 **Total Hooks: 318**
