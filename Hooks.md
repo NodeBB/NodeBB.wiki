@@ -964,5 +964,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Fri, 19 Jul 2019 16:00:25 GMT**
+**This page was generated on Fri, 19 Jul 2019 16:01:24 GMT**
 **Total Hooks: 318**
