@@ -75,7 +75,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:nodebb.ready](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L100)
 
-* [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L117)
+* [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L119)
 
 ## test/plugins
 
@@ -974,5 +974,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Mon, 22 Jul 2019 15:18:22 GMT**
+**This page was generated on Mon, 22 Jul 2019 16:19:41 GMT**
 **Total Hooks: 323**
