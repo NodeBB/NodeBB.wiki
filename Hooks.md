@@ -571,15 +571,15 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## topics/tools
 
-* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L50)
+* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L49)
 
-* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L52)
+* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L51)
 
-* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L98)
+* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L97)
 
-* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L143)
+* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L142)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L225)
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L222)
 
 ## topics/unread
 
@@ -976,5 +976,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Wed, 24 Jul 2019 01:17:10 GMT**
+**This page was generated on Wed, 24 Jul 2019 01:47:42 GMT**
 **Total Hooks: 324**
