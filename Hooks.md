@@ -363,16 +363,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:post.setFields](https://github.com/NodeBB/NodeBB/blob/master/src/posts/data.js#L55)
 
-## posts/delete
-
-* [filter:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L24)
-
-* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L40)
-
-* [filter:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L51)
-
-* [action:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L61)
-
 ## posts/diffs
 
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/diffs.js#L65)
@@ -396,6 +386,16 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L37)
 
 * [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L47)
+
+## posts/delete
+
+* [filter:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L24)
+
+* [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L40)
+
+* [filter:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L51)
+
+* [action:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L61)
 
 ## posts/queue
 
@@ -513,10 +513,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:topic.reply](https://github.com/NodeBB/NodeBB/blob/master/src/topics/create.js#L184)
 
-## topics/delete
-
-* [action:topic.purge](https://github.com/NodeBB/NodeBB/blob/master/src/topics/delete.js#L114)
-
 ## topics/fork
 
 * [action:topic.fork](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L54)
@@ -532,6 +528,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/index.js#L169)
 
 * [filter:topic.search](https://github.com/NodeBB/NodeBB/blob/master/src/topics/index.js#L265)
+
+## topics/delete
+
+* [action:topic.purge](https://github.com/NodeBB/NodeBB/blob/master/src/topics/delete.js#L114)
 
 ## topics/merge
 
@@ -976,5 +976,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Wed, 24 Jul 2019 02:20:49 GMT**
+**This page was generated on Wed, 24 Jul 2019 03:05:52 GMT**
 **Total Hooks: 324**
