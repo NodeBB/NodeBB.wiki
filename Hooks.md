@@ -673,9 +673,9 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## widgets/admin
 
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/admin.js#L43)
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/admin.js#L42)
 
-* [filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/admin.js#L60)
+* [filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/admin.js#L54)
 
 ## widgets/index
 
@@ -978,5 +978,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Mon, 29 Jul 2019 17:31:41 GMT**
+**This page was generated on Mon, 29 Jul 2019 17:34:48 GMT**
 **Total Hooks: 325**
