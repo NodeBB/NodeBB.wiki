@@ -721,6 +721,14 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L302)
 
+## controllers/admin/categories
+
+* [filter:admin.category.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/categories.js#L47)
+
+## controllers/admin/dashboard
+
+* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L47)
+
 ## controllers/admin/homepage
 
 * [filter:homepage.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/homepage.js#L30)
@@ -737,17 +745,9 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:admin.registrationQueue.customHeaders](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/users.js#L76)
 
-## controllers/admin/categories
-
-* [filter:admin.category.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/categories.js#L47)
-
 ## socket.io/admin/categories
 
 * [filter:admin.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin/categories.js#L27)
-
-## controllers/admin/dashboard
-
-* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L47)
 
 ## socket.io/admin/user
 
@@ -990,5 +990,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Thu, 08 Aug 2019 13:15:57 GMT**
+**This page was generated on Thu, 08 Aug 2019 13:16:45 GMT**
 **Total Hooks: 331**
