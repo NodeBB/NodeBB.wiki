@@ -11,11 +11,11 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## emailer
 
-* [filter:email.params](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L263)
+* [filter:email.params](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L262)
 
-* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L303)
+* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L302)
 
-* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L307)
+* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L306)
 
 ## file
 
@@ -25,15 +25,15 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:flags.getFilters](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L34)
 
-* [filter:flags.get](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L110)
+* [filter:flags.get](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L108)
 
-* [filter:flags.list](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L227)
+* [filter:flags.list](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L223)
 
-* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L712)
+* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L708)
 
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L748)
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L744)
 
-* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L751)
+* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L747)
 
 ## image
 
@@ -990,5 +990,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Tue, 13 Aug 2019 18:36:58 GMT**
+**This page was generated on Tue, 13 Aug 2019 19:12:31 GMT**
 **Total Hooks: 331**
