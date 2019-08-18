@@ -136,21 +136,14 @@ This query returns the top posters in the forum.
 
 Here the `value` field is the user id and `score` is their postcount. From the result of this query we can see that user id `2` is the top poster with 4121 posts.
 
-There are many sorted sets in nodebb that let us display the data, for example posts of a topic are stored in `tid:<tid>:posts` using the post timestamp as score to display the posts sorted by time. Below is a complete javascript function to retrieve the top posters in the forum using the database class in nodebb.
+There are many sorted sets in nodebb that let us display the data, for example posts of a topic are stored in `tid:<tid>:posts` using the post timestamp as score to display the posts sorted by time. Below is a complete javascript function to retrieve the top posters in the forum using the database module in nodebb.
 
 ```
-function getTopPosters(start, stop, callback) {
-	var async = require('async');
-	var db = require('../database');
-	var user = require('../user')
-	async.waterfall([
-		function (next) {
-			db.getSortedSetRevRange('users:postcount', start, stop, next);
-		},
-		function(uids, next) {
-			user.getUsers(uids, next);
-		}
-	], callback);
+async function getTopPosters(start, stop) {
+	const db = require('../database');
+	const user = require('../user')
+	const uids = await db.getSortedSetRevRange('users:postcount', start, stop);
+	return await user.getUsers(uids);
 }
 ```
 
