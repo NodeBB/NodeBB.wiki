@@ -755,7 +755,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## socket.io/admin/user
 
-* [action:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin/user.js#L211)
+* [action:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/admin/user.js#L152)
 
 ## socket.io/posts/helpers
 
@@ -998,5 +998,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Sat, 07 Sep 2019 18:26:29 GMT**
+**This page was generated on Sat, 07 Sep 2019 22:22:15 GMT**
 **Total Hooks: 335**
