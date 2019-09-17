@@ -695,9 +695,9 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## widgets/index
 
-* [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L68)
+* [filter:widget.render:*](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L67)
 
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L168)
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L184)
 
 ## controllers/accounts/blocks
 
@@ -1002,5 +1002,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Tue, 17 Sep 2019 15:21:49 GMT**
+**This page was generated on Tue, 17 Sep 2019 15:42:41 GMT**
 **Total Hooks: 337**
