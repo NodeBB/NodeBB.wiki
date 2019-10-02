@@ -537,7 +537,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:topic.fork](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L54)
 
-* [action:post.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L89)
+* [action:post.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/fork.js#L87)
 
 ## topics/index
 
@@ -1004,5 +1004,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Tue, 01 Oct 2019 23:39:59 GMT**
+**This page was generated on Wed, 02 Oct 2019 01:08:36 GMT**
 **Total Hooks: 339**
