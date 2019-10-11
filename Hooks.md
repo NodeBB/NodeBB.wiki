@@ -241,7 +241,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## groups/leave
 
-* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/leave.js#L59)
+* [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/leave.js#L56)
 
 ## groups/ownership
 
@@ -479,7 +479,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L67)
 
-* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L74)
+* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L75)
 
 ## routes/authentication
 
@@ -1006,5 +1006,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Fri, 11 Oct 2019 01:54:40 GMT**
+**This page was generated on Fri, 11 Oct 2019 02:09:16 GMT**
 **Total Hooks: 340**
