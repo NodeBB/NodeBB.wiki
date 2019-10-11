@@ -111,7 +111,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## categories/index
 
-* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/index.js#L59)
+* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/index.js#L62)
 
 ## categories/topics
 
@@ -1006,5 +1006,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Fri, 11 Oct 2019 19:14:07 GMT**
+**This page was generated on Fri, 11 Oct 2019 19:28:02 GMT**
 **Total Hooks: 340**
