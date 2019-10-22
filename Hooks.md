@@ -145,26 +145,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:config.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/api.js#L96)
 
-## controllers/authentication
-
-* [filter:register.interstitial](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L25)
-
-* [filter:register.shouldQueue](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L45)
-
-* [filter:register.complete](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L56)
-
-* [filter:register.check](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L94)
-
-* [filter:register.interstitial](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L116)
-
-* [filter:login.check](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L204)
-
-* [action:user.loggedIn](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L350)
-
-* [static:user.loggedOut](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L424)
-
-* [filter:user.logout](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L443)
-
 ## controllers/composer
 
 * [filter:composer.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/composer.js#L18)
@@ -187,13 +167,29 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/index.js#L319)
 
+## controllers/authentication
+
+* [filter:register.interstitial](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L25)
+
+* [filter:register.shouldQueue](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L45)
+
+* [filter:register.complete](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L56)
+
+* [filter:register.check](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L94)
+
+* [filter:register.interstitial](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L116)
+
+* [filter:login.check](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L204)
+
+* [action:user.loggedIn](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L350)
+
+* [static:user.loggedOut](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L424)
+
+* [filter:user.logout](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L443)
+
 ## controllers/mods
 
 * [filter:flags.validateFilters](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/mods.js#L26)
-
-## controllers/topics
-
-* [filter:controllers.topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L72)
 
 ## controllers/unread
 
@@ -242,6 +238,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 ## groups/leave
 
 * [action:group.leave](https://github.com/NodeBB/NodeBB/blob/master/src/groups/leave.js#L56)
+
+## controllers/topics
+
+* [filter:controllers.topic.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/topics.js#L72)
 
 ## groups/ownership
 
@@ -323,12 +323,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:middleware.renderFooter](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/header.js#L232)
 
-## middleware/index
-
-* [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/index.js#L62)
-
-* [static:auth.validate](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/index.js#L227)
-
 ## middleware/render
 
 * [filter:*](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/render.js#L47)
@@ -354,6 +348,12 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [action:plugin.activate](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L58)
 
 * [action:plugin.*](https://github.com/NodeBB/NodeBB/blob/master/src/plugins/install.js#L80)
+
+## middleware/index
+
+* [action:middleware.pageView](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/index.js#L62)
+
+* [static:auth.validate](https://github.com/NodeBB/NodeBB/blob/master/src/middleware/index.js#L227)
 
 ## posts/bookmarks
 
@@ -591,15 +591,19 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## topics/tools
 
-* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L49)
+* [filter:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L31)
 
-* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L51)
+* [filter:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L31)
 
-* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L97)
+* [action:topic.delete](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L50)
 
-* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L142)
+* [action:topic.restore](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L52)
 
-* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L222)
+* [action:topic.lock](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L98)
+
+* [action:topic.pin](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L143)
+
+* [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tools.js#L223)
 
 ## topics/unread
 
@@ -725,10 +729,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:notifications.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/notifications.js#L59)
 
-## controllers/accounts/profile
-
-* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L64)
-
 ## controllers/accounts/settings
 
 * [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L39)
@@ -742,6 +742,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 ## controllers/admin/dashboard
 
 * [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L63)
+
+## controllers/accounts/profile
+
+* [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L64)
 
 ## controllers/admin/postqueue
 
@@ -1006,5 +1010,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Tue, 22 Oct 2019 18:13:03 GMT**
-**Total Hooks: 340**
+**This page was generated on Tue, 22 Oct 2019 23:26:01 GMT**
+**Total Hooks: 342**
