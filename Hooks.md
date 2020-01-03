@@ -9,14 +9,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:analytics.increment](https://github.com/NodeBB/NodeBB/blob/master/src/analytics.js#L43)
 
-## emailer
-
-* [filter:email.params](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L228)
-
-* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L244)
-
-* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L264)
-
 ## flags
 
 * [filter:flags.getFilters](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L68)
@@ -28,6 +20,14 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [action:flags.update](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L386)
 
 * [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L476)
+
+## emailer
+
+* [filter:email.params](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L228)
+
+* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L244)
+
+* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L264)
 
 ## image
 
@@ -981,6 +981,12 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/move.js#L72)
 
+## client/topic/posts
+
+* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L180)
+
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L205)
+
 ## client/topic/postTools
 
 * [action:post.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L51)
@@ -997,12 +1003,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L427)
 
-## client/topic/posts
-
-* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L180)
-
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L205)
-
 ## client/topic/replies
 
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/replies.js#L40)
@@ -1014,5 +1014,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Fri, 03 Jan 2020 21:39:53 GMT**
+**This page was generated on Fri, 03 Jan 2020 21:42:54 GMT**
 **Total Hooks: 344**
