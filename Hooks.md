@@ -851,11 +851,11 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## sockets
 
-* [action:connected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L64)
+* [action:connected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L83)
 
-* [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L80)
+* [action:reconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L99)
 
-* [action:disconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L138)
+* [action:disconnected](https://github.com/NodeBB/NodeBB/blob/master/public/src/sockets.js#L157)
 
 ## widgets
 
@@ -1014,5 +1014,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Thu, 27 Feb 2020 23:59:06 GMT**
+**This page was generated on Fri, 28 Feb 2020 00:22:26 GMT**
 **Total Hooks: 344**
