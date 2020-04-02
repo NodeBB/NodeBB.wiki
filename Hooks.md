@@ -269,10 +269,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:messaging.getMessages](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/data.js#L129)
 
-## messaging/notifications
-
-* [filter:messaging.notify](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/notifications.js#L23)
-
 ## messaging/index
 
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/index.js#L66)
@@ -286,6 +282,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [static:messaging.canMessageUser](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/index.js#L224)
 
 * [static:messaging.canMessageRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/index.js#L249)
+
+## messaging/notifications
+
+* [filter:messaging.notify](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/notifications.js#L23)
 
 ## messaging/rooms
 
@@ -721,19 +721,21 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.account.edit](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/edit.js#L71)
 
-## controllers/accounts/notifications
-
-* [filter:notifications.addFilters](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/notifications.js#L33)
-
-* [filter:notifications.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/notifications.js#L59)
-
 ## controllers/accounts/helpers
+
+* [filters:helpers.getUserDataByUserSlug](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L116)
 
 * [filter:auth.list](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L132)
 
 * [filter:user.profileMenu](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L184)
 
 * [filter:parse.aboutme](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L196)
+
+## controllers/accounts/notifications
+
+* [filter:notifications.addFilters](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/notifications.js#L33)
+
+* [filter:notifications.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/notifications.js#L59)
 
 ## controllers/accounts/profile
 
@@ -1020,5 +1022,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Thu, 02 Apr 2020 19:41:10 GMT**
-**Total Hooks: 346**
+**This page was generated on Thu, 02 Apr 2020 20:00:56 GMT**
+**Total Hooks: 347**
