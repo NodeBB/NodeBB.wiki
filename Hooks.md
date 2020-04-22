@@ -741,6 +741,12 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.account](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/profile.js#L61)
 
+## controllers/accounts/settings
+
+* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L39)
+
+* [filter:user.notificationTypes](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L239)
+
 ## controllers/admin/categories
 
 * [filter:admin.category.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/categories.js#L29)
@@ -748,12 +754,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 ## controllers/admin/dashboard
 
 * [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L63)
-
-## controllers/accounts/settings
-
-* [filter:user.customSettings](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L39)
-
-* [filter:user.notificationTypes](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L239)
 
 ## controllers/admin/postqueue
 
@@ -1022,5 +1022,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Wed, 22 Apr 2020 19:29:42 GMT**
+**This page was generated on Wed, 22 Apr 2020 19:54:45 GMT**
 **Total Hooks: 347**
