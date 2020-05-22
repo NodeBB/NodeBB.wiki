@@ -869,11 +869,11 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:app.loggedOut](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L199)
 
-* [action:search.quick](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L596)
+* [action:search.quick](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L597)
 
-* [action:search.submit](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L668)
+* [action:search.submit](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L669)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L718)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L719)
 
 ## sockets
 
@@ -1040,5 +1040,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Fri, 22 May 2020 15:12:40 GMT**
+**This page was generated on Fri, 22 May 2020 15:19:31 GMT**
 **Total Hooks: 354**
