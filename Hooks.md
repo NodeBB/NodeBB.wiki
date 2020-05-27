@@ -27,7 +27,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:flags.update](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L428)
 
-* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L586)
+* [action:flags.create](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L529)
 
 ## image
 
@@ -1040,5 +1040,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Wed, 27 May 2020 00:28:49 GMT**
+**This page was generated on Wed, 27 May 2020 00:41:04 GMT**
 **Total Hooks: 354**
