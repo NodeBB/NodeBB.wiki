@@ -423,6 +423,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:post.shouldQueue](https://github.com/NodeBB/NodeBB/blob/master/src/posts/queue.js#L21)
 
+## posts/summary
+
+* [filter:post.getPostSummaryByPids](https://github.com/NodeBB/NodeBB/blob/master/src/posts/summary.js#L57)
+
 ## posts/user
 
 * [filter:posts.custom_profile_info](https://github.com/NodeBB/NodeBB/blob/master/src/posts/user.js#L39)
@@ -436,10 +440,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [action:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/posts/votes.js#L148)
 
 * [action:post.updatePostVoteCount](https://github.com/NodeBB/NodeBB/blob/master/src/posts/votes.js#L228)
-
-## posts/summary
-
-* [filter:post.getPostSummaryByPids](https://github.com/NodeBB/NodeBB/blob/master/src/posts/summary.js#L57)
 
 ## privileges/categories
 
@@ -1040,5 +1040,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Mon, 01 Jun 2020 01:07:44 GMT**
+**This page was generated on Mon, 01 Jun 2020 01:09:27 GMT**
 **Total Hooks: 356**
