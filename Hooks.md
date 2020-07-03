@@ -739,7 +739,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## user/search
 
-* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L30)
+* [filter:users.search](https://github.com/NodeBB/NodeBB/blob/master/src/user/search.js#L32)
 
 ## user/settings
 
@@ -1064,5 +1064,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L156)
 
 
-**This page was generated on Fri, 03 Jul 2020 00:10:36 GMT**
+**This page was generated on Fri, 03 Jul 2020 00:11:57 GMT**
 **Total Hooks: 365**
