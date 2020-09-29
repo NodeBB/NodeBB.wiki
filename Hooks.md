@@ -409,6 +409,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/posts/edit.js#L144)
 
+## posts/index
+
+* [filter:post.getPosts](https://github.com/NodeBB/NodeBB/blob/master/src/posts/index.js#L51)
+
 ## posts/parse
 
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L64)
@@ -416,10 +420,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:parse.signature](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L74)
 
 * [filter:sanitize.config](https://github.com/NodeBB/NodeBB/blob/master/src/posts/parse.js#L125)
-
-## posts/index
-
-* [filter:post.getPosts](https://github.com/NodeBB/NodeBB/blob/master/src/posts/index.js#L51)
 
 ## posts/queue
 
@@ -785,10 +785,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.getBlocks](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/blocks.js#L22)
 
-## controllers/accounts/notifications
-
-* [filter:notifications.addFilters](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/notifications.js#L33)
-
 ## controllers/accounts/helpers
 
 * [filter:helpers.getUserDataByUserSlug](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L116)
@@ -798,6 +794,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:user.profileMenu](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L187)
 
 * [filter:parse.aboutme](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/helpers.js#L201)
+
+## controllers/accounts/notifications
+
+* [filter:notifications.addFilters](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/notifications.js#L33)
 
 ## controllers/accounts/settings
 
@@ -815,13 +815,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L65)
 
-## controllers/admin/users
-
-* [filter:admin.registrationQueue.customHeaders](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/users.js#L114)
-
 ## controllers/admin/uploads
 
 * [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/uploads.js#L241)
+
+## controllers/admin/users
+
+* [filter:admin.registrationQueue.customHeaders](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/users.js#L114)
 
 ## socket.io/admin/categories
 
@@ -1057,12 +1057,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:topic.move](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/move.js#L87)
 
-## client/topic/posts
-
-* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L192)
-
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L217)
-
 ## client/topic/postTools
 
 * [action:post.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L51)
@@ -1079,6 +1073,12 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L436)
 
+## client/topic/posts
+
+* [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L192)
+
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L217)
+
 ## client/topic/replies
 
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/replies.js#L46)
@@ -1090,5 +1090,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L164)
 
 
-**This page was generated on Tue, 29 Sep 2020 17:57:52 GMT**
+**This page was generated on Tue, 29 Sep 2020 18:02:00 GMT**
 **Total Hooks: 378**
