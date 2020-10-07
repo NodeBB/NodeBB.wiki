@@ -847,6 +847,12 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:topic.thread_tools](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/topics/tools.js#L31)
 
+## socket.io/user/ban
+
+* [action:user.banned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L34)
+
+* [action:user.unbanned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L54)
+
 ## socket.io/user/picture
 
 * [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L28)
@@ -854,12 +860,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [action:user.removeUploadedPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L56)
 
 * [filter:user.listPictures](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L69)
-
-## socket.io/user/ban
-
-* [action:user.banned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L34)
-
-* [action:user.unbanned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L54)
 
 ## socket.io/user/profile
 
