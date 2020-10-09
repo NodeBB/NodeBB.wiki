@@ -111,12 +111,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/index.js#L62)
 
-## categories/recentreplies
-
-* [action:categories.updateRecentTid](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L39)
-
-* [filter:categories.getRecentTopicReplies](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L72)
-
 ## categories/topics
 
 * [filter:category.topics.prepare](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L13)
@@ -132,6 +126,12 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:categories.getSortedSetRangeDirection](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L127)
 
 * [filter:categories.getPinnedTids](https://github.com/NodeBB/NodeBB/blob/master/src/categories/topics.js#L140)
+
+## categories/recentreplies
+
+* [action:categories.updateRecentTid](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L39)
+
+* [filter:categories.getRecentTopicReplies](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L72)
 
 ## categories/update
 
@@ -483,6 +483,12 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:privileges.categories.rescind](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/categories.js#L147)
 
+## privileges/helpers
+
+* [filter:privileges:isUsersAllowedTo](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/helpers.js#L25)
+
+* [filter:privileges:isUserAllowedTo](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/helpers.js#L37)
+
 ## privileges/global
 
 * [filter:privileges.global.list_human](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/global.js#L54)
@@ -499,23 +505,17 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:privileges.global.rescind](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/global.js#L110)
 
-## privileges/helpers
+## privileges/topics
 
-* [filter:privileges:isUsersAllowedTo](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/helpers.js#L25)
+* [filter:privileges.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L37)
 
-* [filter:privileges:isUserAllowedTo](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/helpers.js#L37)
+* [filter:privileges.topics.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L81)
 
 ## privileges/posts
 
 * [filter:privileges.posts.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/posts.js#L104)
 
 * [filter:privileges.posts.edit](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/posts.js#L147)
-
-## privileges/topics
-
-* [filter:privileges.topics.get](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L37)
-
-* [filter:privileges.topics.filter](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/topics.js#L81)
 
 ## privileges/users
 
@@ -547,13 +547,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:auth.init](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L94)
 
-## socket.io/helpers
-
-* [filter:sockets.sendNewPostToUids](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/helpers.js#L50)
-
 ## socket.io/index
 
 * [static:sockets.validateSession](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L192)
+
+## socket.io/helpers
+
+* [filter:sockets.sendNewPostToUids](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/helpers.js#L50)
 
 ## socket.io/modules
 
@@ -645,13 +645,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:topic.getRelatedTopics](https://github.com/NodeBB/NodeBB/blob/master/src/topics/tags.js#L346)
 
-## topics/teaser
-
-* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L85)
-
 ## topics/thumb
 
 * [filter:uploadImage](https://github.com/NodeBB/NodeBB/blob/master/src/topics/thumb.js#L61)
+
+## topics/teaser
+
+* [filter:teasers.get](https://github.com/NodeBB/NodeBB/blob/master/src/topics/teaser.js#L85)
 
 ## topics/tools
 
@@ -809,15 +809,15 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.notificationTypes](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/accounts/settings.js#L194)
 
+## controllers/admin/dashboard
+
+* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L65)
+
 ## controllers/admin/categories
 
 * [filter:admin.category.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/categories.js#L30)
 
 * [filter:admin.categories.get](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/categories.js#L56)
-
-## controllers/admin/dashboard
-
-* [filter:admin.notices](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/admin/dashboard.js#L65)
 
 ## controllers/admin/uploads
 
@@ -1104,5 +1104,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L169)
 
 
-**This page was generated on Fri, 09 Oct 2020 14:36:46 GMT**
+**This page was generated on Fri, 09 Oct 2020 14:40:52 GMT**
 **Total Hooks: 384**
