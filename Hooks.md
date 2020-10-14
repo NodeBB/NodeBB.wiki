@@ -867,10 +867,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:user.unbanned](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/ban.js#L53)
 
-## socket.io/user/profile
-
-* [action:user.removeCoverPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/profile.js#L50)
-
 ## socket.io/user/picture
 
 * [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L28)
@@ -878,6 +874,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [action:user.removeUploadedPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L56)
 
 * [filter:user.listPictures](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L69)
+
+## socket.io/user/profile
+
+* [action:user.removeCoverPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/profile.js#L50)
 
 
 # Client Side Hooks
@@ -951,58 +951,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/settings.js#L114)
 
-## modules/alerts
-
-* [action:alert.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/alerts.js#L56)
-
-* [action:alert.update](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/alerts.js#L79)
-
-## modules/chat
-
-* [action:chat.renamed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L119)
-
-* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L245)
-
-* [action:chat.closed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L271)
-
-* [action:chat.minimized](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L348)
-
-## modules/flags
-
-* [action:flag.showModal](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/flags.js#L52)
-
-* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/flags.js#L74)
-
-## modules/notifications
-
-* [action:notification.updateCount](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/notifications.js#L124)
-
-## modules/search
-
-* [action:search.createQueryString](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/search.js#L93)
-
-## modules/share
-
-* [action:share.addHandlers](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/share.js#L42)
-
-## modules/settings
-
-* [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/settings.js#L504)
-
-## modules/taskbar
-
-* [filter:taskbar.push](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L92)
-
-* [action:taskbar.toggleNew](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L119)
-
-* [action:taskbar.pushed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L178)
-
-## modules/topicList
-
-* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/topicList.js#L64)
-
-* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/topicList.js#L256)
-
 ## client/categories
 
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/categories.js#L60)
@@ -1043,15 +991,57 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:topic.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic.js#L71)
 
-## client/chats/messages
+## modules/alerts
 
-* [action:chat.sent](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L18)
+* [action:alert.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/alerts.js#L56)
 
-* [action:chat.updateRemainingLength](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L65)
+* [action:alert.update](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/alerts.js#L79)
 
-* [action:chat.received](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L93)
+## modules/chat
 
-* [action:chat.prepEdit](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L152)
+* [action:chat.renamed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L119)
+
+* [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L245)
+
+* [action:chat.closed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L271)
+
+* [action:chat.minimized](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L348)
+
+## modules/flags
+
+* [action:flag.showModal](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/flags.js#L52)
+
+* [action:flag.create](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/flags.js#L74)
+
+## modules/notifications
+
+* [action:notification.updateCount](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/notifications.js#L124)
+
+## modules/search
+
+* [action:search.createQueryString](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/search.js#L93)
+
+## modules/settings
+
+* [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/settings.js#L504)
+
+## modules/share
+
+* [action:share.addHandlers](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/share.js#L42)
+
+## modules/taskbar
+
+* [filter:taskbar.push](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L92)
+
+* [action:taskbar.toggleNew](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L119)
+
+* [action:taskbar.pushed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/taskbar.js#L178)
+
+## modules/topicList
+
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/topicList.js#L64)
+
+* [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/topicList.js#L256)
 
 ## client/account/blocks
 
@@ -1064,6 +1054,16 @@ $(window).on('action:ajaxify.end', function(event, data) {
 ## client/account/topics
 
 * [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/account/topics.js#L53)
+
+## client/chats/messages
+
+* [action:chat.sent](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L18)
+
+* [action:chat.updateRemainingLength](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L65)
+
+* [action:chat.received](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L93)
+
+* [action:chat.prepEdit](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats/messages.js#L152)
 
 ## client/topic/events
 
@@ -1089,22 +1089,22 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L432)
 
-## client/topic/threadTools
-
-* [action:topics.changeWatching](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L140)
-
-* [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L169)
-
-## client/topic/replies
-
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/replies.js#L46)
-
 ## client/topic/posts
 
 * [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L192)
 
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L217)
 
+## client/topic/replies
 
-**This page was generated on Wed, 14 Oct 2020 18:28:14 GMT**
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/replies.js#L46)
+
+## client/topic/threadTools
+
+* [action:topics.changeWatching](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L140)
+
+* [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L169)
+
+
+**This page was generated on Wed, 14 Oct 2020 18:39:44 GMT**
 **Total Hooks: 385**
