@@ -105,13 +105,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:categories.copyPrivilegesFrom](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L173)
 
-## categories/data
-
-* [filter:category.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/categories/data.js#L24)
-
 ## categories/delete
 
 * [action:category.delete](https://github.com/NodeBB/NodeBB/blob/master/src/categories/delete.js#L25)
+
+## categories/data
+
+* [filter:category.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/categories/data.js#L24)
 
 ## categories/index
 
@@ -175,13 +175,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.logout](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/authentication.js#L439)
 
-## controllers/composer
-
-* [filter:composer.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/composer.js#L18)
-
 ## controllers/errors
 
 * [filter:error.handle](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/errors.js#L68)
+
+## controllers/composer
+
+* [filter:composer.build](https://github.com/NodeBB/NodeBB/blob/master/src/controllers/composer.js#L18)
 
 ## controllers/helpers
 
@@ -533,18 +533,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.canBanUser](https://github.com/NodeBB/NodeBB/blob/master/src/privileges/users.js#L104)
 
-## routes/authentication
-
-* [action:auth.overrideLogin](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L84)
-
-* [filter:auth.init](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L94)
-
-## rewards/index
-
-* [filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L67)
-
-* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L75)
-
 ## rewards/admin
 
 * [filter:rewards.conditions](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L40)
@@ -552,6 +540,18 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:rewards.conditionals](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L41)
 
 * [filter:rewards.rewards](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/admin.js#L42)
+
+## rewards/index
+
+* [filter:rewards.checkConditional:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L67)
+
+* [action:rewards.award:*](https://github.com/NodeBB/NodeBB/blob/master/src/rewards/index.js#L75)
+
+## routes/authentication
+
+* [action:auth.overrideLogin](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L84)
+
+* [filter:auth.init](https://github.com/NodeBB/NodeBB/blob/master/src/routes/authentication.js#L94)
 
 ## socket.io/helpers
 
@@ -617,15 +617,15 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:topic.merge](https://github.com/NodeBB/NodeBB/blob/master/src/topics/merge.js#L37)
 
+## topics/recent
+
+* [filter:topics.updateRecent](https://github.com/NodeBB/NodeBB/blob/master/src/topics/recent.js#L73)
+
 ## topics/posts
 
 * [filter:topics.addPostData](https://github.com/NodeBB/NodeBB/blob/master/src/topics/posts.js#L76)
 
 * [filter:topics.getPostReplies](https://github.com/NodeBB/NodeBB/blob/master/src/topics/posts.js#L250)
-
-## topics/recent
-
-* [filter:topics.updateRecent](https://github.com/NodeBB/NodeBB/blob/master/src/topics/recent.js#L73)
 
 ## topics/sorted
 
@@ -961,13 +961,13 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats.js#L432)
 
-## client/compose
-
-* [action:composer.enhance](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/compose.js#L11)
-
 ## client/infinitescroll
 
 * [action:infinitescroll.loadmore](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/infinitescroll.js#L68)
+
+## client/compose
+
+* [action:composer.enhance](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/compose.js#L11)
 
 ## client/login
 
@@ -1102,5 +1102,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:topic.tools.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/threadTools.js#L171)
 
 
-**This page was generated on Wed, 02 Dec 2020 05:04:32 GMT**
+**This page was generated on Wed, 02 Dec 2020 05:06:29 GMT**
 **Total Hooks: 382**
