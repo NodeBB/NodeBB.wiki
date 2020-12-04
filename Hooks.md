@@ -283,20 +283,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:messaging.edit](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/edit.js#L19)
 
-## messaging/notifications
-
-* [filter:messaging.notify](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/notifications.js#L22)
-
-## messaging/rooms
-
-* [filter:messaging.isUserInRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L64)
-
-* [filter:chat.renameRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L188)
-
-* [action:chat.renameRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L201)
-
-* [filter:messaging.canReply](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L209)
-
 ## messaging/index
 
 * [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/index.js#L67)
@@ -310,6 +296,20 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [static:messaging.canMessageUser](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/index.js#L225)
 
 * [static:messaging.canMessageRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/index.js#L250)
+
+## messaging/notifications
+
+* [filter:messaging.notify](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/notifications.js#L22)
+
+## messaging/rooms
+
+* [filter:messaging.isUserInRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L64)
+
+* [filter:chat.renameRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L188)
+
+* [action:chat.renameRoom](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L201)
+
+* [filter:messaging.canReply](https://github.com/NodeBB/NodeBB/blob/master/src/messaging/rooms.js#L209)
 
 ## meta/blacklist
 
@@ -859,6 +859,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:post.tools](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/posts/tools.js#L32)
 
+## socket.io/topics/tools
+
+* [filter:topic.thread_tools](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/topics/tools.js#L30)
+
 ## socket.io/user/picture
 
 * [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/picture.js#L28)
@@ -870,10 +874,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 ## socket.io/user/profile
 
 * [action:user.removeCoverPicture](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/user/profile.js#L49)
-
-## socket.io/topics/tools
-
-* [filter:topic.thread_tools](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/topics/tools.js#L30)
 
 
 # Client Side Hooks
@@ -888,22 +888,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 });
 ```
 
-
-## app
-
-* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L118)
-
-* [action:app.logout](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L133)
-
-* [action:app.loggedOut](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L144)
-
-* [action:search.quick.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L487)
-
-* [action:search.quick.complete](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L512)
-
-* [action:search.submit](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L626)
-
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L679)
 
 ## ajaxify
 
@@ -928,6 +912,22 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:ajaxify.dataLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L385)
 
 * [action:popstate](https://github.com/NodeBB/NodeBB/blob/master/public/src/ajaxify.js#L428)
+
+## app
+
+* [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L118)
+
+* [action:app.logout](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L133)
+
+* [action:app.loggedOut](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L144)
+
+* [action:search.quick.start](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L487)
+
+* [action:search.quick.complete](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L512)
+
+* [action:search.submit](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L626)
+
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L679)
 
 ## sockets
 
