@@ -11,13 +11,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## emailer
 
-* [filter:email.cancel](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L240)
+* [filter:email.cancel](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L241)
 
-* [filter:email.params](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L280)
+* [filter:email.params](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L281)
 
-* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L296)
+* [filter:email.modify](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L297)
 
-* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L316)
+* [filter:email.send](https://github.com/NodeBB/NodeBB/blob/master/src/emailer.js#L317)
 
 ## events
 
@@ -87,14 +87,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:post.*](https://github.com/NodeBB/NodeBB/blob/master/src/api/helpers.js#L113)
 
-## categories/create
-
-* [filter:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L49)
-
-* [action:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L95)
-
-* [filter:categories.copyPrivilegesFrom](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L179)
-
 ## api/users
 
 * [action:user.follow](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L139)
@@ -106,6 +98,14 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [action:user.unbanned](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L224)
 
 * [action:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L294)
+
+## categories/create
+
+* [filter:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L49)
+
+* [action:category.create](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L95)
+
+* [filter:categories.copyPrivilegesFrom](https://github.com/NodeBB/NodeBB/blob/master/src/categories/create.js#L179)
 
 ## categories/data
 
@@ -1142,5 +1142,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:post.toggleVote](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/votes.js#L72)
 
 
-**This page was generated on Thu, 04 Feb 2021 09:08:22 GMT**
+**This page was generated on Thu, 04 Feb 2021 17:08:23 GMT**
 **Total Hooks: 398**
