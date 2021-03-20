@@ -123,15 +123,15 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:category.delete](https://github.com/NodeBB/NodeBB/blob/master/src/categories/delete.js#L26)
 
+## categories/index
+
+* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/index.js#L63)
+
 ## categories/recentreplies
 
 * [action:categories.updateRecentTid](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L39)
 
 * [filter:categories.getRecentTopicReplies](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L72)
-
-## categories/index
-
-* [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/index.js#L63)
 
 ## categories/search
 
@@ -1168,5 +1168,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:post.toggleVote](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/votes.js#L72)
 
 
-**This page was generated on Sat, 20 Mar 2021 01:17:44 GMT**
+**This page was generated on Sat, 20 Mar 2021 01:17:45 GMT**
 **Total Hooks: 411**
