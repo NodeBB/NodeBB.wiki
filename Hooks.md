@@ -131,15 +131,15 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:category.get](https://github.com/NodeBB/NodeBB/blob/master/src/categories/index.js#L61)
 
-## categories/search
-
-* [filter:categories.search](https://github.com/NodeBB/NodeBB/blob/master/src/categories/search.js#L20)
-
 ## categories/recentreplies
 
 * [action:categories.updateRecentTid](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L39)
 
 * [filter:categories.getRecentTopicReplies](https://github.com/NodeBB/NodeBB/blob/master/src/categories/recentreplies.js#L72)
+
+## categories/search
+
+* [filter:categories.search](https://github.com/NodeBB/NodeBB/blob/master/src/categories/search.js#L20)
 
 ## categories/topics
 
@@ -423,6 +423,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:post.purge](https://github.com/NodeBB/NodeBB/blob/master/src/posts/delete.js#L67)
 
+## posts/diffs
+
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/diffs.js#L59)
+
 ## posts/edit
 
 * [filter:post.edit](https://github.com/NodeBB/NodeBB/blob/master/src/posts/edit.js#L43)
@@ -432,10 +436,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/posts/edit.js#L134)
 
 * [action:topic.edit](https://github.com/NodeBB/NodeBB/blob/master/src/posts/edit.js#L150)
-
-## posts/diffs
-
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/posts/diffs.js#L59)
 
 ## posts/index
 
@@ -981,6 +981,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:admin.settingsLoaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/settings.js#L114)
 
+## client/categories
+
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/categories.js#L66)
+
 ## client/category
 
 * [action:topics.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/category.js#L50)
@@ -996,10 +1000,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats.js#L38)
 
 * [action:chat.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/chats.js#L432)
-
-## client/categories
-
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/categories.js#L66)
 
 ## client/compose
 
@@ -1045,6 +1045,10 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:category.filter.options](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/categoryFilter.js#L13)
 
+## modules/categorySelector
+
+* [action:category.selector.options](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/categorySelector.js#L17)
+
 ## modules/chat
 
 * [action:chat.renamed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L126)
@@ -1054,10 +1058,6 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:chat.closed](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L278)
 
 * [action:chat.minimized](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/chat.js#L355)
-
-## modules/categorySelector
-
-* [action:category.selector.options](https://github.com/NodeBB/NodeBB/blob/master/public/src/modules/categorySelector.js#L17)
 
 ## modules/flags
 
@@ -1165,15 +1165,15 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/postTools.js#L443)
 
-## client/topic/replies
-
-* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/replies.js#L46)
-
 ## client/topic/posts
 
 * [action:posts.loading](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L202)
 
 * [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/posts.js#L229)
+
+## client/topic/replies
+
+* [action:posts.loaded](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/replies.js#L46)
 
 ## client/topic/threadTools
 
