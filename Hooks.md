@@ -1202,5 +1202,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:post.toggleVote](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/votes.js#L73)
 
 
-**This page was generated on Mon, 17 May 2021 21:24:27 GMT**
+**This page was generated on Mon, 17 May 2021 21:24:28 GMT**
 **Total Hooks: 422**
