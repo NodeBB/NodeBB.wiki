@@ -191,7 +191,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 ## user/interstitials
 
-* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/user/interstitials.js#L124)
+* [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/user/interstitials.js#L130)
 
 ## user/notifications
 
@@ -1248,5 +1248,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L186)
 
 
-**This page was generated on Wed, 08 Sep 2021 18:06:01 GMT**
+**This page was generated on Wed, 08 Sep 2021 18:18:29 GMT**
 **Total Hooks: 438**
