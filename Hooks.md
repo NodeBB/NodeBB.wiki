@@ -1248,5 +1248,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L186)
 
 
-**This page was generated on Sat, 11 Sep 2021 20:31:33 GMT**
+**This page was generated on Sat, 11 Sep 2021 20:34:15 GMT**
 **Total Hooks: 438**
