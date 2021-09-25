@@ -103,17 +103,17 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [static:app.preload](https://github.com/NodeBB/NodeBB/blob/master/src/webserver.js#L101)
 
-## widgets/index
-
-* [`filter:widget.render:$[widget.widget]`](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L65)
-
-* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L178)
-
 ## widgets/admin
 
 * [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/admin.js#L33)
 
 * [filter:widgets.getWidgets](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/admin.js#L45)
+
+## widgets/index
+
+* [`filter:widget.render:$[widget.widget]`](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L65)
+
+* [filter:widgets.getAreas](https://github.com/NodeBB/NodeBB/blob/master/src/widgets/index.js#L178)
 
 ## user/admin
 
@@ -137,17 +137,17 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.blocks.filter](https://github.com/NodeBB/NodeBB/blob/master/src/user/blocks.js#L112)
 
-## user/create
-
-* [filter:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L73)
-
-* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L124)
-
 ## user/categories
 
 * [filter:user.getIgnoredCategories](https://github.com/NodeBB/NodeBB/blob/master/src/user/categories.js#L41)
 
 * [filter:user.getWatchedCategories](https://github.com/NodeBB/NodeBB/blob/master/src/user/categories.js#L53)
+
+## user/create
+
+* [filter:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L73)
+
+* [action:user.create](https://github.com/NodeBB/NodeBB/blob/master/src/user/create.js#L124)
 
 ## user/data
 
@@ -193,10 +193,6 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:parse.post](https://github.com/NodeBB/NodeBB/blob/master/src/user/interstitials.js#L134)
 
-## user/online
-
-* [action:user.online](https://github.com/NodeBB/NodeBB/blob/master/src/user/online.js#L32)
-
 ## user/notifications
 
 * [filter:user.notifications.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/notifications.js#L28)
@@ -204,6 +200,10 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 * [filter:user.notifications.getNotifications](https://github.com/NodeBB/NodeBB/blob/master/src/user/notifications.js#L101)
 
 * [filter:user.notifications.getCount](https://github.com/NodeBB/NodeBB/blob/master/src/user/notifications.js#L147)
+
+## user/online
+
+* [action:user.online](https://github.com/NodeBB/NodeBB/blob/master/src/user/online.js#L32)
 
 ## user/profile
 
@@ -1264,5 +1264,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L186)
 
 
-**This page was generated on Sat, 25 Sep 2021 10:49:06 GMT**
+**This page was generated on Sat, 25 Sep 2021 10:52:14 GMT**
 **Total Hooks: 446**
