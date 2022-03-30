@@ -367,7 +367,11 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:sockets.connect](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L107)
 
-* [static:sockets.validateSession](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L212)
+* [filter:sockets.sessionId](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L204)
+
+* [static:sockets.validateSession](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L219)
+
+* [filter:sockets.sessionId](https://github.com/NodeBB/NodeBB/blob/master/src/socket.io/index.js#L237)
 
 ## socket.io/posts
 
@@ -1282,5 +1286,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L187)
 
 
-**This page was generated on Wed, 30 Mar 2022 18:57:03 GMT**
-**Total Hooks: 455**
+**This page was generated on Wed, 30 Mar 2022 18:58:11 GMT**
+**Total Hooks: 457**
