@@ -223,7 +223,7 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:username.check](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L133)
 
-* [action:password.change](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L331)
+* [action:password.change](https://github.com/NodeBB/NodeBB/blob/master/src/user/profile.js#L332)
 
 ## user/search
 
@@ -1298,5 +1298,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L187)
 
 
-**This page was generated on Sat, 14 May 2022 16:34:33 GMT**
+**This page was generated on Sun, 15 May 2022 00:03:22 GMT**
 **Total Hooks: 462**
