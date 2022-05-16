@@ -43,11 +43,11 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:flags.update](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L707)
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L821)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L822)
 
-* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L834)
+* [filter:parse.raw](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L835)
 
-* [action:flags.notify](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L844)
+* [action:flags.notify](https://github.com/NodeBB/NodeBB/blob/master/src/flags.js#L845)
 
 ## image
 
@@ -999,13 +999,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [action:user.unbanned](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L221)
 
-* [action:user.muted](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L246)
+* [action:user.muted](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L259)
 
-* [action:user.unmuted](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L268)
+* [action:user.unmuted](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L281)
 
-* [action:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L333)
+* [action:user.delete](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L346)
 
-* [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L412)
+* [filter:user.getPicture](https://github.com/NodeBB/NodeBB/blob/master/src/api/users.js#L425)
 
 
 # Client Side Hooks
@@ -1298,5 +1298,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L187)
 
 
-**This page was generated on Mon, 16 May 2022 01:49:34 GMT**
+**This page was generated on Mon, 16 May 2022 02:26:42 GMT**
 **Total Hooks: 462**
