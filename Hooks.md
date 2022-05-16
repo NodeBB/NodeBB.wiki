@@ -1259,7 +1259,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 ## client/topic/votes
 
-* [action:post.toggleVote](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/votes.js#L73)
+* [action:post.toggleVote](https://github.com/NodeBB/NodeBB/blob/master/public/src/client/topic/votes.js#L72)
 
 ## client/chats/messages
 
@@ -1298,5 +1298,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L187)
 
 
-**This page was generated on Sun, 15 May 2022 10:26:12 GMT**
+**This page was generated on Mon, 16 May 2022 01:23:33 GMT**
 **Total Hooks: 462**
