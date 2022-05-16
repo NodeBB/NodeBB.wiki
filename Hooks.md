@@ -157,13 +157,13 @@ For further information [consult our documentation](https://docs.nodebb.org/deve
 
 * [filter:user.getFields](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L72)
 
-* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L257)
+* [filter:users.get](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L261)
 
-* [filter:user.iconBackgrounds](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L307)
+* [filter:user.iconBackgrounds](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L311)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L325)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L329)
 
-* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L339)
+* [action:user.set](https://github.com/NodeBB/NodeBB/blob/master/src/user/data.js#L343)
 
 ## user/delete
 
@@ -1298,5 +1298,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L187)
 
 
-**This page was generated on Mon, 16 May 2022 01:23:33 GMT**
+**This page was generated on Mon, 16 May 2022 01:49:34 GMT**
 **Total Hooks: 462**
