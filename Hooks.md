@@ -1053,7 +1053,7 @@ $(window).on('action:ajaxify.end', function(event, data) {
 
 * [action:app.load](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L116)
 
-* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L334)
+* [action:composer.topic.new](https://github.com/NodeBB/NodeBB/blob/master/public/src/app.js#L335)
 
 ## sockets
 
@@ -1298,5 +1298,5 @@ $(window).on('action:ajaxify.end', function(event, data) {
 * [action:admin.dashboard.updateGraph](https://github.com/NodeBB/NodeBB/blob/master/public/src/admin/modules/dashboard-line-graph.js#L187)
 
 
-**This page was generated on Wed, 01 Jun 2022 14:43:29 GMT**
+**This page was generated on Wed, 01 Jun 2022 16:48:42 GMT**
 **Total Hooks: 462**
