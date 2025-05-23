@@ -1,1 +1,0 @@
-https://docs.nodebb.org/development/database-structure/
